@@ -1,6 +1,13 @@
 {
- "latest": "2026-11-28",
+ "latest": "2026-11-29",
  "days": [
+  {
+   "date": "2026-11-29",
+   "summary": {
+    "zh": "九合一藍11綠10；廢非核家園公投過關",
+    "en": "Local polls: KMT 11, DPP 10; nuclear vote passes"
+   }
+  },
   {
    "date": "2026-11-28",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "COP31無共識閉幕；伊朗再襲巴林",
     "en": "COP31 ends without deal; Iran strikes Bahrain again"
-   }
-  },
-  {
-   "date": "2026-11-22",
-   "summary": {
-    "zh": "油輪遭擊伊朗襲巴林；金管會全面禁空",
-    "en": "Tankers hit, Iran strikes Bahrain; FSC bans shorting"
    }
   }
  ]
