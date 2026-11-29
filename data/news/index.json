@@ -1,6 +1,13 @@
 {
- "latest": "2026-11-29",
+ "latest": "2026-11-30",
  "days": [
+  {
+   "date": "2026-11-30",
+   "summary": {
+    "zh": "西班牙右派過半；OPEC+首季配額不變",
+    "en": "Spain's right wins majority; OPEC+ holds Q1 quotas"
+   }
+  },
   {
    "date": "2026-11-29",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "黃仁勳回任費半飆14%；台股彈778點",
     "en": "Huang returns, SOX soars 14%; TAIEX up 778"
-   }
-  },
-  {
-   "date": "2026-11-23",
-   "summary": {
-    "zh": "COP31無共識閉幕；伊朗再襲巴林",
-    "en": "COP31 ends without deal; Iran strikes Bahrain again"
    }
   }
  ]
