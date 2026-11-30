@@ -1,0 +1,776 @@
+{
+ "date": "2026-12-01",
+ "updated": "2026-12-01T07:56:43+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "美軍炸伊朗布雷艇；台股飆1811點",
+  "en": "US hits Iranian mine-layer; TAIEX soars 1,811"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "美軍炸伊朗布雷艇　德黑蘭揚言反制",
+    "en": "US destroys Iranian mine-laying craft; Tehran warns of response"
+   },
+   "body": {
+    "zh": "美軍中央司令部 30 日表示，美軍在週日（29 日）發現伊朗革命衛隊放出一艘無人艇，企圖在荷莫茲海峽布雷，美機以精準彈藥在布雷前將其摧毀；這條海峽平時承載全球約五分之一的石油運輸。伊朗外長阿拉格齊同日表示，伊方提出在美方接受條件下「兩天內」重開海峽的方案，但與華府談判並無新進展，伊朗海軍則把近日油輪觸雷歸咎於船隻行經未經授權的航道。據中央社 12 月 1 日引述美國有線電視新聞網（CNN）專訪，伊朗最高國家安全委員會秘書雷薩伊（Mohsen Rezaei）警告，若美國重啟戰端，伊方將鎖定美國企業在中東興建的 AI 資料中心，並稱德黑蘭正準備突破美方的海上封鎖。",
+    "en": "US Central Command said on November 30 that US forces had spotted Iran's Revolutionary Guards launching a sea drone to lay mines in the Strait of Hormuz on Sunday (November 29), and that a US aircraft destroyed it with a precision munition before any mines were laid; the strait normally carries about a fifth of the world's oil. Iranian Foreign Minister Abbas Araghchi said the same day that Iran had offered to reopen the strait within two days if Washington accepted its terms, but that there was no new progress in talks, while Iran's navy blamed recent tanker mine strikes on ships using unauthorised routes. In a CNN interview reported by CNA on December 1, Mohsen Rezaei, secretary of Iran's Supreme National Security Council, warned that if the US resumed the war Iran would target data centres US companies are building in the Middle East for AI, and said Tehran was preparing to break the US naval blockade."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "CP24（法新社）",
+      "en": "CP24 (AFP)"
+     },
+     "url": "https://www.cp24.com/news/world/2026/11/30/us-says-it-struck-iranian-vessel-laying-sea-mines-in-hormuz/"
+    },
+    {
+     "name": {
+      "zh": "半島電視台",
+      "en": "Al Jazeera"
+     },
+     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612010003.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "金正恩將國是訪中　習近平設歡迎儀式",
+    "en": "Kim Jong Un to make state visit to China; Xi to host welcome"
+   },
+   "body": {
+    "zh": "中共中央對外聯絡部 30 日宣布，北韓勞動黨總書記、國務委員長金正恩將應中國國家主席習近平邀請，對中國進行國是訪問，證實先前日媒的報導，但未公布日期。中國外交部發言人郭嘉昆同日表示，習近平將為金正恩舉行歡迎儀式、會談與歡迎宴會，雙方將就雙邊關係與共同關心的問題交換意見，但未透露行程細節，也未直接回應訪問意義等提問。兩人上次會面是今年 6 月習近平訪問北韓。",
+    "en": "The Chinese Communist Party's International Department announced on November 30 that North Korean leader Kim Jong Un, as party general secretary and chairman of the State Affairs Commission, will make a state visit to China at President Xi Jinping's invitation, confirming earlier Japanese media reports but giving no dates. Chinese Foreign Ministry spokesman Guo Jiakun said the same day that Xi will hold a welcome ceremony, talks and a banquet for Kim and that the two sides will exchange views on bilateral ties and shared concerns, but he gave no itinerary and did not directly answer questions about the visit's significance. The two leaders last met in June, when Xi visited North Korea."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/acn/202611300021.aspx"
+    },
+    {
+     "name": {
+      "zh": "經濟日報（中央社）",
+      "en": "Economic Daily News (CNA)"
+     },
+     "url": "https://money.udn.com/money/story/5603/9911322"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "杜特蒂海牙受審　否認違反人道罪",
+    "en": "Duterte goes on trial in The Hague, pleads not guilty"
+   },
+   "body": {
+    "zh": "菲律賓前總統杜特蒂（Rodrigo Duterte）30 日在海牙國際刑事法院（ICC）出庭受審，對 3 項違反人道罪（謀殺與謀殺未遂）指控全部表示不認罪。副檢察官汗（Nazhat Shameem Khan）在開庭陳述中指控杜特蒂建立、資助並武裝行刑隊，起訴範圍涵蓋 2013 至 2018 年他任達沃市長及總統期間逾 80 起涉嫌謀殺；菲律賓執法單位承認掃毒行動造成 6,252 人死亡。辯方則否認存在國家政策，主張杜特蒂不應為警方與武裝團體的殺戮負責，且案情未達違反人道罪門檻；審判預計延續到 2027 年，最快 2028 年宣判，若罪名成立最重可判終身監禁。",
+    "en": "Former Philippine president Rodrigo Duterte went on trial at the International Criminal Court in The Hague on November 30 and pleaded not guilty to all three counts of crimes against humanity, covering murder and attempted murder. Deputy Prosecutor Nazhat Shameem Khan said in her opening that Duterte created, funded and armed death squads, with the charges covering more than 80 alleged murders from 2013 to 2018, when he was mayor of Davao and then president; Philippine law enforcement acknowledges 6,252 deaths in the anti-drug campaign. The defence denies any state policy existed, argues Duterte is not liable for killings by police and armed groups and says the case does not meet the threshold for crimes against humanity; the trial is expected to run into 2027 with a verdict in 2028 at the earliest, and a conviction carries a maximum of life imprisonment."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "華視新聞網（中央社）",
+      "en": "CTS News (CNA)"
+     },
+     "url": "https://news.cts.com.tw/cna/international/202611/202611303106977.html"
+    },
+    {
+     "name": {
+      "zh": "世界日報",
+      "en": "World Journal"
+     },
+     "url": "https://www.worldjournal.com/wj/story/121480/9911898"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "瑞典組閣僵局78天落幕　克里斯特森續任",
+    "en": "Sweden ends 78-day deadlock; Kristersson stays PM"
+   },
+   "body": {
+    "zh": "瑞典國會 30 日第三度投票，通過溫和黨黨魁克里斯特森（Ulf Kristersson）續任總理，結束大選後長達 78 天的組閣僵局；先前兩名總理人選都遭國會否決。關鍵在中間黨 29 日決定改變立場，但該黨 25 名議員中仍有 7 人投反對票、2 人棄權；由溫和黨、基督教民主黨、中間黨與自由黨組成的新政府合計 136 席，屬少數政府。克里斯特森表示新內閣將由四黨黨魁共同承擔責任；社民黨黨魁安德森（Magdalena Andersson）則批評新政府脆弱不穩，社民黨、綠黨與左翼黨也指中間黨辜負了期待政黨輪替的選民。",
+    "en": "Sweden's parliament on November 30, in its third vote, re-elected Moderate leader Ulf Kristersson as prime minister, ending a 78-day deadlock after the election; two earlier candidates had been rejected. The turning point was the Centre Party's decision on November 29 to switch sides, though 7 of its 25 MPs still voted against and 2 abstained; the new government of the Moderates, Christian Democrats, Centre Party and Liberals holds 136 seats, making it a minority cabinet. Kristersson said the four party leaders would share responsibility in the new cabinet, while Social Democrat leader Magdalena Andersson called it weak and unstable, and the Social Democrats, Greens and Left Party said the Centre Party had let down voters who wanted a change of government."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202611300312.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "墨西哥南部6.8強震　首都響警報",
+    "en": "6.8 quake hits southern Mexico; alarms sound in capital"
+   },
+   "body": {
+    "zh": "美國地質調查所（USGS）指出，墨西哥南部恰帕斯州 30 日發生規模 6.8 地震，首都墨西哥市的地震警報隨即響起，部分地區感到輕微搖晃，有居民奔到街上避難。墨西哥總統薛恩鮑姆（Claudia Sheinbaum）在例行記者會上表示，目前尚未接獲災損通報，當局將進一步評估災情，特別是震央所在的恰帕斯州。",
+    "en": "A magnitude 6.8 earthquake struck Chiapas state in southern Mexico on November 30, according to the US Geological Survey, setting off the earthquake alarm in Mexico City, where some areas felt light shaking and residents ran into the streets. President Claudia Sheinbaum told her daily news conference there were no reports of damage so far and that authorities would carry out a fuller assessment, especially in Chiapas, where the quake was centred."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202611300307.aspx"
+    },
+    {
+     "name": {
+      "zh": "英文虎報",
+      "en": "The Standard (HK)"
+     },
+     "url": "https://www.thestandard.com.hk/news/article/350073/Morning-Recap-December-1-2026"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "愛沙尼亞關閉對俄邊境　5公路口岸停運",
+    "en": "Estonia shuts all five road crossings with Russia"
+   },
+   "body": {
+    "zh": "據新華社報導，愛沙尼亞自當地時間 30 日晚間 7 時（台灣時間 12 月 1 日凌晨 1 時）起，關閉與俄羅斯之間全部 5 個公路過境口岸，人員與車輛一律停止通行，這些口岸原本每天上午 7 時至晚間 7 時開放。內政部長塔羅表示沒有任何例外，政府將在 6 個月後重新評估，鐵路貨運則不受影響。外交部長查克納（Margus Tsahkna）在 11 月 15 日宣布這項措施時，愛沙尼亞方面指控俄方涉嫌策劃破壞當地一家無人機製造商。",
+    "en": "Estonia closed all five road border crossings with Russia to people and vehicles from 7 p.m. local time on November 30 (1 a.m. December 1 in Taiwan), according to Xinhua; the crossings had previously been open from 7 a.m. to 7 p.m. daily. Interior Minister Taro said there would be no exceptions and the government would review the measure after six months, while rail freight is not affected. When Foreign Minister Margus Tsahkna announced the step on November 15, Estonia accused Russia of an alleged plot to sabotage a local drone maker."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "新浪新聞（新華社）",
+      "en": "Sina News (Xinhua)"
+     },
+     "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wf0a.html"
+    },
+    {
+     "name": {
+      "zh": "半島電視台",
+      "en": "Al Jazeera"
+     },
+     "url": "https://www.aljazeera.com/amp/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "黃仁勳今赴國會約談　眾院情報委退出",
+    "en": "Huang faces House questioning; intelligence panel pulls out"
+   },
+   "body": {
+    "zh": "據中央社引述美國政治新聞網站 Politico 30 日報導，原定由眾院外交、中共問題特別委員會與情報委員會共同閉門約談輝達執行長黃仁勳，但情報委員會主席克勞福德（Rick Crawford）臨時退出，改由外交委員會主導；黃仁勳 12 月 1 日、法務長泰特（Tim Teter）2 日分別受詢，議題包括出口管制安排與國安疑慮，情報委員會民主黨首席議員海姆斯（Jim Himes）批評這是片面決定。輝達 30 日則宣布擴大國安與出口管制計畫，新設合規主管職位，並要求美國以外的新興雲端業者使用其 Fleet Intelligence 工具驗證晶片身分與所在位置，以防高階 AI 晶片遭非法轉運；黃仁勳在聲明中說，保護美國國家安全是公司的核心優先事項。",
+    "en": "Politico reported on November 30, as cited by CNA, that a closed-door session meant to be held jointly by the House Foreign Affairs Committee, the Select Committee on the CCP and the Intelligence Committee with Nvidia CEO Jensen Huang will go ahead without the Intelligence Committee, whose chairman Rick Crawford pulled out, leaving Foreign Affairs in the lead; Huang is to be questioned on December 1 and general counsel Tim Teter on December 2 on export-control arrangements and national-security concerns, and the Intelligence Committee's top Democrat Jim Himes called the move unilateral. Nvidia said on November 30 it was expanding its national-security and export-control programme, creating a new compliance leadership post and requiring non-US neocloud providers to use its Fleet Intelligence tool to verify chip identity and location, to stop high-end AI chips being diverted illegally; Huang said in a statement that protecting US national security is a core priority for the company."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612010005.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202611300311.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美政府示警企業　在中國經商風險升",
+    "en": "US warns firms of rising risks doing business in China"
+   },
+   "body": {
+    "zh": "美國國務院、國土安全部與貿易代表署 30 日聯合向企業發布警示，指北京今年陸續推出的新規擴大了對外國企業的管轄權，包括阻止外企把供應鏈移出中國、扣押跨國企業在中國的資產，以及對個人實施出境禁令，已從根本上改變外企面臨的風險。一名國務院高級官員表示，美國企業即使只是遵守美國法律、保護智慧財產權、進行盡職調查或自行調整供應鏈，都可能因此承擔更高風險；美方將透過外交管道向其他國家政府與企業分享這份警示。",
+    "en": "The US State Department, Department of Homeland Security and Office of the US Trade Representative jointly issued an advisory to businesses on November 30, saying new rules Beijing has rolled out this year widen its powers over foreign companies, including blocking firms from moving supply chains out of China, seizing multinationals' assets in the country and imposing exit bans on individuals, and have fundamentally changed the risks foreign firms face. A senior State Department official said US companies could face greater risk simply for complying with US law, protecting intellectual property, carrying out due diligence or making their own supply-chain decisions; Washington plans to share the advisory with other governments and businesses through its diplomatic network."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612010006.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "Anthropic延後新模型訓練　至少6週",
+    "en": "Anthropic delays next model's training by at least six weeks"
+   },
+   "body": {
+    "zh": "據彭博 30 日報導，AI 公司 Anthropic 執行長阿莫代（Dario Amodei）發文宣布，將下一代模型的預訓練延後至少 6 週以強化安全防護，若安全進展不如預期還可能再延，OpenAI 近期也曾做出類似延後。阿莫代並呼籲國會立法，要求 AI 開發商在以最新模型訓練下一代之前等待 60 至 90 天，並納入強制風險評估、外部評估人員進駐企業，以及授權政府叫停難以控制的模型等措施。他形容，在頂尖業者差距往往只有數月的競爭中，延後 6 週是非常重大的決定。",
+    "en": "Anthropic CEO Dario Amodei announced in an essay on November 30 that the AI company is delaying pretraining of its next-generation model by at least six weeks to strengthen safeguards, and may delay further if safety progress falls short, Bloomberg reported; OpenAI recently made a similar delay. Amodei also urged Congress to require AI developers to wait 60 to 90 days before using their latest model to train the next one, along with mandatory risk assessments, outside evaluators embedded at AI firms and government power to halt models too powerful to control easily. He described a six-week delay as a very significant decision in a race where the leading firms are often only months apart."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社（彭博）",
+      "en": "CNA (Bloomberg)"
+     },
+     "url": "https://www.cna.com.tw/news/ait/202612013001.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "輝達布局以色列　逾20萬顆GPU",
+    "en": "Nvidia plans over 200,000 GPUs in Israel"
+   },
+   "body": {
+    "zh": "據路透社 30 日報導，輝達計劃在以色列各地的 AI 基礎設施配置逾 20 萬顆 GPU，於 2030 年前陸續上線，北部一座大型園區正在興建，合作夥伴包括 Crusoe、Highrise AI、Nebius 與 SDS AI。輝達未透露投資金額，業界估計可能達數十億美元；公司表示，這將擴充以色列的 AI 算力，供研究人員、開發者、AI 實驗室、新創與大型企業使用，以色列總理尼坦雅胡則希望讓以色列成為全球 AI 領導者。",
+    "en": "Nvidia plans to deploy more than 200,000 GPUs across AI infrastructure in Israel, coming online before 2030, Reuters reported on November 30, with a large campus under construction in the north and partners including Crusoe, Highrise AI, Nebius and SDS AI. Nvidia did not disclose the cost, which industry sources estimate could run to billions of dollars; the company said the build-out will expand Israel's AI computing power for researchers, developers, AI labs, start-ups and large enterprises, while Prime Minister Benjamin Netanyahu wants Israel to become a global AI leader."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社（路透社）",
+      "en": "CNA (Reuters)"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612010004.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "伊拉克否認退出OPEC　爭取配額590萬桶",
+    "en": "Iraq denies OPEC exit, seeks 5.9m bpd quota"
+   },
+   "body": {
+    "zh": "據新華社報導，伊拉克石油部 30 日發表聲明，否認考慮暫停 OPEC 會籍或退出該組織，並稱與 OPEC 的協商積極且具建設性；先前有消息人士指出，伊拉克因產能評估與沙烏地阿拉伯出現分歧，正考慮退出。伊拉克主管能源的副總理曼達拉維同日表示，伊方爭取將 2027 年原油配額提高到每日 590 萬桶，初步產能評估只給予每日 490 萬桶，伊方認為過低。",
+    "en": "Iraq's Oil Ministry said in a statement on November 30 that it is not considering suspending its OPEC membership or leaving the group, calling talks with OPEC positive and constructive, Xinhua reported; sources had earlier said Baghdad was weighing an exit after a dispute with Saudi Arabia over capacity assessments. Deputy Prime Minister for energy Mohsen Mandalawi said the same day that Iraq is seeking to raise its 2027 crude quota to 5.9 million barrels per day, while a preliminary capacity assessment put it at 4.9 million bpd, which Iraq considers too low."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "新浪新聞（新華社）",
+      "en": "Sina News (Xinhua)"
+     },
+     "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wf0a.html"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-11-30",
+   "close": 41119.55,
+   "change": 1811.47,
+   "pct": 4.61,
+   "open": 39904.07,
+   "high": 41208.27,
+   "low": 39904.07,
+   "prev": 39308.08,
+   "turnover": {
+    "zh": "9,955.97 億元",
+    "en": "NT$995.60 billion"
+   },
+   "breadth": {
+    "up": 804,
+    "down": 238,
+    "flat": 68
+   },
+   "headline": {
+    "zh": "選後行情　台股狂飆1811點",
+    "en": "Post-election rally: TAIEX soars 1,811 points"
+   },
+   "body": {
+    "zh": "加權指數 30 日以 39,904.07 點開出，並為全日最低，盤中最高 41,208.27 點，終場大漲 1,811.47 點（4.61%）收 41,119.55 點，為史上第 4 大漲點，重回 4 萬點並站上年線與月線；成交值 9,955.97 億元，上市 804 家上漲、238 家下跌、68 家平盤。台積電漲 100 元（4.59%）收 2,280 元，聯發科漲 8.56% 至 3,995 元，鴻海漲 3.88% 至 227.5 元，台達電漲 3.56% 至 1,165 元，日月光投控漲 9.53% 至 563 元；櫃買指數大漲 17.32 點（6.06%）收 303.09 點。市場人士指出，九合一選舉落幕消除政治不確定性，加上美股科技股反彈，外資結束連 10 日賣超，MSCI 指數調整收盤生效使尾盤單筆成交達 2,714.66 億元；不過 11 月全月加權指數仍重挫 4,092.28 點（9.05%）。",
+    "en": "The TAIEX opened at 39,904.07 on November 30, which was also the day's low, rose as high as 41,208.27 and closed up 1,811.47 points (4.61%) at 41,119.55, the fourth-largest point gain on record, getting back above 40,000 and its 240-day and 20-day moving averages; turnover was NT$995.60 billion, with 804 listed stocks up, 238 down and 68 unchanged. TSMC rose NT$100 (4.59%) to NT$2,280, MediaTek 8.56% to NT$3,995, Hon Hai 3.88% to NT$227.5, Delta Electronics 3.56% to NT$1,165 and ASE Technology 9.53% to NT$563; the TPEx index jumped 17.32 points (6.06%) to 303.09. Traders said the end of the local elections removed political uncertainty and a rebound in US tech stocks helped end ten straight days of foreign net selling, while MSCI index changes taking effect at the close produced a final-auction trade of NT$271.47 billion; for November as a whole, however, the TAIEX still fell 4,092.28 points (9.05%)."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": 342.86
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": 116.02
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": 69.93
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": 528.81,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資買超 342.86 億元，結束連續 10 日賣超；投信買超 116.02 億元；自營商合計買超 69.93 億元（來源未分列自行買賣與避險），三大法人合計買超 528.81 億元。期貨方面，據新頭殼整理，外資台指期淨空單增加 2,480 口至 109,983 口。",
+    "en": "Foreign investors bought a net NT$34.29 billion, ending ten straight days of net selling; investment trusts bought NT$11.60 billion and dealers NT$6.99 billion (sources did not split proprietary and hedging trades), for a combined net purchase of NT$52.88 billion. In futures, per Newtalk, foreign investors' net short position in TAIEX futures rose by 2,480 contracts to 109,983."
+   },
+   "otc": {
+    "close": 303.09,
+    "change": 17.32,
+    "pct": 6.06
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202611300119.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202611300104.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202611300138.aspx"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 股市（中央社）",
+      "en": "Yahoo Finance TW (CNA)"
+     },
+     "url": "https://tw.stock.yahoo.com/news/%E6%AB%83%E8%B2%B7%E7%9B%A4%E5%BE%8C-%E6%BC%B217-32%E9%BB%9E-055627204.html"
+    },
+    {
+     "name": {
+      "zh": "新頭殼",
+      "en": "Newtalk"
+     },
+     "url": "https://newtalk.tw/news/view/2026-11-30/1074626"
+    },
+    {
+     "name": {
+      "zh": "年代新聞",
+      "en": "Era News"
+     },
+     "url": "https://www.eracom.com.tw/EraNews/Home/Finance/2026-11-30/2542013.html"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 股市",
+      "en": "Yahoo Finance TW"
+     },
+     "url": "https://tw.stock.yahoo.com/news/%E9%81%B8%E5%BE%8C%E6%B3%95%E4%BA%BA%E9%BD%8A%E8%B2%B7%E8%A1%9D%E5%87%BA%E5%8F%B2%E4%B8%8A%E7%AC%AC%E5%9B%9B%E5%A4%A7%E6%BC%B2%E9%BB%9E%EF%BC%81%E5%8F%B0%E8%82%A1%E5%96%AE%E6%9C%88%E9%87%8D%E6%8C%AB4092%E9%BB%9E%E5%89%B5%E3%80%8C%E5%8F%B2%E4%B8%8A%E6%9C%80%E6%85%9811%E6%9C%88%E3%80%8D%EF%BD%9Cyahoo%E8%B2%A1%E7%B6%93%E6%8E%83%E6%8F%8F-091004001.html"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-11-30",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 50823.73,
+     "change": 48.79,
+     "pct": 0.1
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7344.73,
+     "change": 47.24,
+     "pct": 0.65
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 24479.21,
+     "change": 349.71,
+     "pct": 1.45
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9438.71,
+     "change": 252.0,
+     "pct": 2.74
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 365.37,
+     "change": 12.03,
+     "pct": 3.4
+    }
+   ],
+   "headline": {
+    "zh": "AI股續彈　費半漲2.74%",
+    "en": "AI rebound continues; SOX up 2.74%"
+   },
+   "body": {
+    "zh": "美股 11 月最後一個交易日 30 日收高，AI 與半導體股延續反彈：道瓊小漲 48.79 點（0.10%）收 50,823.73 點，標普 500 漲 0.65%，那斯達克漲 1.45%，費城半導體指數漲 2.74%，台積電 ADR 漲 3.40% 收 365.37 美元。Alphabet 漲逾 7%，Anthropic 大漲約 16%，美光漲 6.73%，輝達漲 1.37%，蘋果與微軟則分別下跌 1.27%、1.15%。不過全月標普 500 下跌 3.1%，為 2008 年以來表現最差的 11 月，那指月跌 3.8%；市場普遍預期聯準會下週升息，並關注 12 月 4 日公布的 11 月就業報告。",
+    "en": "US stocks closed higher on November 30, the last trading day of the month, as AI and chip stocks extended their rebound: the Dow edged up 48.79 points (0.10%) to 50,823.73, the S&P 500 rose 0.65%, the Nasdaq 1.45% and the SOX 2.74%, while the TSMC ADR gained 3.40% to US$365.37. Alphabet rose more than 7%, Anthropic jumped about 16%, Micron 6.73% and Nvidia 1.37%, while Apple and Microsoft fell 1.27% and 1.15%. For the month, though, the S&P 500 lost 3.1%, its worst November since 2008, and the Nasdaq fell 3.8%; markets widely expect a Fed rate hike next week and are watching the November jobs report due December 4."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "LTN Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5658913"
+    },
+    {
+     "name": {
+      "zh": "世界日報",
+      "en": "World Journal"
+     },
+     "url": "https://www.worldjournal.com/wj/story/121208/9912071"
+    },
+    {
+     "name": {
+      "zh": "FTNN 新聞網",
+      "en": "FTNN"
+     },
+     "url": "https://www.ftnn.com.tw/news/601252"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 股市（中央社）",
+      "en": "Yahoo Finance TW (CNA)"
+     },
+     "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr30%E6%97%A5%E4%B8%8A%E6%BC%B212-03%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%853-40-%E6%8A%98%E5%8F%B0%E8%82%A12407-50%E5%85%83-214111649.html"
+    },
+    {
+     "name": {
+      "zh": "The Motley Fool",
+      "en": "The Motley Fool"
+     },
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "週二 12/1（美東）",
+     "en": "Tue, Dec 1 (ET)"
+    },
+    "text": {
+     "zh": "黃仁勳接受眾院外交與中共問題特別委員會閉門約談；12/2 輝達法務長受詢",
+     "en": "Huang questioned behind closed doors by House Foreign Affairs and China committees; Nvidia's general counsel on Dec 2"
+    }
+   },
+   {
+    "time": {
+     "zh": "週四 12/3（美東）",
+     "en": "Thu, Dec 3 (ET)"
+    },
+    "text": {
+     "zh": "黃仁勳出席參院銀行委員會公開聽證",
+     "en": "Huang testifies at a public Senate Banking Committee hearing"
+    }
+   },
+   {
+    "time": {
+     "zh": "週五 12/4（美東）",
+     "en": "Fri, Dec 4 (ET)"
+    },
+    "text": {
+     "zh": "美國公布 11 月非農就業報告",
+     "en": "US releases November jobs report"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/aopl/202612010005.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5658913"
+   },
+   {
+    "name": {
+     "zh": "The Motley Fool",
+     "en": "The Motley Fool"
+    },
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-11-24",
+     40122.35
+    ],
+    [
+     "2026-11-25",
+     38195.43
+    ],
+    [
+     "2026-11-26",
+     39151.81
+    ],
+    [
+     "2026-11-27",
+     39308.08
+    ],
+    [
+     "2026-11-30",
+     41119.55
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-11-23",
+     24089.56
+    ],
+    [
+     "2026-11-24",
+     23733.54
+    ],
+    [
+     "2026-11-25",
+     23585.8
+    ],
+    [
+     "2026-11-27",
+     24129.5
+    ],
+    [
+     "2026-11-30",
+     24479.21
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-11-23",
+     9588.05
+    ],
+    [
+     "2026-11-24",
+     8832.5
+    ],
+    [
+     "2026-11-25",
+     8774.86
+    ],
+    [
+     "2026-11-27",
+     9186.71
+    ],
+    [
+     "2026-11-30",
+     9438.71
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值；美股 11 月 26 日感恩節休市，故美股指數無該日資料點。",
+   "en": "All points shown are published closing values; none are derived. US markets were closed on Nov 26 for Thanksgiving, so the US indexes have no point for that day."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "Yahoo 新聞",
+     "en": "Yahoo News TW"
+    },
+    "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E8%B7%8C1165%E9%BB%9E%E5%AE%88%E4%BD%8F10%E6%97%A5%E7%B7%9A-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%8C%AB55%E5%85%83-070552147.html"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5639091"
+   },
+   {
+    "name": {
+     "zh": "中天新聞網",
+     "en": "CTi News"
+    },
+    "url": "https://ctinews.com/news/items/14a12Lvoxk"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6664477"
+   },
+   {
+    "name": {
+     "zh": "聯合新聞網",
+     "en": "UDN"
+    },
+    "url": "https://udn.com/news/story/6811/9885461"
+   },
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Next Apple News"
+    },
+    "url": "https://news.nextapple.com/finance/20261119/D5668A473D862BBC70D1A2D2EB154ABC"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611190149.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5647048"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611200157.aspx"
+   },
+   {
+    "name": {
+     "zh": "中時新聞網",
+     "en": "China Times"
+    },
+    "url": "https://www.chinatimes.com/realtimenews/20261121000782-260410"
+   },
+   {
+    "name": {
+     "zh": "Yahoo 股市（中央社）",
+     "en": "Yahoo Finance TW (CNA)"
+    },
+    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E6%BC%B2778-60%E9%BB%9E-055218204.html"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611240012.aspx"
+   },
+   {
+    "name": {
+     "zh": "Yahoo 股市（中央社）",
+     "en": "Yahoo Finance TW (CNA)"
+    },
+    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E6%BC%B23310-46%E9%BB%9E-054610731.html"
+   },
+   {
+    "name": {
+     "zh": "工商時報",
+     "en": "Commercial Times"
+    },
+    "url": "https://www.ctee.com.tw/news/20261125700361-430702"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611250141.aspx"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/123398/9902571"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5653621"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611260262.aspx"
+   },
+   {
+    "name": {
+     "zh": "Yahoo 股市（中央社）",
+     "en": "Yahoo Finance TW (CNA)"
+    },
+    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E6%BC%B2156-27%E9%BB%9E-055247704.html"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5655972"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611300119.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5658913"
+   }
+  ]
+ }
+}

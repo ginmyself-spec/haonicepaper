@@ -1,6 +1,13 @@
 {
- "latest": "2026-11-30",
+ "latest": "2026-12-01",
  "days": [
+  {
+   "date": "2026-12-01",
+   "summary": {
+    "zh": "美軍炸伊朗布雷艇；台股飆1811點",
+    "en": "US hits Iranian mine-layer; TAIEX soars 1,811"
+   }
+  },
   {
    "date": "2026-11-30",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "利雅德高樓再遇襲；台股飆3310點費半挫7.9%",
     "en": "Riyadh tower hit again; TAIEX up 3,310, SOX down 7.9%"
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "summary": {
-    "zh": "黃仁勳回任費半飆14%；台股彈778點",
-    "en": "Huang returns, SOX soars 14%; TAIEX up 778"
    }
   }
  ]
