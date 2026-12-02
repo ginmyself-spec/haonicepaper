@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-01",
+ "latest": "2026-12-02",
  "days": [
+  {
+   "date": "2026-12-02",
+   "summary": {
+    "zh": "三油輪荷莫茲觸雷；台股連4紅漲420點",
+    "en": "Iran: 3 tankers hit mines; TAIEX up 420"
+   }
+  },
   {
    "date": "2026-12-01",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "301台灣列最低級距；飛彈射向利雅德遭攔截",
     "en": "Taiwan in lowest 301 tier; missiles aimed at Riyadh downed"
-   }
-  },
-  {
-   "date": "2026-11-25",
-   "summary": {
-    "zh": "利雅德高樓再遇襲；台股飆3310點費半挫7.9%",
-    "en": "Riyadh tower hit again; TAIEX up 3,310, SOX down 7.9%"
    }
   }
  ]
