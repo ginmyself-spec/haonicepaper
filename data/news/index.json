@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-02",
+ "latest": "2026-12-03",
  "days": [
+  {
+   "date": "2026-12-03",
+   "summary": {
+    "zh": "俄猛襲烏克蘭19死；台股回檔288點",
+    "en": "Russian strikes kill 19 in Ukraine; TAIEX down 288"
+   }
+  },
   {
    "date": "2026-12-02",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "科威特遇襲2義人亡；台股反彈956點",
     "en": "Kuwait strike kills 2 Italians; TAIEX up 956"
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "summary": {
-    "zh": "301台灣列最低級距；飛彈射向利雅德遭攔截",
-    "en": "Taiwan in lowest 301 tier; missiles aimed at Riyadh downed"
    }
   }
  ]

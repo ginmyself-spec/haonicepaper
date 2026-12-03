@@ -1,0 +1,781 @@
+{
+ "date": "2026-12-03",
+ "updated": "2026-12-03T08:01:17+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "俄猛襲烏克蘭19死；台股回檔288點",
+  "en": "Russian strikes kill 19 in Ukraine; TAIEX down 288"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "俄猛襲烏克蘭至少19死　德國使館受損",
+    "en": "Russian strikes kill 19 in Ukraine; German embassy damaged"
+   },
+   "body": {
+    "zh": "俄羅斯 2 日對烏克蘭多座城市發動攻擊，據路透統計至少 19 人罹難，其中哈爾科夫一處擁擠的巴士站遭擊中、6 人死亡，基輔整天遭無人機轟炸、10 人喪生。德國駐基輔大使館對街的車輛中彈起火，鄰近建築窗戶震碎，國家歌劇院也受損；德國外長瓦德富爾批評普丁無意談判、只想持續轟炸。美國國務卿盧比歐同日在布魯塞爾北約外長會議上警告，戰火外溢至其他國家的風險升高；俄方則否認蓄意攻擊平民。",
+    "en": "Russia attacked several Ukrainian cities on December 2, killing at least 19 people according to Reuters, including 6 at a crowded bus station in Kharkiv and 10 in Kyiv during a day of constant drone strikes. Vehicles across the street from the German embassy in Kyiv were hit and set ablaze, shattering nearby windows, and the national opera house was also damaged; German Foreign Minister Johann Wadephul said Putin did not want to negotiate but to keep bombing. US Secretary of State Marco Rubio warned the same day at a NATO foreign ministers' meeting in Brussels that the risk of the war spreading to other countries was growing; Russia denies deliberately targeting civilians."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "GV Wire（路透）",
+      "en": "GV Wire (Reuters)"
+     },
+     "url": "https://gvwire.com/2026/12/02/germany-embassy-damaged-as-russia-pounds-ukraine-killing-19/"
+    },
+    {
+     "name": {
+      "zh": "半島電視台",
+      "en": "Al Jazeera"
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "艾普斯坦檔案新法過參院　送交川普",
+    "en": "Senate passes Epstein files bill, sending it to Trump"
+   },
+   "body": {
+    "zh": "美國參議院 2 日（台北時間 3 日）無異議通過法案，要求公開更多性犯罪者艾普斯坦相關檔案；眾議院前一天才以 419 票對 4 票通過。新法允許各州檢察長、被害人與國會議員就司法部未公開的內容提出法律挑戰，被害人也可取得與自身相關的未遮蔽檔案。推動者、共和黨眾議員馬西指司法部扣留約 300 萬件檔案，司法部則反對法案，認為可能違反法院命令並曝光被害人身分；川普須在 10 天內（不含週日）決定簽署或否決，逾期未處理將自動生效。",
+    "en": "The US Senate unanimously passed a bill on December 2 (December 3 Taipei time) requiring the release of more files on sex offender Jeffrey Epstein, a day after the House approved it 419 to 4. The bill lets state attorneys general, victims and members of Congress legally challenge the Justice Department's withholding of material, and gives victims access to unredacted files related to them. Its backer, Republican Rep. Thomas Massie, says the department is withholding about 3 million documents, while the department opposes the bill, saying it may breach court orders and expose victims' identities; Trump has 10 days, excluding Sundays, to sign or veto it, or it becomes law automatically."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612030012.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "伊朗稱再有2油輪觸雷　揚言報復區域能源",
+    "en": "Iran says 2 more tankers hit mines, warns on regional energy"
+   },
+   "body": {
+    "zh": "伊朗革命衛隊海軍宣稱，2 日夜間再有 2 艘油輪在荷莫茲海峽一帶觸雷起火，一艘位於阿曼蘇哈爾港附近、一艘在海峽東段，並警告使用未經德黑蘭授權航道的船隻將承擔後果；西方監測機構統計的事件數少於伊方說法。伊朗武裝部隊參謀長表示，若伊朗能源設施遭攻擊，報復範圍將擴及整個區域的能源基礎設施；伊朗外交部也稱美國的海上封鎖與制裁屬侵略行為。據 CNBC 引述 Kpler 數據，過去 5 天平均每天僅約 10 艘船通過海峽，為 5 月以來最低。",
+    "en": "Iran's Revolutionary Guards navy said two more tankers struck mines and caught fire around the Strait of Hormuz on the night of December 2, one near Oman's Sohar port and one in the eastern part of the strait, warning that ships using routes not authorised by Tehran would face consequences; Western monitors have counted fewer incidents than Iran has claimed. Iran's armed forces chief of staff said that any attack on Iranian energy facilities would bring retaliation against energy infrastructure across the region, and the foreign ministry called the US naval blockade and sanctions an act of aggression. Kpler data cited by CNBC show only about 10 ships a day transited the strait over the past five days, the fewest since May."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6678661"
+    },
+    {
+     "name": {
+      "zh": "The Factum",
+      "en": "The Factum"
+     },
+     "url": "https://thefactum.ai/articles/7567d882-d47b-4f2c-b31a-7b2a948b4ff5"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "金正恩結束首次國是訪中　搭專列返國",
+    "en": "Kim ends first state visit to China, heads home by train"
+   },
+   "body": {
+    "zh": "韓聯社 3 日引述消息人士報導，北韓領導人金正恩已結束首次以國是訪問規格的訪中行程，研判 2 日深夜在天津搭乘專用列車返國，外界預料 3 日上午經丹東進入新義州。金正恩 1 日抵達北京，與習近平連續兩天會談，北韓官媒稱雙方同意共同維護主權與安全；北京與平壤均未公布返程路線。據韓國 SBS 報導，美國國務卿盧比歐表示川普並不急於舉行美朝峰會，若有機會雙方會見面，但目前沒有排定會晤。",
+    "en": "Yonhap reported on December 3, citing sources, that North Korean leader Kim Jong Un had wrapped up his first state visit to China and was believed to have boarded his private train in Tianjin late on December 2, with observers expecting him to cross from Dandong into Sinuiju on the morning of December 3. Kim arrived in Beijing on December 1 and held talks with Xi Jinping on two consecutive days, with North Korean state media saying the two agreed to jointly safeguard sovereignty and security; neither government disclosed his return route. According to Korea's SBS, US Secretary of State Marco Rubio said Trump is not desperate for a US-North Korea summit and the two would meet if an opportunity arose, but no meeting is scheduled."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612030008.aspx"
+    },
+    {
+     "name": {
+      "zh": "韓國SBS",
+      "en": "SBS (Korea)"
+     },
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008875138"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "川普促國會通過1.5兆美元國防預算",
+    "en": "Trump urges Congress to pass $1.5 trillion defense budget"
+   },
+   "body": {
+    "zh": "美國總統川普 2 日（台北時間 3 日清晨）在社群平台真實社群發文，呼籲參眾兩院通過軍方已提出逾一年的 1.5 兆美元國防預算，並稱這個數字不應被刪減。川普以中國軍費持續增加為由，聲稱中國含補貼在內的軍事支出超過 4 兆美元、創歷史新高，此數字為川普個人說法，報導未予證實。川普表示，沒有這筆預算美國將面臨非常危險的處境；中方暫未回應。",
+    "en": "US President Donald Trump posted on Truth Social on December 2 (early December 3 Taipei time) urging both chambers of Congress to pass the US$1.5 trillion defense budget the military has sought for more than a year, saying the figure should not be cut. Citing China's rising military spending, Trump claimed Beijing's defense outlays including subsidies exceed US$4 trillion, a record; the figure is Trump's own claim and was not verified in the report. He said that without the budget the US would face a very dangerous situation; there was no immediate response from China."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612030013.aspx"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "黃仁勳今赴參院公開作證　輝達挫約3%",
+    "en": "Huang faces public Senate hearing; Nvidia falls about 3%"
+   },
+   "body": {
+    "zh": "輝達執行長黃仁勳預定美東時間 3 日上午 10 時（台北時間 3 日晚間 11 時）出席參議院銀行委員會聽證，這是他首次就晶片流向中國案公開接受兩黨議員質詢。1 日長達近 12 小時的眾院閉門約談後，民主黨眾議員米克斯表示，黃仁勳首度承認知道有晶片被轉運至中國，與先前說法不同；路透另報導司法部已向輝達發出傳票，協助調查晶片走私案，司法部長布蘭許 2 日則表示輝達配合調查、並非調查對象。輝達股價 2 日下跌約 3%，商務部長盧特尼克另將於 17 日接受參院銀行委員會閉門宣誓詢問。",
+    "en": "Nvidia CEO Jensen Huang is due before the Senate Banking Committee at 10 a.m. ET on December 3 (11 p.m. Taipei time), his first public questioning by lawmakers of both parties over chips reaching China. After a closed-door House interview of nearly 12 hours on December 1, Democratic Rep. Gregory Meeks said Huang acknowledged for the first time that he knew some chips had been transshipped to China, a shift from earlier denials; Reuters also reported that the Justice Department had subpoenaed Nvidia for help in chip-smuggling probes, while Attorney General Todd Blanche said on December 2 that Nvidia is cooperating and is not a target. Nvidia shares fell about 3% on December 2, and Commerce Secretary Howard Lutnick is set to face sworn, closed-door Senate Banking questioning on December 17."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "公視新聞網",
+      "en": "PTS News"
+     },
+     "url": "https://news.pts.org.tw/article/838341"
+    },
+    {
+     "name": {
+      "zh": "英文虎報（路透）",
+      "en": "The Standard (Reuters)"
+     },
+     "url": "https://www.thestandard.com.hk/world/article/350307/US-DOJ-sends-subpoenas-to-Nvidia-for-help-in-chip-smuggling-probes-source-says"
+    },
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "LTN Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5661334"
+    },
+    {
+     "name": {
+      "zh": "新浪新聞",
+      "en": "Sina News"
+     },
+     "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wjs0.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "荷莫茲再傳觸雷　國際油價連2日收高",
+    "en": "More Hormuz mine claims; oil rises for second day"
+   },
+   "body": {
+    "zh": "伊朗宣稱荷莫茲海峽一帶再有油輪觸雷，國際油價 2 日震盪收高、連續第 2 天上漲：西德州原油 1 月期貨漲 0.58 美元（0.7%）收每桶 86.99 美元，布蘭特原油 2 月期貨漲 0.54 美元（0.6%）收 95.33 美元。美國能源資訊署（EIA）數據顯示，截至 11 月 27 日當週原油庫存增加 330 萬桶至 4.222 億桶，遠多於路透調查預估的增加約 36 萬桶，限制油價漲幅。分析師指出，布蘭特能否突破 100 美元，取決於油輪遇襲是否演變為實際出口中斷。",
+    "en": "Oil prices ended choppy trading higher on December 2 for a second straight gain after Iran claimed more tanker mine strikes near the Strait of Hormuz: WTI January futures rose US$0.58 (0.7%) to US$86.99 a barrel and Brent February futures gained US$0.54 (0.6%) to US$95.33. US Energy Information Administration data showed crude inventories rose 3.3 million barrels to 422.2 million in the week to November 27, far more than the roughly 363,000-barrel build analysts polled by Reuters expected, capping gains. Analysts said whether Brent can break US$100 depends on whether the tanker attacks turn into actual export disruptions."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://cna.com.tw/news/afe/202612030014.aspx"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6678661"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美11月ADP增7.6萬人　升息機率近9成",
+    "en": "US ADP adds 76,000 jobs; Fed hike odds near 90%"
+   },
+   "body": {
+    "zh": "美國薪資服務公司 ADP 2 日公布，11 月民間就業增加 7.6 萬人，與市場預期大致相符，10 月數據則由 8.6 萬人下修至 6.7 萬人；服務業增 7.3 萬人，教育與醫療業增 4 萬人居冠，製造業與專業商業服務各減 5,000 人。全體受僱者基本薪資年增 3.3%。數據公布後，芝商所 FedWatch 工具顯示聯準會 12 月會議升息 1 碼的機率約 89%，市場接著關注 4 日公布的 11 月非農就業報告，經濟學家預估新增 9 萬人。",
+    "en": "Payroll processor ADP said on December 2 that private employers added 76,000 jobs in November, broadly in line with forecasts, while October was revised down to 67,000 from 86,000; services added 73,000, led by 40,000 in education and health, while manufacturing and professional and business services each shed 5,000. Base pay for all workers rose 3.3% year on year. After the release, CME's FedWatch tool put the odds of a quarter-point Fed rate hike at the December meeting at about 89%, and markets now turn to the November jobs report on December 4, where economists expect 90,000 new jobs."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6678400"
+    },
+    {
+     "name": {
+      "zh": "工商時報",
+      "en": "Commercial Times"
+     },
+     "url": "https://www.ctee.com.tw/news/20261203700059-439901"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "股神巴菲特辭世　享耆壽96歲",
+    "en": "Warren Buffett, the 'Oracle of Omaha,' dies at 96"
+   },
+   "body": {
+    "zh": "波克夏海瑟威公司於美國時間 1 日（台北時間 2 日上午）發布聲明，證實傳奇投資人巴菲特辭世，享耆壽 96 歲。巴菲特已於 2025 年底卸下執行長職務，交棒長年副手阿貝爾；阿貝爾表示，歷史將記載巴菲特為有史以來最偉大的投資人。據報導，巴菲特依遺產規畫將其餘波克夏持股捐作慈善，由三名子女負責管理。",
+    "en": "Berkshire Hathaway confirmed in a statement on December 1 US time (the morning of December 2 in Taipei) that legendary investor Warren Buffett had died at the age of 96. Buffett had stepped down as chief executive at the end of 2025, handing the role to his longtime deputy Greg Abel, who said history will record Buffett as the greatest investor ever. Under his estate plan, Buffett's remaining Berkshire shares are to go to charity, managed by his three children, according to reports."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "LTN Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5660109"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/6811/9914477"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "日經：AI伺服器大廠現金流吃緊",
+    "en": "Nikkei: AI server makers squeezed on cash flow"
+   },
+   "body": {
+    "zh": "經濟日報 3 日整理日經報導指出，全球前十大 AI 伺服器製造商中，有 9 家今年前三季累計自由現金流為負值，包括鴻海、緯創、緯穎、和碩與英業達，且十家業者第 3 季庫存都升至多年高點。另一方面，輝達 2 日在華府 GTC 大會發表定位企業代理型 AI 工作負載的 Vera RTX PRO 伺服器平台，技嘉、仁寶等台廠隨即宣布推出相應產品。",
+    "en": "Economic Daily News reported on December 3, citing Nikkei, that nine of the world's ten largest AI server makers had negative cumulative free cash flow in the first three quarters of this year, including Hon Hai, Wistron, Wiwynn, Pegatron and Inventec, and that all ten lifted third-quarter inventories to multi-year highs. Separately, Nvidia unveiled its Vera RTX PRO server platform for enterprise agentic AI workloads at its GTC conference in Washington on December 2, and Taiwanese firms including Gigabyte and Compal quickly announced matching products."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5607/9916875"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-02",
+   "close": 41252.01,
+   "change": -288.03,
+   "pct": -0.69,
+   "open": 42262.38,
+   "high": 42655.36,
+   "low": 40884.15,
+   "prev": 41540.04,
+   "turnover": {
+    "zh": "9,919.32 億元",
+    "en": "NT$991.93 billion"
+   },
+   "breadth": {
+    "up": 217,
+    "down": 826,
+    "flat": 66
+   },
+   "headline": {
+    "zh": "盤中震盪逾1,770點　收跌288點止4連紅",
+    "en": "TAIEX swings 1,771 points, ends 4-day rise"
+   },
+   "body": {
+    "zh": "加權指數 2 日以 42,262.38 點開高，盤中一度大漲逾 1,100 點至 42,655.36 點，隨後賣壓湧現，最低下探 40,884.15 點，終場下跌 288.03 點（0.69%）收 41,252.01 點，結束連 4 日漲勢，全日高低差約 1,771 點；成交值 9,919.32 億元，上市 217 家上漲、826 家下跌、66 家平盤。台積電逆勢上漲 30 元（1.32%）收 2,310 元，聯發科跌 235 元（5.65%）至 3,925 元，台達電跌 3.43% 至 1,125 元，大立光跌 7.36% 至 4,405 元，鴻海跌逾 1%；櫃買指數下跌 6.54 點（2.06%）收 310.92 點。市場人士指出，美股前一日上漲帶動早盤買氣，但高檔獲利了結賣壓出籠，加上市場對美國非農就業、聯準會 10 日利率決策與晶片出口管制仍有疑慮，中小型股賣壓沉重。",
+    "en": "The TAIEX opened higher at 42,262.38 on December 2 and jumped more than 1,100 points to 42,655.36 before selling set in, sliding to a low of 40,884.15 and closing down 288.03 points (0.69%) at 41,252.01, ending a four-day winning streak after a roughly 1,771-point intraday swing; turnover was NT$991.93 billion, with 217 listed stocks up, 826 down and 66 unchanged. TSMC bucked the trend, rising NT$30 (1.32%) to NT$2,310, while MediaTek fell NT$235 (5.65%) to NT$3,925, Delta Electronics lost 3.43% to NT$1,125, Largan dropped 7.36% to NT$4,405 and Hon Hai fell more than 1%; the TPEx index slid 6.54 points (2.06%) to 310.92. Traders said gains on Wall Street the previous day lifted early buying, but profit-taking at higher levels emerged, and lingering uncertainty over US payrolls, the Fed's December 10 rate decision and chip export controls weighed heavily on small and mid-caps."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": -2.67
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": 49.01
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": -56.94
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": -10.6,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資賣超 2.67 億元，中止連 2 日買超，但反手買超台積電；投信買超 49.01 億元，連 7 日買超；自營商合計賣超 56.94 億元（據新頭殼，自行買賣賣超 32.13 億元、避險賣超 24.81 億元），三大法人合計賣超 10.6 億元。期貨方面，據新頭殼整理，外資台指期淨空單減少 2,509 口至 108,075 口。",
+    "en": "Foreign investors sold a net NT$0.27 billion, ending a two-day buying streak, though they were net buyers of TSMC; investment trusts bought NT$4.90 billion, their seventh straight day of net buying; dealers sold NT$5.69 billion in total (per Newtalk, NT$3.21 billion proprietary and NT$2.48 billion hedging), for a combined net sale of NT$1.06 billion. In futures, per Newtalk, foreign investors' net short position in TAIEX futures fell by 2,509 contracts to 108,075."
+   },
+   "otc": {
+    "close": 310.92,
+    "change": -6.54,
+    "pct": -2.06
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612020152.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612020191.aspx"
+    },
+    {
+     "name": {
+      "zh": "三立新聞網",
+      "en": "SETN"
+     },
+     "url": "https://inews.setn.com/news/1948068"
+    },
+    {
+     "name": {
+      "zh": "新頭殼",
+      "en": "Newtalk"
+     },
+     "url": "https://newtalk.tw/news/view/2026-12-02/1075066"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6678321"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-02",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 51257.32,
+     "change": 321.99,
+     "pct": 0.63
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7401.26,
+     "change": -2.94,
+     "pct": -0.04
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 24689.01,
+     "change": -111.04,
+     "pct": -0.45
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9626.8,
+     "change": -256.39,
+     "pct": -2.59
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 370.61,
+     "change": -7.71,
+     "pct": -2.04
+    }
+   ],
+   "headline": {
+    "zh": "AI股賣壓再起　費半跌2.59%　道瓊7連漲",
+    "en": "AI selling returns; SOX falls 2.59%, Dow up 7th day"
+   },
+   "body": {
+    "zh": "美股 2 日漲跌互見，AI 類股賣壓再現：道瓊上漲 321.99 點（0.63%）收 51,257.32 點，連 7 個交易日上漲，為 2025 年 5 月以來最長漲勢；標普 500 微跌 0.04%，那斯達克跌 0.45%，費城半導體指數下挫 2.59%，台積電 ADR 跌 7.71 美元（2.04%）收 370.61 美元。輝達在黃仁勳國會約談後下跌約 3%，英特爾跌 3.26%、高通跌 2.38%、Sandisk 跌約 4%；安進漲逾 3%、聯合健康漲逾 2%，醫療與金融股撐起道瓊。11 月 ADP 民間就業溫和成長，芝商所 FedWatch 顯示市場預期聯準會下週升息 1 碼，焦點轉向週五的非農就業報告。",
+    "en": "US stocks were mixed on December 2 as selling in AI shares returned: the Dow rose 321.99 points (0.63%) to 51,257.32 for a seventh straight gain, its longest run since May 2025, while the S&P 500 slipped 0.04%, the Nasdaq fell 0.45%, the SOX dropped 2.59% and the TSMC ADR lost US$7.71 (2.04%) to US$370.61. Nvidia fell about 3% after Jensen Huang's congressional interview, Intel lost 3.26%, Qualcomm 2.38% and Sandisk about 4%, while Amgen gained more than 3% and UnitedHealth more than 2% as healthcare and financials lifted the Dow. November ADP private payrolls showed modest growth, CME's FedWatch indicated markets expect a quarter-point Fed hike next week, and attention shifts to Friday's jobs report."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "LTN Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5661334"
+    },
+    {
+     "name": {
+      "zh": "英文虎報",
+      "en": "The Standard (HK)"
+     },
+     "url": "https://www.thestandard.com.hk/news/article/350310/Morning-Recap-December-3-2026"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "週四 12/3 晚間",
+     "en": "Thu, Dec 3, evening"
+    },
+    "text": {
+     "zh": "美國公布 11 月綜合 PMI 及每週初領失業救濟金人數",
+     "en": "US November composite PMI and weekly jobless claims"
+    }
+   },
+   {
+    "time": {
+     "zh": "週四 12/3 23:00",
+     "en": "Thu, Dec 3, 23:00"
+    },
+    "text": {
+     "zh": "黃仁勳出席美國參議院銀行委員會公開聽證",
+     "en": "Jensen Huang at public US Senate Banking Committee hearing"
+    }
+   },
+   {
+    "time": {
+     "zh": "週五 12/4 晚間",
+     "en": "Fri, Dec 4, evening"
+    },
+    "text": {
+     "zh": "美國公布 11 月非農就業報告",
+     "en": "US November jobs report"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/10（美東）",
+     "en": "Dec 10 (ET)"
+    },
+    "text": {
+     "zh": "聯準會公布利率決策",
+     "en": "Federal Reserve rate decision"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/5607/9916940"
+   },
+   {
+    "name": {
+     "zh": "公視新聞網",
+     "en": "PTS News"
+    },
+    "url": "https://news.pts.org.tw/article/838341"
+   },
+   {
+    "name": {
+     "zh": "工商時報",
+     "en": "Commercial Times"
+    },
+    "url": "https://www.ctee.com.tw/news/20261203700059-439901"
+   },
+   {
+    "name": {
+     "zh": "三立新聞網",
+     "en": "SETN"
+    },
+    "url": "https://inews.setn.com/news/1948068"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-11-26",
+     39151.81
+    ],
+    [
+     "2026-11-27",
+     39308.08
+    ],
+    [
+     "2026-11-30",
+     41119.55
+    ],
+    [
+     "2026-12-01",
+     41540.04
+    ],
+    [
+     "2026-12-02",
+     41252.01
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-11-25",
+     23585.8
+    ],
+    [
+     "2026-11-27",
+     24129.5
+    ],
+    [
+     "2026-11-30",
+     24479.21
+    ],
+    [
+     "2026-12-01",
+     24800.05
+    ],
+    [
+     "2026-12-02",
+     24689.01
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-11-25",
+     8774.86
+    ],
+    [
+     "2026-11-27",
+     9186.71
+    ],
+    [
+     "2026-11-30",
+     9438.71
+    ],
+    [
+     "2026-12-01",
+     9883.19
+    ],
+    [
+     "2026-12-02",
+     9626.8
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值；美股 11 月 26 日感恩節休市，故美股指數無該日資料點。",
+   "en": "All points shown are published closing values; none are derived. US markets were closed on Nov 26 for Thanksgiving, so the US indexes have no point for that day."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "Yahoo 新聞",
+     "en": "Yahoo News TW"
+    },
+    "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E8%B7%8C1165%E9%BB%9E%E5%AE%88%E4%BD%8F10%E6%97%A5%E7%B7%9A-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%8C%AB55%E5%85%83-070552147.html"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5639091"
+   },
+   {
+    "name": {
+     "zh": "中天新聞網",
+     "en": "CTi News"
+    },
+    "url": "https://ctinews.com/news/items/14a12Lvoxk"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6664477"
+   },
+   {
+    "name": {
+     "zh": "聯合新聞網",
+     "en": "UDN"
+    },
+    "url": "https://udn.com/news/story/6811/9885461"
+   },
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Next Apple News"
+    },
+    "url": "https://news.nextapple.com/finance/20261119/D5668A473D862BBC70D1A2D2EB154ABC"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611190149.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5647048"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611200157.aspx"
+   },
+   {
+    "name": {
+     "zh": "中時新聞網",
+     "en": "China Times"
+    },
+    "url": "https://www.chinatimes.com/realtimenews/20261121000782-260410"
+   },
+   {
+    "name": {
+     "zh": "Yahoo 股市（中央社）",
+     "en": "Yahoo Finance TW (CNA)"
+    },
+    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E6%BC%B2778-60%E9%BB%9E-055218204.html"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611240012.aspx"
+   },
+   {
+    "name": {
+     "zh": "Yahoo 股市（中央社）",
+     "en": "Yahoo Finance TW (CNA)"
+    },
+    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E6%BC%B23310-46%E9%BB%9E-054610731.html"
+   },
+   {
+    "name": {
+     "zh": "工商時報",
+     "en": "Commercial Times"
+    },
+    "url": "https://www.ctee.com.tw/news/20261125700361-430702"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611250141.aspx"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/123398/9902571"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5653621"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611260262.aspx"
+   },
+   {
+    "name": {
+     "zh": "Yahoo 股市（中央社）",
+     "en": "Yahoo Finance TW (CNA)"
+    },
+    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E6%BC%B2156-27%E9%BB%9E-055247704.html"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5655972"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611300119.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5658913"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612010138.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5660100"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612020152.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5661334"
+   }
+  ]
+ }
+}
