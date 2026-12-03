@@ -1,0 +1,694 @@
+{
+ "date": "2026-12-04",
+ "updated": "2026-12-04T07:51:11+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "黃仁勳參院受質詢；台股大漲791點",
+  "en": "Huang grilled in Senate; TAIEX jumps 791"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "黃仁勳參院作證遭兩黨質詢　商務部長恐遭傳喚",
+    "en": "Huang grilled by both parties; Senate may subpoena Lutnick"
+   },
+   "body": {
+    "zh": "輝達執行長黃仁勳美東時間 3 日（台北時間 3 日深夜至 4 日凌晨）出席美國參議院銀行委員會公開聽證，就晶片流向中國，以及他與新加坡業者 Megaspeed 前高層黃樂的婚外情所引發的國安疑慮接受質詢。黃仁勳表示不知道川普政府官員是否持有輝達股票，並稱是從《紐約時報》報導才得知黃樂可能與中國情報單位有關；對於 CNBC 報導輝達 A800 晶片疑被用來訓練伊朗所屬中國製衛星的 AI 軟體，他形容情況「非常糟」並承諾調查，輝達則表示該款晶片自 2023 年起已停售。民主黨參議員華倫會後指控黃仁勳說謊、企圖卸責，參院民主黨領袖舒默稱聽證「只是開始」；委員會並在聽證尾聲表決授權，若商務部長盧特尼克缺席 17 日的輝達案聽證，即可對他發出傳票。",
+    "en": "Nvidia CEO Jensen Huang testified at a public US Senate Banking Committee hearing on December 3 ET (late Dec 3 to early Dec 4 Taipei time), facing questions about chips reaching China and national-security concerns raised by his affair with Alice Huang, a former executive of Singapore firm Megaspeed. Huang said he did not know whether Trump administration officials hold Nvidia shares and said he learned of Alice Huang's possible ties to Chinese intelligence from a New York Times report; asked about a CNBC report that Nvidia A800 chips helped train AI software for a Chinese-built satellite owned by Iran, he called it \"very bad\" and pledged an investigation, while Nvidia said the chip has not been sold since 2023. Democratic Senator Elizabeth Warren told reporters afterward that she believes Huang lied to shift blame, and Senate Democratic leader Chuck Schumer said the hearing was \"only the beginning\"; near the end of the session the committee voted to authorize a subpoena for Commerce Secretary Howard Lutnick if he skips a December 17 hearing on Nvidia."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612040010.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612040013.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612040011.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612040020.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "俄彈擊中基輔購物中心4死　今為哀悼日",
+    "en": "Russian missile hits Kyiv mall, 4 dead; city mourns today"
+   },
+   "body": {
+    "zh": "俄羅斯 3 日再度空襲基輔，一枚飛彈擊中北部歐博隆區一座購物中心的屋頂並引發火勢，基輔市長克里契科表示 4 人罹難、約 20 人送醫，首都當天稍早另有 1 人在攻擊中喪生。烏克蘭官方表示，俄軍前一夜打擊 7 個地區的橋梁、鐵路與能源設施，6 個地區停電；總統澤倫斯基指控俄方企圖藉反覆攻擊聶伯河橋梁分割烏克蘭，並想在入冬前讓城市失去電力與供水。基輔市府宣布 4 日為哀悼日，悼念 2、3 兩日空襲中首都罹難的 13 人，當天禁止娛樂活動並降半旗。",
+    "en": "Russia struck Kyiv again on December 3, with a missile hitting the roof of a shopping centre in the northern Obolon district and setting it on fire; Mayor Vitali Klitschko said four people were killed and about 20 hospitalised, and one more person died in the capital earlier that day. Ukrainian officials said Russian forces hit bridges, railways and energy facilities in seven regions overnight, leaving six regions without power, and President Volodymyr Zelensky accused Moscow of trying to split Ukraine by repeatedly striking Dnipro river bridges and of seeking to cut cities' power and water before winter. Kyiv declared December 4 a day of mourning for the 13 people killed in the capital in the December 2 and 3 attacks, banning entertainment events and lowering flags to half-mast."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "澳洲廣播公司",
+      "en": "ABC News (Australia)"
+     },
+     "url": "https://www.abc.net.au/news/2026-12-04/russian-strike-on-kyiv-shopping-mall-kills-four/107459536"
+    },
+    {
+     "name": {
+      "zh": "世界日報",
+      "en": "World Journal"
+     },
+     "url": "https://www.worldjournal.com/wj/story/121480/9919329"
+    },
+    {
+     "name": {
+      "zh": "UA.News",
+      "en": "UA.News"
+     },
+     "url": "https://ua.news/en/capital/4-grudnia-v-kiievi-ogolosili-dnem-zhalobi-za-zagiblimi-vnaslidok-rosiiskikh-atak"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "敘國海軍司令命喪沙國　胡塞稱發動攻擊",
+    "en": "Syrian navy chief dies in Saudi Arabia; Houthis claim strike"
+   },
+   "body": {
+    "zh": "敘利亞國防部 3 日證實，海軍司令等 4 名軍官在沙烏地阿拉伯一處海軍基地參與聯合訓練時身亡，另有數人受傷，敘方聲明將事故歸因於「意外失誤」，沙國國防部則表示雙方將組成聯合委員會調查原因。不過路透引述 4 名敘利亞官員指出，這批軍官是遭葉門青年運動（胡塞組織）攻擊喪命；胡塞軍事顧問向法新社表示，他們以彈道飛彈攻擊靠近邊境的沙國軍營。胡塞發言人隨後宣布對利雅德機場、輸油管線泵站與發電廠等目標發動一連串攻擊，沙國當局尚未回應相關說法。",
+    "en": "Syria's defence ministry confirmed on December 3 that its navy commander and three other officers died during a joint training programme at a naval base in Saudi Arabia, with several others injured; Damascus described it as an accident, and Saudi Arabia's defence ministry said a joint committee would investigate the cause. Reuters, however, cited four Syrian officials as saying the officers were killed in an attack by Yemen's Houthis, and a Houthi military adviser told AFP the group fired a ballistic missile at a Saudi camp near the border. A Houthi spokesman later announced a series of strikes on targets including a Riyadh airport, an oil pipeline pumping station and a power plant; Saudi authorities had not responded to the claims."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "VOCO 新聞",
+      "en": "VOCO News"
+     },
+     "url": "https://news.vocofm.com/%E5%9C%8B%E9%9A%9B%E6%96%B0%E8%81%9E/215312/"
+    },
+    {
+     "name": {
+      "zh": "海灣新聞",
+      "en": "Gulf News"
+     },
+     "url": "https://gulfnews.com/world/mena/middle-east-conflict-houthis-claim-strike-on-saudi-camp-housing-syrian-troops-1.500769566"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "安理會辯論航運安全　古特瑞斯憂釀新衝突",
+    "en": "UN chief warns shipping crisis could spark new conflicts"
+   },
+   "body": {
+    "zh": "聯合國秘書長古特瑞斯 3 日在安理會辯論中警告，中東航運長期受阻正推高燃料、糧食與肥料價格並限制人道援助，可能加劇社會緊張、埋下新衝突的種子，呼籲全面恢復航行自由並停止攻擊商船。國際海事組織統計，今年中東已發生 150 起商船遇襲事件，至少 26 名平民船員喪生。伊朗駐聯合國大使達爾齊指責美國封鎖伊朗港口才是阻礙航行的原因，並稱伊朗有權捍衛主權；以色列代表則指控伊朗威脅並攻擊荷莫茲海峽船隻，且資助葉門青年運動。同日伊朗革命衛隊再宣稱，一艘油輪駛經德黑蘭所稱未經授權的南側航道時觸雷。",
+    "en": "UN Secretary-General Antonio Guterres warned at a Security Council debate on December 3 that prolonged shipping disruption in the Middle East is pushing up fuel, food and fertiliser prices and restricting humanitarian aid, which could deepen social tensions and sow the seeds of further conflict; he called for full freedom of navigation to be restored and for attacks on merchant ships to stop. The International Maritime Organization counts 150 attacks on commercial ships in the region this year, with at least 26 civilian seafarers killed. Iran's UN ambassador Gholamhossein Darzi blamed the US blockade of Iranian ports for obstructing shipping and said Iran has the right to defend its sovereignty, while Israel's representative accused Iran of threatening and attacking ships in the Strait of Hormuz and of funding the Houthis. The same day, Iran's Revolutionary Guards said another tanker hit a mine while leaving via what Tehran calls an unauthorised southern route."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "國民報（阿聯）",
+      "en": "The National (UAE)"
+     },
+     "url": "https://www.thenationalnews.com/news/2026/12/03/hormuz-shipping-iran-un/"
+    },
+    {
+     "name": {
+      "zh": "海灣新聞",
+      "en": "Gulf News"
+     },
+     "url": "https://gulfnews.com/world/mena/middle-east-conflict-houthis-claim-strike-on-saudi-camp-housing-syrian-troops-1.500769566"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "俄召見英法大使　抗議疑偽造通話紀錄",
+    "en": "Russia summons UK, French envoys over disputed call transcript"
+   },
+   "body": {
+    "zh": "俄羅斯外交部 3 日召見英國與法國駐俄大使，抗議網路流傳一份據稱是法國總統馬克宏與英國首相通話、內容涉及延長烏克蘭戰事及孤立俄國飛地加里寧格勒的紀錄，克里姆林宮發言人培斯科夫稱俄方「毫不懷疑」其真實性。英國首相府表示該紀錄是偽造的，並指政府所有領袖通話摘要都公布在官方網站，法國官方帳號也在社群平台上嘲諷文件內容。據報導，這份文件 11 月 30 日首度出現在一個僅有 17 名追蹤者的部落格帳號，經俄國軍事部落客轉發後由官媒擴散。",
+    "en": "Russia's foreign ministry summoned the British and French ambassadors on December 3 over a purported transcript of a call between French President Emmanuel Macron and the British prime minister about prolonging the war in Ukraine and isolating Russia's Kaliningrad exclave; Kremlin spokesman Dmitry Peskov said Moscow had \"no doubt\" it was genuine. Downing Street said the transcript was fake and noted that all leader readouts are published on the government website, while an official French account mocked the document on social media. According to reports, the text first appeared on November 30 on a blog account with 17 followers and spread after a Russian military blogger and state media picked it up."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "Yahoo 新聞（bne IntelliNews）",
+      "en": "Yahoo News (bne IntelliNews)"
+     },
+     "url": "https://www.yahoo.com/news/world/articles/russia-summons-uk-french-envoys-172113241.html"
+    },
+    {
+     "name": {
+      "zh": "基輔獨立報",
+      "en": "Kyiv Independent"
+     },
+     "url": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "日圓貶破161　美日財長深夜視訊會談",
+    "en": "Yen breaks 161 as US, Japan finance chiefs hold late talks"
+   },
+   "body": {
+    "zh": "日本財務大臣片山皋月與美國財政部長貝森特於日本時間 3 日晚間約 11 時舉行約 25 分鐘的視訊會議，討論日圓走勢；美元兌日圓當天一度升至 161.47，為近 4 個月來日圓最弱水準。片山表示雙方同意對匯市保持高度警戒，若日圓貶值過快或波動過大將果斷採取行動；據美方會議紀錄，貝森特重申對美日同盟的信心，雙方也討論了日圓與匯市發展。市場因此揣測美日可能再度聯手進場，兩國今年 7 月底曾進行 28 年來首次聯合買進日圓。",
+    "en": "Japanese Finance Minister Satsuki Katayama and US Treasury Secretary Scott Bessent held a roughly 25-minute video call at about 11 p.m. Japan time on December 3 to discuss the yen, after the dollar rose as high as 161.47 yen that day, the yen's weakest level in nearly four months. Katayama said the two sides agreed to stay highly alert to currency moves and that Japan would act decisively against overly rapid or volatile declines, while a US readout said Bessent reaffirmed confidence in the alliance and the two discussed the yen and FX markets. The talks fuelled speculation of another joint intervention; in late July the two countries jointly bought yen for the first time in 28 years."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612040009.aspx"
+    },
+    {
+     "name": {
+      "zh": "ETtoday 新聞雲",
+      "en": "ETtoday"
+     },
+     "url": "https://www.ettoday.net/news/20261204/3283150.htm"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美國安局示警加密風險　比特幣重挫",
+    "en": "NSA encryption warning sends bitcoin tumbling"
+   },
+   "body": {
+    "zh": "美國國家安全局（NSA）與網路安全暨基礎設施安全局等機構 2 日發布聯合聲明，指先進 AI 模型已能解開部分過去難解的數學問題，可能衝擊保護數位基礎設施的加密系統，呼籲各組織盡快升級，但也表示目前尚未構成立即且廣泛的威脅。消息引發加密市場恐慌，CNBC 引述 CoinMetrics 數據指出，比特幣 3 日一度重挫 13% 至約 51,359 美元，過去 24 小時加密市場爆倉金額逾 22 億美元。美股方面，資安與量子運算股 3 日大漲，Coinbase 則重挫 9.9%。",
+    "en": "The US National Security Agency, together with the Cybersecurity and Infrastructure Security Agency and other offices, issued a joint statement on December 2 saying advanced AI models can now solve some previously intractable mathematical problems, which could affect the encryption protecting digital infrastructure; it urged organisations to upgrade quickly while saying there is no immediate, widespread threat yet. The warning rattled crypto markets: CNBC, citing CoinMetrics, said bitcoin plunged as much as 13% on December 3 to about US$51,359, and liquidations across crypto markets topped US$2.2 billion over 24 hours. On Wall Street on December 3, cybersecurity and quantum-computing stocks surged while Coinbase sank 9.9%."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "VOCO 新聞",
+      "en": "VOCO News"
+     },
+     "url": "https://news.vocofm.com/%E8%B2%A1%E7%B6%93%E6%96%B0%E8%81%9E/215272/"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://money.udn.com/money/story/123398/9919333"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美初領失業金18.1萬人　1960年代來最低",
+    "en": "US jobless claims fall to 181,000, lowest since 1960s"
+   },
+   "body": {
+    "zh": "美國勞工部 3 日公布，上週初領失業救濟金人數降至 18.1 萬人，前一週修正為 18.9 萬人，為 1960 年代以來最低，四週移動平均為 19.4 萬人；續領人數則增加 4.4 萬人至 173 萬人，不過統計期間涵蓋感恩節假期，數字可能較為波動。同日公布的 ISM 服務業指數升至 55.8。自由財經報導，聯邦基金期貨顯示市場預期聯準會下週會議升息 1 碼的機率逾 91%，11 月非農就業報告將於 4 日公布。",
+    "en": "The US Labor Department said on December 3 that initial jobless claims fell to 181,000 last week from a revised 189,000, the lowest since the 1960s, with the four-week average at 194,000; continuing claims rose by 44,000 to 1.73 million, though the survey week included Thanksgiving and holiday data can be volatile. The ISM services index released the same day rose to 55.8. According to Liberty Times Finance, fed funds futures implied a more than 91% chance that the Fed raises rates by a quarter point at next week's meeting, and the November jobs report is due on December 4."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612030328.aspx"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://money.udn.com/money/story/123398/9919333"
+    },
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "LTN Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5662480"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美原油庫存增產量創高　油價跌3%",
+    "en": "Oil falls 3% on US stock build, record output"
+   },
+   "body": {
+    "zh": "國際油價 3 日走跌，中央社引述路透報導，布蘭特原油期貨下跌 2.39 美元（2.5%），收每桶 92.94 美元；西德州原油下跌 2.63 美元（3%），收每桶 84.36 美元，終結先前連 2 日上漲。美國原油庫存增加、國內產量創新高，供應面壓力蓋過市場對波斯灣油輪遇襲的擔憂。",
+    "en": "Oil prices fell on December 3, with CNA citing Reuters: Brent crude futures dropped US$2.39 (2.5%) to settle at US$92.94 a barrel and West Texas Intermediate fell US$2.63 (3%) to US$84.36, ending a two-day rise. A build in US crude inventories and record domestic output outweighed worries about attacks on tankers in the Persian Gulf."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://cna.com.tw/news/afe/202612040014.aspx"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6679892"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "川普將首訪台積電美廠　龍科三期獲核定",
+    "en": "Trump to visit TSMC Arizona; Longtan expansion approved"
+   },
+   "body": {
+    "zh": "美國總統川普預定美國時間 4 日（台北時間 5 日凌晨）首度造訪台積電亞利桑那州鳳凰城廠區，出席擴建動土典禮，台積電董事長魏哲家將率高層出席，國發會主委葉俊顯代表政府與會。台積電對美投資已從 2020 年的 120 億美元增至累計 2,650 億美元，亞利桑那規劃 10 座晶圓廠、2 座先進封裝廠與 1 座研發中心；美媒報導川普與黃仁勳考慮同台或私下會面，但白宮與輝達尚未證實。國內方面，竹科管理局 3 日宣布，延宕 3 年的龍潭科學園區第三期擴建案獲行政院核定，為台積電先進製程產能取得用地。",
+    "en": "US President Donald Trump is scheduled to make his first visit to TSMC's site in Phoenix, Arizona on December 4 US time (early December 5 in Taipei) for an expansion groundbreaking ceremony, with TSMC Chairman C.C. Wei leading company executives and National Development Council Minister Yeh Chun-hsien representing Taiwan's government. TSMC's US investment has grown from US$12 billion in 2020 to a cumulative US$265 billion, with Arizona plans covering 10 fabs, two advanced packaging plants and an R&D centre; US media reported Trump and Jensen Huang were considering a joint appearance or private meeting, though neither the White House nor Nvidia has confirmed it. At home, the Hsinchu Science Park bureau said on December 3 that the Executive Yuan approved the long-delayed third-phase expansion of Longtan Science Park, securing land for TSMC's advanced-process capacity."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報（中央社）",
+      "en": "Economic Daily News (CNA)"
+     },
+     "url": "https://money.udn.com/money/story/5599/9919285"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5607/9919268"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-03",
+   "close": 42043.09,
+   "change": 791.08,
+   "pct": 1.92,
+   "open": 41212.15,
+   "high": 42212.98,
+   "low": 41034.21,
+   "prev": 41252.01,
+   "turnover": {
+    "zh": "7,592.34 億元",
+    "en": "NT$759.23 billion"
+   },
+   "breadth": {
+    "up": 916,
+    "down": 119,
+    "flat": 75
+   },
+   "headline": {
+    "zh": "電子傳產齊揚　台股大漲791點站回4.2萬",
+    "en": "TAIEX jumps 791 points, back above 42,000"
+   },
+   "body": {
+    "zh": "加權指數 3 日以 41,212.15 點開低後走高，最低 41,034.21 點、最高 42,212.98 點，終場上漲 791.08 點（1.92%）收 42,043.09 點，收復前一日跌幅並重返 4.2 萬點；成交值縮至 7,592.34 億元，上市 916 家上漲、119 家下跌、75 家平盤。台積電小漲 5 元（0.22%）收 2,315 元，台達電、台光電漲停，國巨漲 6.82% 至 399.5 元，大立光漲 5.56%，鴻海漲 4 元（1.79%）至 228 元，南亞大漲逾 8% 帶動塑化股；櫃買指數大漲 14 點（4.5%）收 324.92 點。電子類指數上漲 2.04%，金融與水泥為唯二下跌類股；市場人士指出，低軌衛星、AI 與被動元件題材帶動買氣，PCB 上游材料傳出漲價也推升相關個股，但上漲量縮顯示市場信心尚未完全恢復，後續關注聯準會利率決策與 11 月營收。",
+    "en": "The TAIEX opened lower at 41,212.15 on December 3, dipped to 41,034.21 and then climbed as high as 42,212.98, closing up 791.08 points (1.92%) at 42,043.09 to recoup the previous day's loss and retake 42,000; turnover shrank to NT$759.23 billion, with 916 listed stocks up, 119 down and 75 unchanged. TSMC edged up NT$5 (0.22%) to NT$2,315, Delta Electronics and Elite Material hit limit-up, Yageo rose 6.82% to NT$399.5, Largan gained 5.56%, Hon Hai added NT$4 (1.79%) to NT$228 and Nan Ya Plastics jumped more than 8%, lifting petrochemicals; the TPEx index surged 14 points (4.5%) to 324.92. The electronics index rose 2.04%, with financials and cement the only sectors to fall; traders said low-earth-orbit satellite, AI and passive-component themes drove buying and reports of price hikes for PCB materials lifted related names, but shrinking volume on the rally suggested confidence has not fully recovered, with the Fed decision and November sales reports next in focus."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": 363.21
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": 90.96
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": 72.3
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": 526.47,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "三大法人同步買超：外資買超 363.21 億元，投信買超 90.96 億元，自營商買超 72.3 億元，合計買超 526.47 億元，扭轉前一日合計賣超 10.6 億元的態勢。",
+    "en": "All three institutional groups were net buyers: foreign investors bought a net NT$36.32 billion, investment trusts NT$9.10 billion and dealers NT$7.23 billion, for a combined NT$52.65 billion, reversing the previous day's combined net sale of NT$1.06 billion."
+   },
+   "otc": {
+    "close": 324.92,
+    "change": 14.0,
+    "pct": 4.5
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612030140.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612030142.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612030180.aspx"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6679219"
+    },
+    {
+     "name": {
+      "zh": "三立新聞網",
+      "en": "SETN"
+     },
+     "url": "https://www.setn.com/news/1948724"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5607/9917966"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-03",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 51156.87,
+     "change": -100.45,
+     "pct": -0.2
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7405.98,
+     "change": 4.72,
+     "pct": 0.06
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 24773.02,
+     "change": 84.01,
+     "pct": 0.34
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 10002.29,
+     "change": 375.5,
+     "pct": 3.9
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 376.05,
+     "change": 5.44,
+     "pct": 1.47
+    }
+   ],
+   "headline": {
+    "zh": "資金轉進輝達以外晶片股　費半漲3.9%破萬",
+    "en": "Money rotates beyond Nvidia; SOX jumps 3.9% past 10,000"
+   },
+   "body": {
+    "zh": "美股 3 日漲跌互見：道瓊下跌 100.45 點（0.20%）收 51,156.87 點，終止連 7 日漲勢；標普 500 小漲 0.06%，那斯達克漲 0.34%，費城半導體指數大漲 375.50 點（3.90%）收 10,002.29 點、重返萬點之上，台積電 ADR 漲 5.44 美元（1.47%）收 376.05 美元。黃仁勳出席參院聽證當天，輝達盤中一度下跌 3.7%、終場收跌約 0.8%，資金轉向其他晶片股，超微大漲約 7.2%、美光漲逾 5%、英特爾漲 4.23%；微軟、Meta 與蘋果等大型科技股則走低。美國國安局示警加密安全，帶動資安與量子運算股大漲、加密貨幣相關股重挫，聯邦基金期貨顯示市場預期聯準會下週升息 1 碼的機率逾 91%。",
+    "en": "US stocks were mixed on December 3: the Dow fell 100.45 points (0.20%) to 51,156.87, ending a seven-day winning streak, the S&P 500 edged up 0.06%, the Nasdaq rose 0.34%, and the SOX jumped 375.50 points (3.90%) to 10,002.29, back above 10,000, while the TSMC ADR gained US$5.44 (1.47%) to US$376.05. On the day Jensen Huang testified before the Senate, Nvidia fell as much as 3.7% before closing down about 0.8%, as money rotated into other chipmakers: AMD jumped about 7.2%, Micron rose more than 5% and Intel 4.23%, while megacaps such as Microsoft, Meta and Apple declined. An NSA warning on encryption security sent cybersecurity and quantum-computing stocks sharply higher and crypto-linked shares lower, and fed funds futures implied a more than 91% chance of a quarter-point Fed hike next week."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "LTN Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5662480"
+    },
+    {
+     "name": {
+      "zh": "VOCO 新聞",
+      "en": "VOCO News"
+     },
+     "url": "https://news.vocofm.com/%E8%B2%A1%E7%B6%93%E6%96%B0%E8%81%9E/215350/"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://money.udn.com/money/story/123398/9919333"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "週五 12/4 晚間",
+     "en": "Fri, Dec 4, evening"
+    },
+    "text": {
+     "zh": "美國公布 11 月非農就業報告",
+     "en": "US November jobs report"
+    }
+   },
+   {
+    "time": {
+     "zh": "週五 12/4（美東）",
+     "en": "Fri, Dec 4 (ET)"
+    },
+    "text": {
+     "zh": "川普出席台積電亞利桑那廠擴建動土典禮（台北時間 5 日凌晨）",
+     "en": "Trump attends TSMC Arizona expansion groundbreaking (early Dec 5 Taipei)"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/8–9（美東）",
+     "en": "Dec 8–9 (ET)"
+    },
+    "text": {
+     "zh": "聯準會召開利率決策會議",
+     "en": "Federal Reserve policy meeting"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/5599/9911756"
+   },
+   {
+    "name": {
+     "zh": "經濟日報（中央社）",
+     "en": "Economic Daily News (CNA)"
+    },
+    "url": "https://money.udn.com/money/story/5599/9919285"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-11-27",
+     39308.08
+    ],
+    [
+     "2026-11-30",
+     41119.55
+    ],
+    [
+     "2026-12-01",
+     41540.04
+    ],
+    [
+     "2026-12-02",
+     41252.01
+    ],
+    [
+     "2026-12-03",
+     42043.09
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-11-27",
+     24129.5
+    ],
+    [
+     "2026-11-30",
+     24479.21
+    ],
+    [
+     "2026-12-01",
+     24800.05
+    ],
+    [
+     "2026-12-02",
+     24689.01
+    ],
+    [
+     "2026-12-03",
+     24773.02
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-11-27",
+     9186.71
+    ],
+    [
+     "2026-11-30",
+     9438.71
+    ],
+    [
+     "2026-12-01",
+     9883.19
+    ],
+    [
+     "2026-12-02",
+     9626.8
+    ],
+    [
+     "2026-12-03",
+     10002.29
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "Yahoo 股市（中央社）",
+     "en": "Yahoo Finance TW (CNA)"
+    },
+    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E6%BC%B2156-27%E9%BB%9E-055247704.html"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5655972"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611300119.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5658913"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612010138.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5660100"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612020152.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5661334"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612030140.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5662480"
+   }
+  ]
+ }
+}
