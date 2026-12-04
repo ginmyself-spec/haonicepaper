@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-04",
+ "latest": "2026-12-05",
  "days": [
+  {
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "美F-16荷莫茲墜毀；台股重挫1079點",
+    "en": "US F-16 down near Hormuz; TAIEX sinks 1,079"
+   }
+  },
   {
    "date": "2026-12-04",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "九合一藍11綠10；廢非核家園公投過關",
     "en": "Local polls: KMT 11, DPP 10; nuclear vote passes"
-   }
-  },
-  {
-   "date": "2026-11-28",
-   "summary": {
-    "zh": "美軍擊癱闖封鎖船；台股漲156點",
-    "en": "US disables blockade runner; TAIEX up 156"
    }
   }
  ]
