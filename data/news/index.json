@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-06",
+ "latest": "2026-12-07",
  "days": [
+  {
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "艾森柯特報告組閣成功；日銀擬升息至1.5%",
+    "en": "Eisenkot says he can govern; BOJ eyes 1.5% rate"
+   }
+  },
   {
    "date": "2026-12-06",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "美軍炸伊朗布雷艇；台股飆1811點",
     "en": "US hits Iranian mine-layer; TAIEX soars 1,811"
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "summary": {
-    "zh": "西班牙右派過半；OPEC+首季配額不變",
-    "en": "Spain's right wins majority; OPEC+ holds Q1 quotas"
    }
   }
  ]
