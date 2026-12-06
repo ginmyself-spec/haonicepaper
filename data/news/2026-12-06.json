@@ -1,0 +1,734 @@
+{
+ "date": "2026-12-06",
+ "updated": "2026-12-06T08:02:50+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "伊朗稱荷莫茲5油輪爆炸；比特幣跌破4.1萬",
+  "en": "Iran claims 5 tankers blew up; bitcoin dips below $41K"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "伊朗稱5油輪荷莫茲爆炸　未公布船名傷亡",
+    "en": "Iran says five tankers blew up near Hormuz; no ships named"
+   },
+   "body": {
+    "zh": "伊朗革命衛隊海軍 5 日晚間透過官方廣播宣稱，5 艘油輪在荷莫茲海峽東部海域進行船對船原油轉運時發生爆炸並嚴重起火，指控這些船隻關閉定位系統、行駛「未經授權」航道，但未說明爆炸原因，也未公布船名或傷亡；美聯社表示無法獨立查證，美軍中央司令部截至報導時未回應。英國海事貿易行動辦公室（UKMTO）同日稍早通報，一艘油輪在阿聯富查伊拉以東約 18 海里處遭不明飛行物擊中起火，船員均安全，目前不清楚是否為伊朗所稱 5 艘之一。伊朗外長阿拉格齊 5 日在杜哈論壇表示，與美國的局勢隨時可能失控，下一步談判取決於華府；卡達總理則說，調停美伊戰爭的努力面臨許多挑戰。",
+    "en": "Iran's Revolutionary Guards navy said through state broadcaster IRIB on the evening of December 5 that five oil tankers exploded and caught fire while transferring crude ship-to-ship in the eastern Strait of Hormuz, accusing them of switching off tracking systems and using \"unauthorized\" routes, but it gave no cause, ship names or casualties; AP said it could not independently verify the claim, and US Central Command had not commented at the time of reporting. Earlier that day the UK Maritime Trade Operations centre reported that an unidentified projectile hit a tanker about 18 nautical miles east of Fujairah in the UAE and started a fire, with all crew safe; it was unclear whether that ship was one of the five. At the Doha Forum on December 5, Iranian Foreign Minister Abbas Araghchi said the situation with the US could get out of control at any moment and that the next step in talks depends on Washington, while Qatar's prime minister said mediation efforts to end the US-Iran war face many challenges."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "阿納多盧新聞（土耳其）",
+      "en": "A News (Türkiye)"
+     },
+     "url": "https://www.anews.com.tr/world/2026/12/05/explosions-fires-reported-aboard-5-oil-tankers-in-strait-of-hormuz-iran"
+    },
+    {
+     "name": {
+      "zh": "沙法克新聞",
+      "en": "Shafaq News"
+     },
+     "url": "https://shafaq.com/en/World/Iran-reports-blasts-on-five-tankers-near-Hormuz"
+    },
+    {
+     "name": {
+      "zh": "WISH-TV（美聯社）",
+      "en": "WISH-TV (AP)"
+     },
+     "url": "https://www.wishtv.com/news/politics/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "以色列組閣期限今屆滿　艾森柯特擬宣布成功",
+    "en": "Israel's coalition deadline expires today; Eisenkot set to declare a government"
+   },
+   "body": {
+    "zh": "以色列前參謀總長艾森柯特（Gadi Eisenkot）的組閣授權將於 6 日午夜到期，據《耶路撒冷郵報》報導，他預計當天通知總統赫佐格已組成政府，不論極端正統派政黨「聖經猶太教聯盟」是否加入；若無法組成廣泛聯盟，他將把「國家緊急政府」提交國會信任投票。艾森柯特陣營在 10 月 27 日大選取得 48 席，納坦雅胡陣營 53 席，兩個阿拉伯政黨合計 19 席，任何一方都未達 61 席過半門檻。看守總理納坦雅胡 4 日提議組成團結政府，並承諾凍結司法改革、成立 10 月 7 日事件國家調查委員會，遭艾森柯特拒絕；納坦雅胡並表示，與阿拉伯政黨組閣是不被允許的。",
+    "en": "Former Israeli army chief Gadi Eisenkot's mandate to form a government expires at midnight on December 6, and according to the Jerusalem Post he is expected to tell President Isaac Herzog that day that he has formed one, whether or not the ultra-Orthodox United Torah Judaism joins; if a broad coalition fails, he plans to put a \"national emergency government\" to a Knesset confidence vote. Eisenkot's bloc won 48 seats in the October 27 election against 53 for Benjamin Netanyahu's bloc and 19 for the two Arab-led parties, leaving no side with the 61 needed for a majority. Caretaker Prime Minister Netanyahu on December 4 offered a unity government with a freeze on the judicial overhaul and a state inquiry into the October 7 attack, which Eisenkot rejected; Netanyahu has also said forming a government with the Arab parties is forbidden."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "Yahoo 新聞（耶路撒冷郵報）",
+      "en": "Yahoo News (Jerusalem Post)"
+     },
+     "url": "https://www.yahoo.com/news/politics/articles/eisenkot-expected-announce-formed-government-191809507.html"
+    },
+    {
+     "name": {
+      "zh": "半島電視台",
+      "en": "Al Jazeera"
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+    },
+    {
+     "name": {
+      "zh": "以色列時報",
+      "en": "The Times of Israel"
+     },
+     "url": "https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "胡德堡槍手遭槍決　美軍1961年來首度處決",
+    "en": "Fort Hood gunman executed by firing squad, first US military execution since 1961"
+   },
+   "body": {
+    "zh": "2009 年在德州胡德堡基地開槍造成 13 死、32 傷的前陸軍精神科醫師、少校哈山（Nidal Hasan），美國中部時間 5 日下午在同一基地遭行刑隊槍決，是美軍自 1961 年以來首次執行死刑，也是 1945 年以來首度以行刑隊處決。聯邦上訴法院 3 日撤銷下級法院的暫緩執行令後，最高法院 4 日與 5 日兩度駁回他的上訴。國防部長赫格塞斯 10 月曾宣布要直播行刑，遭兩黨議員、退伍軍人與宗教領袖批評，聯合國也警告此舉違反國際法，川普其後撤回直播計畫。",
+    "en": "Nidal Hasan, the former Army psychiatrist and major who killed 13 people and wounded 32 at Fort Hood, Texas, in 2009, was executed by firing squad at the same base on the afternoon of December 5 local time, the US military's first execution since 1961 and its first by firing squad since 1945. After a federal appeals court lifted a lower court's stay on December 3, the Supreme Court rejected his appeals on December 4 and again on December 5. Defense Secretary Pete Hegseth had announced in October that the execution would be livestreamed, drawing criticism from lawmakers of both parties, veterans and religious leaders and a UN warning that it would breach international law, before Trump dropped the livestream plan."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "半島電視台",
+      "en": "Al Jazeera"
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "巴國礦場遭襲人質8死　7名槍手遭擊斃",
+    "en": "Eight hostages killed in Pakistan mine attack; all seven gunmen dead"
+   },
+   "body": {
+    "zh": "巴基斯坦俾路支省查蓋縣的雷克迪克（Reko Diq）銅金礦營區 5 日遭武裝分子攻擊，官員表示槍手挾持約 20 多人，其中 8 名人質遇害，包括 1 名澳洲人、2 名南非人與 5 名巴國平民，另有 1 名士兵在救援行動中喪生，安全部隊擊斃全部 7 名攻擊者，並撤出逾 1,000 名員工。「俾路支解放陣線」宣稱犯案；俾路支省首席部長布格提指控印度與阿富汗支持攻擊者，印度過去曾否認類似指控。持有該計畫一半股權的加拿大巴里克礦業證實遇襲，澳洲外長黃英賢與南非外交部均予以譴責。",
+    "en": "Gunmen attacked the camp of the Reko Diq copper-gold project in Chagai district, Balochistan, Pakistan, on December 5, and officials said they took about two dozen people hostage and killed eight of them, one Australian, two South Africans and five Pakistani civilians; a soldier also died in the rescue operation, security forces killed all seven attackers and more than 1,000 employees were evacuated. The Balochistan Liberation Front claimed responsibility; Balochistan's chief minister Sarfraz Bugti accused India and Afghanistan of backing the attackers, and India has denied such accusations in the past. Canada's Barrick Mining, which owns half the project, confirmed the attack, and both Australian Foreign Minister Penny Wong and South Africa's foreign ministry condemned it."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "韓國時報（美聯社）",
+      "en": "The Korea Times (AP)"
+     },
+     "url": "https://www.koreatimes.co.kr/world/20261206/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack-that-killed-8-hostages"
+    },
+    {
+     "name": {
+      "zh": "半島電視台",
+      "en": "Al Jazeera"
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "英軍情六處長示警AI　籲西方與中國設熱線",
+    "en": "MI6 chief warns on AI, urges West-China crisis hotline"
+   },
+   "body": {
+    "zh": "英國祕密情報局（軍情六處）首長 Blaise Metreweli 5 日在卡達杜哈論壇演說，呼籲西方與中國建立危機熱線、事故通報及聯合測試評估機制，以因應快速發展的人工智慧風險，並主張關鍵決策必須由人類而非演算法掌控。她表示，軍情六處正追蹤 AI 可能加速取得生物或化學武器、自主武器，以及攻擊保護關鍵基礎設施的加密系統等風險，並要求從美國到中國的 AI 開發商開放模型接受獨立測試。她也評估俄烏戰爭將持續但不太可能擴大，最可能演變為代價高昂的長期消耗戰，並稱俄軍傷亡已逾 160 萬人。",
+    "en": "Blaise Metreweli, head of Britain's Secret Intelligence Service (MI6), told the Doha Forum in Qatar on December 5 that the West and China should set up a crisis hotline, incident reporting and joint testing to manage fast-moving AI risks, insisting that humans, not algorithms, must stay in control of key decisions. She said MI6 is tracking risks such as AI speeding up access to biological or chemical weapons, autonomous weapons, and attacks on the cryptography protecting critical infrastructure, and asked AI developers from the US to China to allow independent testing of their models. She also judged that the Russia-Ukraine war will go on but is unlikely to widen, most likely becoming a costly, prolonged war of attrition, and put Russian casualties at more than 1.6 million."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612060003.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "俄彈道飛彈襲烏至少12死　卡尼夫水壩受損",
+    "en": "Russian strikes kill at least 12 in Ukraine; Kaniv dam damaged"
+   },
+   "body": {
+    "zh": "俄羅斯 4 日晚間至 5 日對烏克蘭發動大規模空襲，烏方官員表示各地至少 12 人死亡，其中札波羅熱市 4 人；澤倫斯基說俄方發射 25 枚巡弋飛彈與 123 架長程無人機，巡弋飛彈全數遭擊落，但彈道飛彈擊中基輔與卡尼夫，他再度呼籲盟友提供愛國者飛彈。切爾卡瑟州州長表示，橫跨聶伯河的卡尼夫水壩結構受損，已暫停通行。俄羅斯國防部則表示，此次是對基輔與切爾卡瑟的軍工及交通設施發動「大規模打擊」，另稱擊落 92 架烏克蘭無人機。",
+    "en": "Russia launched a large-scale air attack on Ukraine from the evening of December 4 into December 5, and Ukrainian officials said at least 12 people were killed nationwide, four of them in the city of Zaporizhzhia; President Volodymyr Zelenskyy said Russia fired 25 cruise missiles, all shot down, and 123 long-range drones, but ballistic missiles struck Kyiv and Kaniv, and he renewed his call for Patriot missiles. The governor of Cherkasy region said the Kaniv dam across the Dnipro was structurally damaged and traffic over it was suspended. Russia's defence ministry said it carried out a \"massive strike\" on military-industrial and transport facilities in Kyiv and Cherkasy and said it downed 92 Ukrainian drones."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "半島電視台",
+      "en": "Al Jazeera"
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+    },
+    {
+     "name": {
+      "zh": "Political.org",
+      "en": "Political.org"
+     },
+     "url": "https://political.org/2026/12/05/twelve-killed-in-russian-attacks-across-ukraine-as-missiles-target-kyiv-and-kaniv-dam/"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "美股夜盤6日晚登場　邁向23小時交易",
+    "en": "US overnight session debuts Dec 6, moving toward 23-hour trading"
+   },
+   "body": {
+    "zh": "那斯達克交易所自美東時間 6 日晚間 9 時起新增夜盤時段，交易至隔日凌晨 4 時，朝每週 5 天、每天 23 小時近乎不間斷交易邁進；據《經濟日報》報導，NYSE Arca 等多家交易所同步上路，夜盤約對應台灣冬令時間上午 10 時至下午 5 時，與台股交易時段大幅重疊。依那斯達克公告，晚間 9 時至午夜的成交計入下一交易日，凌晨 4 時仍未成交的委託將被取消，並適用漲跌限制價格帶（LULD）。經濟日報社論指出，今年 8 月美股夜間成交量僅約占 0.9%，流動性偏低可能放大波動，台積電 ADR 與台股將在同一時段定價。",
+    "en": "Nasdaq adds an overnight session from 9 p.m. to 4 a.m. ET starting on the evening of December 6, a step toward near-continuous trading 23 hours a day, five days a week; the Economic Daily News reported that NYSE Arca and several other exchanges launch at the same time, and that the session roughly covers 10 a.m. to 5 p.m. Taiwan time in winter, largely overlapping Taiwan's trading hours. According to Nasdaq's notice, trades between 9 p.m. and midnight carry the next trading day's date, orders still open at 4 a.m. are cancelled, and limit up-limit down price bands apply. An Economic Daily News editorial noted that overnight volume was only about 0.9% of US share volume in August, so thin liquidity could amplify swings, and that the TSMC ADR and Taiwan shares will now be priced at the same time."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Trader"
+     },
+     "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-46"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5628/9922488"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "量子疑慮延燒　比特幣一度失守4.1萬美元",
+    "en": "Quantum fears deepen; bitcoin briefly drops below $41,000"
+   },
+   "body": {
+    "zh": "比特幣 5 日持續重挫，台北時間 5 日晚間 9 時 9 分，OKX、Kraken 與 Coinbase 報價同時探底至約 40,700 至 40,810 美元，為 2024 年初以來低點；中央社引述外電指出，美東時間 5 日上午比特幣一度大跌約 13.8% 至 41,399.77 美元。其後價格回升，6 日凌晨 1 時 31 分 OKX 報 44,169.60 美元，較低點反彈約 8%，但仍比 24 小時前低約 12.6%。市場憂心 AI 與量子運算進展可能威脅比特幣仰賴的加密技術，前避險基金經理人 Martin Shkreli 4 日在社群平台宣稱 OpenAI 已取得相關突破，OpenAI 科學家隨後表示並未達成此結果；據 CoinGlass，截至 5 日上午的 24 小時內，全市場合約爆倉金額約 36.2 億美元。",
+    "en": "Bitcoin kept sliding on December 5: at 9:09 p.m. Taipei time, prices on OKX, Kraken and Coinbase bottomed together at roughly US$40,700 to US$40,810, the lowest since early 2024, and CNA, citing foreign reports, said it was down about 13.8% at US$41,399.77 on the morning of December 5 Eastern time. It then recovered to US$44,169.60 on OKX at 1:31 a.m. Taipei time on December 6, about 8% above the low but still roughly 12.6% below its level 24 hours earlier. Investors fear advances in AI and quantum computing could threaten the cryptography bitcoin relies on; former hedge fund manager Martin Shkreli claimed on social media on December 4 that OpenAI had made such a breakthrough, which an OpenAI scientist later said the company had not achieved, and CoinGlass data showed about US$3.62 billion in crypto derivatives liquidated in the 24 hours to the morning of December 5."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612050218.aspx"
+    },
+    {
+     "name": {
+      "zh": "動區動趨",
+      "en": "BlockTempo"
+     },
+     "url": "https://www.blocktempo.com/bitcoin-rebounds-above-44000-after-breaking-below-41000-okx-low/"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 財經",
+      "en": "Yahoo Finance"
+     },
+     "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html"
+    },
+    {
+     "name": {
+      "zh": "英為財情",
+      "en": "Investing.com"
+     },
+     "url": "https://hk.investing.com/news/cryptocurrency-news/article-1791904"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "輝達清查台灣出貨　傳要求仁寶華碩暫停",
+    "en": "Nvidia reviews Taiwan shipments; Compal, ASUS reportedly told to pause"
+   },
+   "body": {
+    "zh": "輝達在最新監管文件中揭露，正審查涉及台灣的管制產品出貨是否違反美國出口管制規定，並評估對會計、財報與內部控制的影響；自由財經 5 日引述外媒報導，輝達已要求部分台灣伺服器組裝夥伴暫停出貨搭載其先進晶片的 AI 伺服器，包括仁寶與華碩，並要求補件以核實最終目的地與用戶。輝達未揭露審查涉及的出貨數量與金額，也未證實有違規情事；其截至 10 月 25 日的一季中，來自總部位於台灣客戶的營收達 303 億美元，約占總營收 26%。另有技嘉製造的 GB300 機櫃被追查出現在上海資料中心，技嘉表示該設備於 2025 年底依台灣核發的出口許可出貨給馬來西亞客戶，符合規定。",
+    "en": "Nvidia disclosed in its latest regulatory filing that it is reviewing whether shipments of controlled products involving Taiwan complied with US export rules and assessing the impact on its accounting, financial reporting and internal controls; Liberty Times Finance, citing foreign media on December 5, said Nvidia has asked some Taiwanese server assemblers, including Compal and ASUS, to pause shipments of AI servers with its advanced chips and to provide documents verifying end destinations and users. Nvidia has not disclosed the number or value of shipments under review or confirmed any violation; revenue from customers headquartered in Taiwan reached US$30.3 billion in the quarter to October 25, about 26% of the total. Separately, a GB300 rack made by Gigabyte was traced to a Shanghai data centre, and Gigabyte said it shipped the equipment to a Malaysian customer in late 2025 under a Taiwan-issued export permit and complied with the rules."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "LTN Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5664129"
+    },
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "LTN Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5664097"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5607/9922692"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "鴻海11月營收年增49%　前11月逾10兆",
+    "en": "Hon Hai November sales up 49%; Jan-Nov tops NT$10 trillion"
+   },
+   "body": {
+    "zh": "鴻海 5 日公布 11 月營收 1 兆 2,607.97 億元，月減 3.4%、年增 49.33%，創歷年同期新高；前 11 月累計營收 10 兆 2,357.39 億元，年增 41.44%，已突破 10 兆元。四大產品中，雲端網路產品受 AI 需求帶動，是 11 月唯一較上月明顯成長的類別。鴻海表示，第 4 季營運可望較上季及去年同期強勁成長，大致符合市場預期，但仍會留意全球政經情勢變化。",
+    "en": "Hon Hai (Foxconn) reported on December 5 that November revenue was NT$1.26 trillion, down 3.4% from October but up 49.33% from a year earlier and a record for the month; revenue for January to November totaled NT$10.24 trillion, up 41.44% and above NT$10 trillion. Among its four product groups, cloud and networking products, driven by AI demand, were the only one to grow clearly from the previous month. The company said it expects strong quarter-on-quarter and year-on-year growth in the fourth quarter, broadly in line with market expectations, while it watches global political and economic risks."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "LTN Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5663979"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "川普再揚言課300%關稅　點名中日韓",
+    "en": "Trump again threatens tariffs of up to 300%, names China, Japan, Korea"
+   },
+   "body": {
+    "zh": "美國總統川普 4 日在加州雷根國防論壇演說時重申，對在美國銷售卻不在美設廠、不僱用美國員工的外國企業，將依產業別課徵 100%、200% 甚至 300% 關稅，並點名中國、日本、南韓、墨西哥與加拿大長期以關稅占美國便宜。他表示關稅也是安全與外交談判的工具，在戰爭與和平等非貿易議題上，光是威脅課稅就可能具決定性；他同時要求國會通過 1.5 兆美元國防預算。韓國媒體指出，美韓自由貿易協定生效後，雙邊多數品項已免關稅。",
+    "en": "Speaking at the Reagan National Defense Forum in California on December 4, US President Donald Trump repeated that foreign companies selling in the US without building factories or hiring American workers would face tariffs of 100%, 200% or even 300% depending on the industry, naming China, Japan, South Korea, Mexico and Canada as countries that had taken advantage of the US through tariffs. He said tariffs are also a tool for security and diplomatic negotiations, and that on non-trade issues such as war and peace the mere threat of tariffs can be decisive; he also asked Congress to pass a US$1.5 trillion defense budget. Korean media noted that most goods traded between South Korea and the US are already tariff-free under their free trade agreement."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612060004.aspx"
+    },
+    {
+     "name": {
+      "zh": "亞洲日報",
+      "en": "AJU Press"
+     },
+     "url": "https://www.ajupress.com/view/20261205135135791"
+    },
+    {
+     "name": {
+      "zh": "SBS 新聞",
+      "en": "SBS News"
+     },
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879012"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-04",
+   "close": 40963.46,
+   "change": -1079.63,
+   "pct": -2.57,
+   "open": 42348.64,
+   "high": 42466.63,
+   "low": 40937.9,
+   "prev": 42043.09,
+   "turnover": {
+    "zh": "8,507.67 億元",
+    "en": "NT$850.77 billion"
+   },
+   "breadth": {
+    "up": 280,
+    "down": 727,
+    "flat": 99
+   },
+   "headline": {
+    "zh": "外資賣超412億　台股重挫1079點",
+    "en": "Foreigners dump NT$41.2bn; TAIEX sinks 1,079"
+   },
+   "body": {
+    "zh": "加權指數 4 日以 42,348.64 點開高，盤中最高 42,466.63 點後一路走低，終場下跌 1,079.63 點（2.57%）收 40,963.46 點，接近當日最低的 40,937.90 點，失守 4.1 萬點與 5 日線；成交值 8,507.67 億元，上市 280 家上漲、727 家下跌、99 家平盤，不過本週加權指數仍上漲 1,655.38 點（4.21%），週線連 2 紅。台積電下跌 55 元（2.38%）收 2,260 元，聯發科跌 145 元（3.63%）至 3,850 元，台達電跌 35 元（2.83%）至 1,200 元，鴻海跌 5 元至 223 元，智邦重挫逾 9%，信驊則逆勢上漲 610 元收 12,135 元；櫃買指數下跌 7.02 點（2.16%）收 317.90 點，資訊服務類股逆勢上漲 4.59%。前一晚費半大漲 3.9% 帶動開高，但市場關注黃仁勳國會聽證後續與川普對他態度的變化，加上對 AI 投資回收期的疑慮及聯準會下週可能升息，賣壓湧現，外資賣超 412.18 億元。",
+    "en": "The TAIEX opened higher at 42,348.64 on December 4 and touched 42,466.63 before sliding all day, closing down 1,079.63 points (2.57%) at 40,963.46, just above the session low of 40,937.90, as it lost 41,000 and its 5-day moving average; turnover was NT$850.77 billion, with 280 listed stocks up, 727 down and 99 unchanged, though the index still gained 1,655.38 points (4.21%) for the week, a second straight weekly rise. TSMC fell NT$55 (2.38%) to NT$2,260, MediaTek dropped NT$145 (3.63%) to NT$3,850, Delta Electronics lost NT$35 (2.83%) to NT$1,200 and Hon Hai fell NT$5 to NT$223, Accton plunged more than 9%, while ASPEED bucked the trend, rising NT$610 to NT$12,135; the TPEx index fell 7.02 points (2.16%) to 317.90, and information services stocks rose 4.59%. A 3.9% SOX rally overnight lifted the open, but selling built as investors focused on the fallout from Jensen Huang's congressional testimony and Trump's shifting stance toward him, doubts about the payback period of AI investment and a likely Fed hike next week, with foreign investors net selling NT$41.22 billion."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": -412.18
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": 49.92
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": -49.21
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": -411.47,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資轉為賣超 412.18 億元，投信逆勢買超 49.92 億元，自營商賣超 49.21 億元，三大法人合計賣超 411.47 億元，扭轉前一日合計買超 526.47 億元的態勢。",
+    "en": "Foreign investors swung to a net sale of NT$41.22 billion, investment trusts bought a net NT$4.99 billion and dealers sold a net NT$4.92 billion, for a combined net sale of NT$41.15 billion, reversing the previous day's combined net purchase of NT$52.65 billion."
+   },
+   "otc": {
+    "close": 317.9,
+    "change": -7.02,
+    "pct": -2.16
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612040116.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612040151.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612040152.aspx"
+    },
+    {
+     "name": {
+      "zh": "NOWnews 今日新聞",
+      "en": "NOWnews"
+     },
+     "url": "https://www.nownews.com/news/6898173"
+    },
+    {
+     "name": {
+      "zh": "口袋學堂",
+      "en": "Pocket School"
+     },
+     "url": "https://www.pocket.tw/school/articles/article-mx8nwxtn/"
+    },
+    {
+     "name": {
+      "zh": "中時新聞網",
+      "en": "China Times"
+     },
+     "url": "https://www.chinatimes.com/realtimenews/20261204003104-260410"
+    },
+    {
+     "name": {
+      "zh": "中時新聞網",
+      "en": "China Times"
+     },
+     "url": "https://www.chinatimes.com/realtimenews/20261204003261-260410"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-04",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 50760.79,
+     "change": -396.08,
+     "pct": -0.77
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7297.07,
+     "change": -108.91,
+     "pct": -1.47
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 24186.78,
+     "change": -586.24,
+     "pct": -2.37
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9362.48,
+     "change": -639.81,
+     "pct": -6.4
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 358.41,
+     "change": null,
+     "pct": -4.69
+    }
+   ],
+   "headline": {
+    "zh": "輝達延後季報重挫7.8%　費半崩跌6.4%",
+    "en": "Nvidia sinks 7.8% on filing delay; SOX plunges 6.4%"
+   },
+   "body": {
+    "zh": "美股 4 日全面收黑：道瓊下跌 396.08 點（0.77%）收 50,760.79 點，標普 500 下跌 108.91 點（1.47%）收 7,297.07 點，那斯達克下跌 586.24 點（2.37%）收 24,186.78 點，費城半導體指數重挫 639.81 點（6.40%）收 9,362.48 點，台積電 ADR 下跌 4.69% 收 358.41 美元。輝達揭露財報內控重大缺失並延後提交季報，股價大跌 7.81%，為 11 月 20 日以來最大單日跌幅，超微跌 8.01%、博通跌 7.82%、高通跌 4.18%；《華爾街日報》報導 OpenAI 營收落後內部目標，也加深市場對 AI 投資回報的疑慮。11 月非農就業意外減少，10 年期公債殖利率降至約 5%，但 CME FedWatch 顯示市場預期聯準會下週升息 1 碼的機率仍逾 94%。",
+    "en": "US stocks fell across the board on December 4: the Dow dropped 396.08 points (0.77%) to 50,760.79, the S&P 500 lost 108.91 points (1.47%) to 7,297.07, the Nasdaq slid 586.24 points (2.37%) to 24,186.78 and the SOX plunged 639.81 points (6.40%) to 9,362.48, while the TSMC ADR fell 4.69% to US$358.41. Nvidia tumbled 7.81%, its biggest one-day drop since November 20, after disclosing material weaknesses in internal controls and delaying its quarterly filing; AMD fell 8.01%, Broadcom 7.82% and Qualcomm 4.18%, and a Wall Street Journal report that OpenAI's revenue is lagging its internal target deepened doubts about returns on AI spending. November payrolls unexpectedly fell and the 10-year Treasury yield eased to around 5%, but CME FedWatch still showed a more than 94% chance of a quarter-point Fed hike next week."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6681027"
+    },
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "LTN Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5663559"
+    },
+    {
+     "name": {
+      "zh": "國民報（阿聯）",
+      "en": "The National (UAE)"
+     },
+     "url": "https://thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/7 10:00（美東 12/6 21:00）",
+     "en": "Dec 7 10:00 (Dec 6 21:00 ET)"
+    },
+    "text": {
+     "zh": "那斯達克夜盤首度開盤，交易至台北時間 17:00",
+     "en": "Nasdaq's new overnight session opens, running to 17:00 Taipei time"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/8–9（美東）",
+     "en": "Dec 8–9 (ET)"
+    },
+    "text": {
+     "zh": "聯準會召開今年最後一次利率決策會議，9 日公布決議",
+     "en": "Fed holds its last policy meeting of the year, decision on Dec 9"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/10（美東）",
+     "en": "Dec 10 (ET)"
+    },
+    "text": {
+     "zh": "美國公布 11 月消費者物價指數（CPI）",
+     "en": "US November consumer price index (CPI) release"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "那斯達克",
+     "en": "Nasdaq Trader"
+    },
+    "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-46"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/5628/9922488"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/123398/9922555"
+   },
+   {
+    "name": {
+     "zh": "Finviz",
+     "en": "Finviz"
+    },
+    "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-11-30",
+     41119.55
+    ],
+    [
+     "2026-12-01",
+     41540.04
+    ],
+    [
+     "2026-12-02",
+     41252.01
+    ],
+    [
+     "2026-12-03",
+     42043.09
+    ],
+    [
+     "2026-12-04",
+     40963.46
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-11-30",
+     24479.21
+    ],
+    [
+     "2026-12-01",
+     24800.05
+    ],
+    [
+     "2026-12-02",
+     24689.01
+    ],
+    [
+     "2026-12-03",
+     24773.02
+    ],
+    [
+     "2026-12-04",
+     24186.78
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-11-30",
+     9438.71
+    ],
+    [
+     "2026-12-01",
+     9883.19
+    ],
+    [
+     "2026-12-02",
+     9626.8
+    ],
+    [
+     "2026-12-03",
+     10002.29
+    ],
+    [
+     "2026-12-04",
+     9362.48
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202611300119.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5658913"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612010138.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5660100"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612020152.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5661334"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612030140.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "LTN Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5662480"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612040116.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6681027"
+   }
+  ]
+ }
+}

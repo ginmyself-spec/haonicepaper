@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-05",
+ "latest": "2026-12-06",
  "days": [
+  {
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "伊朗稱荷莫茲5油輪爆炸；比特幣跌破4.1萬",
+    "en": "Iran claims 5 tankers blew up; bitcoin dips below $41K"
+   }
+  },
   {
    "date": "2026-12-05",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "西班牙右派過半；OPEC+首季配額不變",
     "en": "Spain's right wins majority; OPEC+ holds Q1 quotas"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "summary": {
-    "zh": "九合一藍11綠10；廢非核家園公投過關",
-    "en": "Local polls: KMT 11, DPP 10; nuclear vote passes"
    }
   }
  ]
