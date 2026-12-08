@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-07",
+ "latest": "2026-12-08",
  "days": [
+  {
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "川普揚言停擺撤軍；台股崩跌2077點",
+    "en": "Trump threatens troop pullout; TAIEX plunges 2,077"
+   }
+  },
   {
    "date": "2026-12-07",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "三油輪荷莫茲觸雷；台股連4紅漲420點",
     "en": "Iran: 3 tankers hit mines; TAIEX up 420"
-   }
-  },
-  {
-   "date": "2026-12-01",
-   "summary": {
-    "zh": "美軍炸伊朗布雷艇；台股飆1811點",
-    "en": "US hits Iranian mine-layer; TAIEX soars 1,811"
    }
   }
  ]
