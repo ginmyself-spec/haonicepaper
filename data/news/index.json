@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-08",
+ "latest": "2026-12-09",
  "days": [
+  {
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "飛彈擊中利雅德市中心；台股震盪收漲90點",
+    "en": "Missile hits central Riyadh; TAIEX ends up 90"
+   }
+  },
   {
    "date": "2026-12-08",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "俄猛襲烏克蘭19死；台股回檔288點",
     "en": "Russian strikes kill 19 in Ukraine; TAIEX down 288"
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "summary": {
-    "zh": "三油輪荷莫茲觸雷；台股連4紅漲420點",
-    "en": "Iran: 3 tankers hit mines; TAIEX up 420"
    }
   }
  ]
