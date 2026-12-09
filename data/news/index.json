@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-09",
+ "latest": "2026-12-10",
  "days": [
+  {
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "以國會今表決新政府；聯準會升息1碼",
+    "en": "Knesset votes on new government; Fed hikes"
+   }
+  },
   {
    "date": "2026-12-09",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "黃仁勳參院受質詢；台股大漲791點",
     "en": "Huang grilled in Senate; TAIEX jumps 791"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "summary": {
-    "zh": "俄猛襲烏克蘭19死；台股回檔288點",
-    "en": "Russian strikes kill 19 in Ukraine; TAIEX down 288"
    }
   }
  ]
