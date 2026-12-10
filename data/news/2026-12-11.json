@@ -1,0 +1,715 @@
+{
+ "date": "2026-12-11",
+ "updated": "2026-12-11T07:56:34+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "艾森科特任以色列總理；道瓊重挫1586點",
+  "en": "Eisenkot becomes Israel PM; Dow sinks 1,586"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "以色列國會信任案過關　艾森科特接任總理",
+    "en": "Knesset backs Eisenkot, ending Netanyahu era"
+   },
+   "body": {
+    "zh": "以色列國會 10 日以 58 票贊成、50 票反對、11 票棄權，通過前參謀總長艾森科特（Gadi Eisenkot）籌組的少數派政府信任投票，艾森科特隨即宣誓就任總理，納坦雅胡領導的聯合黨轉為在野。艾森科特在表決前表示新政府將翻開新的一頁，請外國友人以行動檢視政府；內閣橫跨右派、中間、左派與宗教政黨，並仰賴阿拉伯政黨支持，由利伯曼出任國防部長、拉皮德出任外交部長。納坦雅胡在國會為其任內在伊朗、黎巴嫩、敘利亞與加薩的軍事行動辯護，並誓言全力對抗新政府；美國總統川普則表示相信艾森科特會做得很好。",
+    "en": "Israel's Knesset approved the minority government of former military chief Gadi Eisenkot in a confidence vote on December 10, by 58 to 50 with 11 abstentions, and Eisenkot was sworn in as prime minister at once, sending Benjamin Netanyahu's Likud into opposition. Before the vote Eisenkot said the government would open a new page and asked foreign friends to judge it by its actions; the cabinet spans right-wing, centrist, left-wing and religious parties and relies on support from Arab-led parties, with Avigdor Lieberman as defence minister and Yair Lapid as foreign minister. Netanyahu defended his government's military operations in Iran, Lebanon, Syria and Gaza in his Knesset speech and vowed to fight the new government, while US President Donald Trump said he believed Eisenkot would do very well."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/6809/9933450"
+    },
+    {
+     "name": {
+      "zh": "星島頭條",
+      "en": "Sing Tao Headline"
+     },
+     "url": "https://www.stheadline.com/realtime-world/3646758/%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E7%8D%B2%E5%9C%8B%E6%9C%8358%E7%A5%A8%E8%B4%8A%E6%88%90%E7%B5%84%E5%B0%91%E6%95%B8%E6%B4%BE%E6%94%BF%E5%BA%9C-%E5%8F%96%E4%BB%A3%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E6%88%90%E4%BB%A5%E8%89%B2%E5%88%97%E7%B8%BD%E7%90%86"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "黃仁勳眾院閉門作證　兩黨議員仍不滿",
+    "en": "Huang's closed-door testimony leaves lawmakers unsatisfied"
+   },
+   "body": {
+    "zh": "輝達執行長黃仁勳 10 日（美東時間）出席美國眾議院情報委員會近 3 小時的閉門聽證，為 10 天內第 3 度赴國會，會後未回應媒體提問。共和黨眾議員法隆（Pat Fallon）表示認為黃仁勳不應續任執行長，克倫肖（Dan Crenshaw）說疑慮並未減少；民主黨首席議員海姆斯（Jim Himes）則稱仍不清楚黃樂（Alice Huang）與中國國安部的關係。黃仁勳在書面證詞中為婚外情致歉，承認未妥善保護個人裝置但稱未見遭入侵證據，並提出由輝達保有設備所有權、要求揭露終端客戶並搭載晶片追蹤軟體的「端到端合規」供貨模式。",
+    "en": "Nvidia CEO Jensen Huang spent nearly three hours in a closed-door House Intelligence Committee hearing on December 10 (US Eastern time), his third appearance before Congress in 10 days, and left without answering reporters' questions. Republican Rep. Pat Fallon said he did not think Huang should remain CEO and Rep. Dan Crenshaw said his concerns had not eased, while the committee's top Democrat, Jim Himes, said lawmakers still did not know the nature of Alice Huang's ties to China's Ministry of State Security. In written testimony Huang apologised for his affair, admitted he had not adequately protected his personal devices though he had seen no evidence of a breach, and proposed an 'end-to-end compliance' supply model under which Nvidia keeps ownership of systems, partners disclose end customers and chip-tracking software is installed."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6689882"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612110008.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美停擺倒數　舒默支持眾院臨時撥款案",
+    "en": "Schumer backs House stopgap as shutdown nears"
+   },
+   "body": {
+    "zh": "美國聯邦政府經費將於美東時間 11 日午夜到期，參院民主黨領袖舒默 10 日表示支持眾院已通過的臨時撥款案，稱其雖不完美，但是維持政府運作的跨黨派途徑。參院多數黨領袖圖恩（John Thune）表示預計 11 日就該案表決，並放棄原本綑綁國防授權、農業法案與軍事追加預算的大型法案；該案 9 日晚程序表決未過，其中包含部分進步派民主黨人視為必要的伊朗戰爭經費限制條款，眾院版本則未納入。眾院版本 9 日以 344 票對 74 票通過，將政府經費延至明年 3 月 19 日；川普表示相信能避免停擺。",
+    "en": "With federal funding set to expire at midnight on December 11 US Eastern time, Senate Democratic leader Chuck Schumer said on December 10 he supports the House-passed stopgap, calling it far from perfect but a bipartisan path to keep the government open. Majority Leader John Thune said he expects a Senate vote on the bill on December 11 and dropped his larger package bundling the defence authorisation, the farm bill and supplemental military funding; that package failed a procedural vote on the night of December 9 and included limits on Iran war funding that some progressive Democrats see as essential, which the House bill omits. The House passed its version 344-74 on December 9, extending funding to March 19, and President Trump said he thinks a shutdown will be averted."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "Yahoo 新聞",
+      "en": "Yahoo News"
+     },
+     "url": "https://www.yahoo.com/news/politics/articles/schumer-backs-house-passed-stopgap-162901317.html"
+    },
+    {
+     "name": {
+      "zh": "ABC 新聞",
+      "en": "ABC News"
+     },
+     "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 新聞",
+      "en": "Yahoo News"
+     },
+     "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "普丁稱必取頓內次克　數小時後俄彈襲基輔",
+    "en": "Putin vows to take Donetsk; missiles hit Kyiv hours later"
+   },
+   "body": {
+    "zh": "俄羅斯總統普丁 10 日舉行約 4 小時的年終記者會，未提出結束戰爭的時間表，表示俄方將拿下烏克蘭頓內次克州全境，問題只在於何時，並重申邀請澤倫斯基到莫斯科會談、保證其安全；他也稱若西方停止援烏，戰爭可在數個月內結束。烏克蘭總統澤倫斯基表示，記者會結束數小時後，俄軍向基輔與聶伯城發射 16 枚彈道飛彈打擊民用基礎設施，基輔市府稱南橋與地鐵設施受損。另一方面，俄羅斯羅斯托夫州州長表示，烏克蘭攻擊塔干羅格的死亡人數已增至 14 人。",
+    "en": "Russian President Vladimir Putin held a roughly four-hour year-end news conference on December 10, giving no timetable for ending the war, saying Russia will take all of Ukraine's Donetsk region and that the only question is when, and repeating his invitation for Volodymyr Zelenskyy to meet him in Moscow with his security guaranteed; he also said the war could end within months if the West stopped supporting Ukraine. Zelenskyy said that hours after the event Russia fired 16 ballistic missiles at civilian infrastructure in Kyiv and Dnipro, and Kyiv city authorities said the Southern Bridge and metro facilities were damaged. Separately, the governor of Russia's Rostov region said the death toll from a Ukrainian strike on Taganrog had risen to 14."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由時報",
+      "en": "Liberty Times"
+     },
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5669512"
+    },
+    {
+     "name": {
+      "zh": "ABC 新聞",
+      "en": "ABC News"
+     },
+     "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612110016.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "南韓國會通過彈劾大法院長　憲政首例",
+    "en": "South Korea impeaches its chief justice, a first"
+   },
+   "body": {
+    "zh": "南韓國會 10 日下午表決，以 169 票贊成、4 票反對、3 票棄權、4 票無效，通過共同民主黨、祖國革新黨等泛執政陣營提出的大法院長曹喜大彈劾案，為南韓憲政史上首例；全院 299 席中有 180 人出席。彈劾書列出 6 項理由，包括 2024 年 12 月 3 日緊急戒嚴期間未採取行動捍衛司法權，以及處理總統李在明違反選舉法案件的程序異常。曹喜大表示遺憾，認為此舉將妨礙司法獨立與民眾受公正審判的權利，並稱當時已明確表示戒嚴違憲；彈劾書送達後他將停止職務，由憲法法院審理是否罷免，總統府則表示尊重並期待憲法法院獨立判斷。",
+    "en": "South Korea's National Assembly voted on the afternoon of December 10 to impeach Chief Justice Cho Hee-dae, 169 to 4 with 3 abstentions and 4 invalid ballots, on a motion from the Democratic Party, the Rebuilding Korea Party and other parties in the governing camp, the first such case in the country's constitutional history; 180 of 299 members took part. The indictment lists six grounds, including failing to defend judicial power during the December 3, 2024 martial law and irregular handling of the election-law case against President Lee Jae-myung. Cho expressed regret, saying the move would hinder judicial independence and citizens' right to a fair trial and that he had clearly called the martial law unconstitutional at the time; he will be suspended once the indictment is delivered, the Constitutional Court will decide whether to remove him, and the presidential office said it respects the process and expects the court to rule independently."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由時報",
+      "en": "Liberty Times"
+     },
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5669007"
+    },
+    {
+     "name": {
+      "zh": "中央社（華視轉載）",
+      "en": "CNA via CTS"
+     },
+     "url": "https://news.cts.com.tw/cna/international/202612/202612103110761.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "IMF：伊朗海運石油出口已歸零",
+    "en": "IMF says Iran's seaborne oil exports have hit zero"
+   },
+   "body": {
+    "zh": "國際貨幣基金（IMF）發言人柯札克（Julie Kozack）10 日在華府表示，在美國海軍封鎖下，伊朗經由海運的石油出口據評估已降至零；伊朗戰前石油出口約每日 180 萬桶，5 至 8 月間降至約 30 萬桶。IMF 指出，美國與以色列自今年 2 月對伊朗開戰以來，伊朗經濟受到重創，過去 7 個月通膨率逾 80%，里亞爾兌美元過去一年貶值約 60%。伊朗政府則為節省資源，宣布 10 日公家機關停止上班，官方電視台並稱全國半數地區的學校與大學將停課逾一週以節約能源。",
+    "en": "International Monetary Fund spokesperson Julie Kozack said in Washington on December 10 that, by the IMF's assessment, Iran's seaborne oil exports have fallen to zero under the US naval blockade, after dropping from about 1.8 million barrels a day before the war to about 300,000 between May and August. The IMF said the war the United States and Israel launched against Iran in February has dealt a heavy blow to its economy, with inflation above 80% over the past seven months and the rial down about 60% against the dollar over the past year. Iran declared December 10 a day off for government offices to conserve resources, and state TV said schools and universities in half the country would close for more than a week to save energy."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/124061/9933415"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "AI融資疑慮升溫　輝達跌近今年低點",
+    "en": "AI funding worries grow; Nvidia nears 2026 low"
+   },
+   "body": {
+    "zh": "英國新興雲端業者 Nscale 10 日表示，將暫停美國西維吉尼亞州 Monarch 運算園區的建設，待融資完成後再復工，預計融資於 2027 年第一季完成；該園區是 Nscale 與 Anthropic 約 450 億美元算力合約的核心。消息引發市場對 AI 基礎建設資金的疑慮，CoreWeave、Nebius 等新興雲端股重挫，輝達 10 日下跌 5.46% 收 125.57 美元、逼近今年低點，較 10 月 6 日高點下跌約 48%，AMD 與英特爾各跌約 7%。輝達最新季報也提醒，客戶可能面臨融資、電力與基礎設施方面的限制。",
+    "en": "UK neocloud Nscale said on December 10 it is pausing construction of its Monarch Compute Campus in West Virginia until financing closes, which it expects in the first quarter of 2027; the site is central to Nscale's roughly US$45 billion compute deal with Anthropic. The news revived worries about funding for AI infrastructure, sending neocloud stocks such as CoreWeave and Nebius sharply lower, while Nvidia fell 5.46% to US$125.57 on December 10, near its 2026 low and about 48% below its October 6 peak, and AMD and Intel each lost about 7%. Nvidia's latest quarterly report also warned that customers may face constraints on financing, power and infrastructure."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "Quartz",
+      "en": "Quartz"
+     },
+     "url": "https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026"
+    },
+    {
+     "name": {
+      "zh": "NOWnews",
+      "en": "NOWnews"
+     },
+     "url": "https://nownews.com/news/6899895"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6689882"
+    },
+    {
+     "name": {
+      "zh": "長橋證券",
+      "en": "Longbridge"
+     },
+     "url": "https://longbridge.com/zh-HK/news/308398256"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美CPI年增3.7%　市場押1月再升息",
+    "en": "US CPI at 3.7%; markets bet on January hike"
+   },
+   "body": {
+    "zh": "美國 10 日公布 11 月消費者物價指數（CPI）年增 3.7%、月減 0.1%，均符合預期，月減為 6 月以來首見，主因汽油價格月跌 11%；核心 CPI 年增 2.9%、月增 0.2%，食品雜貨月增 0.6%，為 4 月以來最大漲幅。數據公布後，芝商所 FedWatch 顯示市場預期聯準會明年 1 月再升息 1 碼的機率為 78.1%，摩根士丹利則上調預測至 2027 年升息 3 次。截至 12 月 5 日當週，初領失業救濟金人數為 19.3 萬人，較前一週增加。",
+    "en": "The US said on December 10 that the consumer price index rose 3.7% year on year in November and fell 0.1% from October, both in line with forecasts, the first monthly drop since June, led by an 11% fall in gasoline prices; core CPI rose 2.9% on the year and 0.2% on the month, and grocery prices climbed 0.6%, the most since April. After the release, CME FedWatch showed a 78.1% probability of another quarter-point Fed hike in January, and Morgan Stanley raised its forecast to three hikes in 2027. Initial jobless claims for the week ended December 5 rose to 193,000."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5599/9933248"
+    },
+    {
+     "name": {
+      "zh": "長橋證券",
+      "en": "Longbridge"
+     },
+     "url": "https://longbridge.com/zh-HK/news/308398256"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "川普：將延長美中貿易休兵　下週晤習",
+    "en": "Trump to extend China trade truce before Xi talks"
+   },
+   "body": {
+    "zh": "美國總統川普 10 日對記者表示，美中將延長原訂明年 1 月 10 日到期的貿易休兵，並稱中國將採購更多黃豆等產品。川普將於 14、15 日在佛羅里達州多拉爾主辦 20 國集團（G20）峰會，並在場邊與中國國家主席習近平舉行今年第 4 度會面。雙方於 2025 年 6 月達成休兵，承諾調降關稅並暫不實施新的貿易限制，美方放寬晶片技術與乙烷出口管制，中方則讓美企更容易取得稀土；中國駐美大使館未立即回應。",
+    "en": "US President Donald Trump told reporters on December 10 that the United States and China will extend their trade truce, due to expire on January 10, adding that China will buy a lot more soybeans and other goods. Trump hosts the G20 summit in Doral, Florida, on December 14-15, where he is set to hold his fourth meeting this year with Chinese President Xi Jinping. Under the truce reached in June 2025, both sides pledged to scale back tariffs and hold off on new trade restrictions, with Washington easing export curbs on chip technology and ethane and Beijing making rare earths easier for US firms to obtain; the Chinese Embassy did not immediately comment."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "美聯社（ClickOnDetroit 轉載）",
+      "en": "AP via ClickOnDetroit"
+     },
+     "url": "https://www.clickondetroit.com/business/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/"
+    },
+    {
+     "name": {
+      "zh": "自由時報",
+      "en": "Liberty Times"
+     },
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5669507"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美監管機構定案　調降銀行資本要求",
+    "en": "US regulators finalise lower bank capital rules"
+   },
+   "body": {
+    "zh": "美國聯準會、聯邦存款保險公司（FDIC）與金融管理局（OCC）10 日發布銀行資本框架最終規則，預期將小幅降低大型銀行、並適度降低小型銀行的資本要求；聯準會另發布衡量系統性風險、對最大型銀行控股公司加計資本的最終規則。新規則將於 2028 年 1 月 1 日生效，部分條款設有過渡期。聯準會主席華許表示這項程序已拖得夠久，FDIC 主席希爾（Travis Hill）則說新規則兼顧銀行體系安全穩健與支持經濟成長。",
+    "en": "The Federal Reserve, the FDIC and the OCC issued a final rule overhauling bank capital requirements on December 10, which they expect to modestly lower requirements for large banks and moderately lower them for smaller ones; the Fed also finalised a rule measuring systemic risk that sets extra capital for the largest bank holding companies. The rules take effect on January 1, 2028, with transition periods for some provisions. Fed Chair Kevin Warsh said the process had gone on long enough, and FDIC Chair Travis Hill said the rule keeps the system safe and sound while letting banks support economic growth."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "PYMNTS",
+      "en": "PYMNTS"
+     },
+     "url": "https://www.pymnts.com/legal/bank-regulation/2026/us-regulators-cut-bank-capital-requirements/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "台積電11月營收5619億　年增63.5%",
+    "en": "TSMC November sales up 63.5% to NT$561.9B"
+   },
+   "body": {
+    "zh": "台積電 10 日公布 11 月合併營收 5,619.07 億元，較 10 月的歷史新高減少 4.3%，年增 63.5%，創歷年同期新高；前 11 月累計營收 5 兆 475.2 億元，年增 45.3%。10、11 月營收合計約 1 兆 1,488 億元，法人估計第四季財測（523 億至 543 億美元）可望達成，並認為 11 月 19 日生效的美國出口管制新規可能延後部分訂單，但不致影響全年目標。聯發科同日公布 11 月營收 715 億元，創單月新高。",
+    "en": "TSMC reported November revenue of NT$561.91 billion on December 10, down 4.3% from October's record but up 63.5% from a year earlier, its highest November ever; January-November revenue reached NT$5.0475 trillion, up 45.3%. With October and November together at about NT$1.1488 trillion, analysts expect the company to meet its fourth-quarter guidance of US$52.3 billion to US$54.3 billion, saying new US export controls effective November 19 may delay some orders but should not derail full-year targets. MediaTek reported record monthly revenue of NT$71.5 billion for November on the same day."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612100136.aspx"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5607/9933428"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-10",
+   "close": 38880.12,
+   "change": 246.83,
+   "pct": 0.64,
+   "open": 39108.59,
+   "high": 39600.83,
+   "low": 38738.29,
+   "prev": 38633.29,
+   "turnover": {
+    "zh": "5,825.10 億元",
+    "en": "NT$582.51 billion"
+   },
+   "headline": {
+    "zh": "台積電填息後翻黑　台股漲247點",
+    "en": "TAIEX gains 247 as TSMC slips after ex-dividend"
+   },
+   "body": {
+    "zh": "加權指數 10 日以 39,108.59 點開出，盤中最高 39,600.83 點、最低 38,738.29 點，終場上漲 246.83 點（0.64%）收 38,880.12 點，未能守住 39,000 點；成交值 5,825.10 億元，上市上漲 868 家、下跌 153 家、平盤 85 家。市場消化聯準會升息 1 碼與輝達如期補交季報，但量能不足使漲幅收斂：台積電除息 7 元、開盤即填息後轉弱，終場下跌 5 元（0.24%）收 2,110 元；聯發科大漲 5.27% 收 3,795 元、貢獻指數約 99 點，鴻海下跌 1.16% 收 213 元，記憶體與玻璃類股交投熱絡。櫃買指數大漲 8.14 點（2.69%）收 310.27 點，中小型股表現強於權值股；新台幣收 33.008 元兌 1 美元，升值 0.8 分。",
+    "en": "The TAIEX opened at 39,108.59 on December 10, ranged between 38,738.29 and 39,600.83, and closed up 246.83 points (0.64%) at 38,880.12, failing to hold 39,000; turnover was NT$582.51 billion, with 868 listed stocks up, 153 down and 85 unchanged. Investors digested the Fed's quarter-point hike and Nvidia's on-time quarterly filing, but thin volume capped gains: TSMC went ex-dividend at NT$7, recouped the payout at the open, then weakened to close down NT$5 (0.24%) at NT$2,110, while MediaTek jumped 5.27% to NT$3,795, adding about 99 index points, Hon Hai fell 1.16% to NT$213, and memory and glass stocks drew heavy trading. The TPEx index surged 8.14 points (2.69%) to 310.27 as smaller stocks outperformed heavyweights, and the Taiwan dollar firmed 0.8 cents to 33.008 per US dollar."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": -82.98
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": 12.64
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": -4.59
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": -74.92,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資賣超 82.98 億元，賣壓較前一日的 357.31 億元明顯收斂；自營商賣超 4.59 億元（自行買賣賣超 8.79 億元、避險買超 4.21 億元），投信買超 12.64 億元，三大法人合計賣超 74.92 億元，為連續第 5 個交易日賣超。",
+    "en": "Foreign investors sold a net NT$8.30 billion, far less than NT$35.73 billion the previous day; dealers sold a net NT$459 million (proprietary trading -NT$879 million, hedging +NT$421 million) and investment trusts bought a net NT$1.26 billion, for a combined net sale of NT$7.49 billion, a fifth straight day of net selling."
+   },
+   "otc": {
+    "close": 310.27,
+    "change": 8.14,
+    "pct": 2.69
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612100133.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社（華視轉載）",
+      "en": "CNA via CTS"
+     },
+     "url": "https://news.cts.com.tw/cna/money/202612/202612103110564.html"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/7251/9932019"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/7251/9932274"
+    },
+    {
+     "name": {
+      "zh": "四季線上",
+      "en": "4gTV"
+     },
+     "url": "https://www.4gtv.tv/article/2026121004000018"
+    },
+    {
+     "name": {
+      "zh": "方格子（時空旅人）",
+      "en": "Vocus (Time Traveler Lab)"
+     },
+     "url": "https://vocus.cc/article/6b1a7561fd897800019bacdd"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 股市",
+      "en": "Yahoo Stock"
+     },
+     "url": "https://tw.stock.yahoo.com/news/12-10%E6%96%B0%E5%8F%B0%E5%B9%A3%E5%85%8C%E7%BE%8E%E5%85%83%E5%8C%AF%E7%8E%87%E4%BB%A533-008%E5%85%83%E4%BD%9C%E6%94%B6-%E5%8D%87%E5%80%BC0-8%E5%88%86-080300674.html"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-10",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 49148.59,
+     "change": -1586.58,
+     "pct": -3.13
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7046.57,
+     "change": -211.5,
+     "pct": -2.91
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 23334.34,
+     "change": -729.04,
+     "pct": -3.03
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 8794.94,
+     "change": -433.2,
+     "pct": -4.69
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 324.26,
+     "change": -16.11,
+     "pct": -4.73
+    }
+   ],
+   "headline": {
+    "zh": "AI融資疑慮重擊　道瓊崩1586點",
+    "en": "AI funding fears sink Dow 1,586 points"
+   },
+   "body": {
+    "zh": "美股 10 日全面重挫，Nscale 暫停為 Anthropic 興建的資料中心、引發 AI 融資疑慮，加上 11 月 CPI 雖符合預期但通膨仍高，市場擔心聯準會繼續升息。終場道瓊下跌 1,586.58 點（3.13%）收 49,148.59 點，為 11 月 5 日以來最大單日跌點，標普 500 下跌 211.50 點（2.91%）收 7,046.57 點，那斯達克下跌 729.04 點（3.03%）收 23,334.34 點；費城半導體指數重挫 433.20 點（4.69%）收 8,794.94 點，台積電 ADR 下跌 16.11 美元（4.73%）收 324.26 美元。個股方面，輝達跌 5.46%，AMD 與英特爾各跌約 7%，Alphabet 跌 3.68%、微軟跌 3.56%，日月光 ADR 跌 5.34%；川普則在社群媒體批評聯準會升息政策。",
+    "en": "US stocks tumbled across the board on December 10 as Nscale's pause of a data centre being built for Anthropic stoked worries about AI financing, and November CPI, though in line with forecasts, showed inflation still high enough to keep the Fed hiking. The Dow closed down 1,586.58 points (3.13%) at 49,148.59, its biggest one-day point drop since November 5, the S&P 500 fell 211.50 points (2.91%) to 7,046.57 and the Nasdaq lost 729.04 points (3.03%) to 23,334.34, while the SOX slumped 433.20 points (4.69%) to 8,794.94 and the TSMC ADR fell US$16.11 (4.73%) to US$324.26. Nvidia dropped 5.46%, AMD and Intel each lost about 7%, Alphabet fell 3.68%, Microsoft 3.56% and the ASE ADR 5.34%, and President Trump criticised the Fed's rate policy on social media."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "工商時報",
+      "en": "Commercial Times"
+     },
+     "url": "https://www.ctee.com.tw/news/20261211700392-430702"
+    },
+    {
+     "name": {
+      "zh": "NOWnews",
+      "en": "NOWnews"
+     },
+     "url": "https://nownews.com/news/6899895"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 股市",
+      "en": "Yahoo Stock"
+     },
+     "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr10%E6%97%A5%E4%B8%8B%E8%B7%8C16-11%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%854-73-%E6%8A%98%E5%8F%B0%E8%82%A12140-63%E5%85%83-215105005.html"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/11（美東）",
+     "en": "Dec 11 (US ET)"
+    },
+    "text": {
+     "zh": "美國參議院預計表決眾院版臨時撥款案；聯邦政府經費於美東 11 日午夜（台北 12 日下午 1 時）到期",
+     "en": "US Senate expected to vote on the House-passed stopgap; federal funding expires at midnight Dec 11 ET (1 p.m. Dec 12 Taipei)"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/14–15",
+     "en": "Dec 14-15"
+    },
+    "text": {
+     "zh": "G20 峰會在美國佛羅里達州多拉爾舉行，川普與習近平預計場邊會面，可能討論延長貿易休兵",
+     "en": "G20 summit in Doral, Florida, where Trump and Xi are expected to meet on the sidelines and may discuss extending the trade truce"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/17–18",
+     "en": "Dec 17-18"
+    },
+    "text": {
+     "zh": "台灣央行、歐洲央行與英國央行 17 日公布利率決策，日本央行 18 日公布利率決策",
+     "en": "Taiwan's central bank, the ECB and the Bank of England announce rate decisions on Dec 17; the Bank of Japan follows on Dec 18"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "ABC 新聞",
+     "en": "ABC News"
+    },
+    "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147"
+   },
+   {
+    "name": {
+     "zh": "美聯社（ClickOnDetroit 轉載）",
+     "en": "AP via ClickOnDetroit"
+    },
+    "url": "https://www.clickondetroit.com/business/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/"
+   },
+   {
+    "name": {
+     "zh": "MoneyDJ 理財網",
+     "en": "MoneyDJ"
+    },
+    "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=24ed66d0-81d5-4b3e-b81a-72970c5f0cef"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-04",
+     40963.46
+    ],
+    [
+     "2026-12-07",
+     38886.28
+    ],
+    [
+     "2026-12-08",
+     38976.81
+    ],
+    [
+     "2026-12-09",
+     38633.29
+    ],
+    [
+     "2026-12-10",
+     38880.12
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-04",
+     24186.78
+    ],
+    [
+     "2026-12-07",
+     23826.04
+    ],
+    [
+     "2026-12-08",
+     24026.1
+    ],
+    [
+     "2026-12-09",
+     24063.38
+    ],
+    [
+     "2026-12-10",
+     23334.34
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-04",
+     9362.48
+    ],
+    [
+     "2026-12-07",
+     8991.85
+    ],
+    [
+     "2026-12-08",
+     8933.82
+    ],
+    [
+     "2026-12-09",
+     9228.14
+    ],
+    [
+     "2026-12-10",
+     8794.94
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612040116.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6681027"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612070112.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6683755"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612080130.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6685032"
+   },
+   {
+    "name": {
+     "zh": "中央社（華視轉載）",
+     "en": "CNA via CTS"
+    },
+    "url": "https://news.cts.com.tw/cna/money/202612/202612093110098.html"
+   },
+   {
+    "name": {
+     "zh": "新頭殼",
+     "en": "Newtalk"
+    },
+    "url": "https://newtalk.tw/news/view/2026-12-10/1076237"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612100133.aspx"
+   },
+   {
+    "name": {
+     "zh": "工商時報",
+     "en": "Commercial Times"
+    },
+    "url": "https://www.ctee.com.tw/news/20261211700392-430702"
+   }
+  ]
+ }
+}

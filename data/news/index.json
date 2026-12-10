@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-10",
+ "latest": "2026-12-11",
  "days": [
+  {
+   "date": "2026-12-11",
+   "summary": {
+    "zh": "艾森科特任以色列總理；道瓊重挫1586點",
+    "en": "Eisenkot becomes Israel PM; Dow sinks 1,586"
+   }
+  },
   {
    "date": "2026-12-10",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "美F-16荷莫茲墜毀；台股重挫1079點",
     "en": "US F-16 down near Hormuz; TAIEX sinks 1,079"
-   }
-  },
-  {
-   "date": "2026-12-04",
-   "summary": {
-    "zh": "黃仁勳參院受質詢；台股大漲791點",
-    "en": "Huang grilled in Senate; TAIEX jumps 791"
    }
   }
  ]
