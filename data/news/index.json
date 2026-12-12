@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-11",
+ "latest": "2026-12-12",
  "days": [
+  {
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "川普稱俄烏同意假期停火；台股週挫逾一成",
+    "en": "Trump says holiday truces agreed; TAIEX down 10% on week"
+   }
+  },
   {
    "date": "2026-12-11",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "伊朗稱荷莫茲5油輪爆炸；比特幣跌破4.1萬",
     "en": "Iran claims 5 tankers blew up; bitcoin dips below $41K"
-   }
-  },
-  {
-   "date": "2026-12-05",
-   "summary": {
-    "zh": "美F-16荷莫茲墜毀；台股重挫1079點",
-    "en": "US F-16 down near Hormuz; TAIEX sinks 1,079"
    }
   }
  ]

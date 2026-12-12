@@ -1,0 +1,687 @@
+{
+ "date": "2026-12-12",
+ "updated": "2026-12-12T08:00:12+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "川普稱俄烏同意假期停火；台股週挫逾一成",
+  "en": "Trump says holiday truces agreed; TAIEX down 10% on week"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "川普稱俄烏同意假期停火　換俘3404人",
+    "en": "Trump says Russia, Ukraine agree holiday truces"
+   },
+   "body": {
+    "zh": "美國總統川普 11 日（美東時間）表示，與俄羅斯總統普丁通話後，普丁同意在 12 月 31 日至明年 1 月 2 日、1 月 6 日至 8 日的新年與東正教聖誕假期停火，美方另提議 12 月 24 日至 26 日也停火；他並稱 11 月在阿布達比談判達成的換俘已敲定，雙方各釋放 1,702 人、共 3,404 人。克里姆林宮助理烏沙可夫表示，停火倡議由普丁提出，將適用於整條接觸線。烏克蘭總統澤倫斯基同日表示支持上述三段假期停火，認為是停止戰鬥、邁向持久和平談判的好機會，並要求團隊盡速研議各項提案。",
+    "en": "US President Donald Trump said on December 11 (US time) that after a phone call with Russian President Vladimir Putin, Putin agreed to ceasefires for New Year and Orthodox Christmas, from December 31 to January 2 and from January 6 to 8, and that the US also proposed a pause from December 24 to 26; he added that a prisoner exchange agreed at talks in Abu Dhabi in November had been finalised, with each side releasing 1,702 people, 3,404 in all. Kremlin aide Yury Ushakov said the ceasefire initiative was put forward by Putin and would apply along the entire line of contact. Ukrainian President Volodymyr Zelensky said the same day that Ukraine supports all three holiday ceasefires, calling them a good chance to halt the fighting and move toward talks on a lasting peace, and asked his teams to work through the proposals quickly."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由時報（中央社）",
+      "en": "Liberty Times (CNA)"
+     },
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5670514"
+    },
+    {
+     "name": {
+      "zh": "新華社",
+      "en": "Xinhua"
+     },
+     "url": "https://english.news.cn/20261212/0e8591d87e264364b4382937d9cf94e9/c.html"
+    },
+    {
+     "name": {
+      "zh": "ABC 新聞",
+      "en": "ABC News"
+     },
+     "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美參院85比14推進撥款案　停擺倒數",
+    "en": "Senate advances stopgap 85-14 as deadline nears"
+   },
+   "body": {
+    "zh": "美國參議院 11 日（美東時間）以 85 票對 14 票通過程序表決，推進眾院已通過、將聯邦政府經費延長至明年 3 月 19 日的臨時撥款案，4 名共和黨與 10 名民主黨參議員投下反對票。共和黨參議員史考特（Rick Scott）要求先就永久實施日光節約時間的法案表決，一度拖延最終表決；多數黨領袖圖恩表示該提案遭強烈反對，川普則表態支持該法案，但稱不應妨礙國會維持政府運作，CNBC 隨後報導史考特暫時讓步。現行經費於美東 12 日凌晨 0 時 1 分（台北 12 日下午 1 時 1 分）到期，本報截稿時尚未能確認最終表決結果。",
+    "en": "The US Senate voted 85 to 14 on December 11 (US time) to advance the House-passed stopgap bill that would fund the federal government through March 19, with four Republicans and 10 Democrats voting no. Republican Senator Rick Scott held up final passage by demanding a vote on a bill to make daylight saving time permanent; Majority Leader John Thune said that proposal faces intense opposition, and President Trump said he backs it but that it should not get in the way of keeping the government open, after which CNBC reported that Scott had relented for now. Current funding expires at 12:01 a.m. ET on December 12 (1:01 p.m. Taipei time), and the result of the final vote could not be confirmed by press time."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "Spokesman-Review",
+      "en": "Spokesman-Review"
+     },
+     "url": "https://www.spokesman.com/stories/2026/dec/11/senate-tees-up-vote-to-avert-shutdown-but-daylight/"
+    },
+    {
+     "name": {
+      "zh": "東網",
+      "en": "on.cc"
+     },
+     "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261212/bkn-20261212070119633-1212_00992_001.html"
+    },
+    {
+     "name": {
+      "zh": "CNBC",
+      "en": "CNBC"
+     },
+     "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "基輔汽車炸彈奪4命　含烏軍准將",
+    "en": "Kyiv car bomb kills four, including a general"
+   },
+   "body": {
+    "zh": "烏克蘭首都基輔市中心 11 日發生汽車炸彈爆炸，造成 4 人死亡，包括北方作戰司令部副司令瑟琴科（Serhii Sirchenko）准將與兩名校級軍官；烏克蘭檢察總長辦公室將其定性為恐怖攻擊，國安局（SBU）指為俄方破壞穩定的行動，俄方官員未立即回應。同日俄軍飛彈擊中東南部札波羅熱一輛巴士，造成 20 人死亡、11 人受傷，澤倫斯基形容此舉「完全瘋狂」。美國駐基輔大使館已發布安全警示並暫時關閉。",
+    "en": "A car bomb exploded in central Kyiv on December 11, killing four people, including Brigadier General Serhii Sirchenko, deputy commander of Operational Command North, and two other officers; Ukraine's Prosecutor General's Office classified it as a terrorist attack and the SBU security service blamed Russian efforts to destabilise the country, while Russian officials made no immediate comment. The same day a Russian missile hit a bus in Zaporizhzhia in the southeast, killing 20 people and wounding 11, which Zelensky called absolutely insane. The US Embassy in Kyiv issued a security alert and closed."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "PBS NewsHour（美聯社）",
+      "en": "PBS NewsHour (AP)"
+     },
+     "url": "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "密爾瓦基伊斯蘭中心槍擊　1死1傷",
+    "en": "Milwaukee Islamic centre attack leaves one dead"
+   },
+   "body": {
+    "zh": "美國威斯康辛州密爾瓦基市一處伊斯蘭宣教中心 11 日（當地時間）遭一名持步槍男子攻擊，警方表示 1 人遭射殺身亡、1 人受傷；槍手為 19 歲男子，在中心外遭武裝保全開槍擊中，送醫後不治，行兇過程曾在網路直播。警察局長諾曼（Jeffrey Norman）稱這是針對穆斯林社群的蓄意攻擊，並讚揚保全反應迅速英勇；警方在現場查獲步槍、彈匣及帶有納粹符號的防彈裝備，確切動機仍在調查中。",
+    "en": "A man armed with a rifle attacked an Islamic dawah centre in Milwaukee, Wisconsin, on December 11 (local time), and police said one person was shot dead and another wounded; the gunman, a 19-year-old man who livestreamed the attack, was shot outside the centre by an armed security guard and died in hospital. Police Chief Jeffrey Norman called it a targeted attack on the Muslim community and praised the guard's quick, courageous response; officers found rifles, magazines and body armour bearing a Nazi symbol, and the exact motive is still under investigation."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "FOX6 新聞",
+      "en": "FOX6 News"
+     },
+     "url": "https://www.fox6now.com/news/milwaukee-islamic-dawah-center-shooting-what-we-know-about-shooter"
+    },
+    {
+     "name": {
+      "zh": "Spokesman-Review（路透）",
+      "en": "Spokesman-Review (Reuters)"
+     },
+     "url": "https://www.spokesman.com/stories/2026/dec/11/two-dead-as-gunman-opens-fire-at-milwaukee-islamic/"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612120008.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "日本擬5年66兆圓國防費　北海道部署新飛彈",
+    "en": "Japan plans ¥66tn defence budget, new missiles"
+   },
+   "body": {
+    "zh": "日本首相高市早苗 11 日公布新的 5 年國防支出計畫，目標在 2032 年 3 月前將國安相關支出提高至國內生產毛額（GDP）的 3%，5 年總額約 66.3 兆日圓，遠高於現行計畫的 43 兆日圓；日本目前相關支出每年約 10.6 兆日圓、約占 GDP 的 1.9%。防衛省同日表示，25 式高速滑翔彈系統已在北海道上富良野駐屯地開始運作，距俄方控制的國後島約 250 公里。俄羅斯外交部本週稍早警告此部署構成直接威脅、將採取反制，日本官房長官木原稔則表示日本防衛政策並非以特定國家為威脅，中國也表達高度關切。",
+    "en": "Japanese Prime Minister Sanae Takaichi on December 11 unveiled a new five-year defence spending plan that aims to raise national-security-related spending to 3% of GDP by March 2032, with a five-year total of about ¥66.3 trillion, far above ¥43 trillion in the current plan; Japan now spends about ¥10.6 trillion a year on such items, roughly 1.9% of GDP. The defence ministry said the same day that its Type-25 hyper-velocity gliding projectile system had begun operating at Camp Kamifurano in Hokkaido, about 250 km from Russian-held Kunashir Island. Russia's foreign ministry warned earlier in the week that the deployment would pose a direct threat and that it would take countermeasures, while Chief Cabinet Secretary Minoru Kihara said Japan's defence policy does not treat any particular country as a threat, and China expressed great concern."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612110283.aspx"
+    },
+    {
+     "name": {
+      "zh": "台北時報",
+      "en": "Taipei Times"
+     },
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869325"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美核偵測機飛近俄北部禁區　華府未說明",
+    "en": "US nuclear sniffer jet flies near Russian test zone"
+   },
+   "body": {
+    "zh": "法新社分析航班追蹤資料指出，美軍 WC-135「持續鳳凰」核輻射偵測機 5 日降落英國米登霍爾空軍基地後，至少兩度飛往俄羅斯北部與核試相關的軍事管制區新地島附近，11 日報導時已向西飛返美國，華府未公開說明派遣原因。俄羅斯國家原子能公司表示，3 日莫斯科以東約 400 公里一處大型核設施發生爆炸，地點為非核區域的傳統彈藥工廠，至少 5 人死亡；德國 4 日表示未偵測到放射性物質外洩。",
+    "en": "An AFP analysis of flight-tracking data found that a US WC-135 Constant Phoenix radiation-detection aircraft, which landed at RAF Mildenhall in England on December 5, flew at least twice toward Novaya Zemlya, a restricted military zone in northern Russia linked to nuclear testing, and was flying west back toward the US when the report came out on December 11; Washington has not publicly explained the deployment. Russia's state nuclear company Rosatom has said an explosion on December 3 at a large nuclear facility about 400 km east of Moscow occurred in a non-nuclear conventional munitions workshop and killed at least five people, and Germany said on December 4 that no release of radioactive material had been detected."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612120004.aspx"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "油價跌至8月初來低點　布蘭特跌6%",
+    "en": "Oil sinks to lowest since early August"
+   },
+   "body": {
+    "zh": "國際油價 11 日（美東時間）大幅下挫，西德州中質原油 1 月期貨下跌 5.8% 至每桶 77.20 美元，為 8 月初以來最低；布蘭特原油 2 月期貨下跌約 6% 至每桶 84.77 美元，盤中一度跌破 85 美元。報導指出，波斯灣原油出口強勁、中東地緣政治風險溢價縮小，加上利率前景可能拖累經濟成長，資金撤出油市，年底交投清淡也放大跌勢。油價重挫帶動美國 10 年期公債殖利率下滑 2 個基點至 4.89%，但艾克森美孚與雪佛龍等能源股各跌逾 5%。",
+    "en": "Oil prices tumbled on December 11 (US time): January WTI futures fell 5.8% to US$77.20 a barrel, the lowest since early August, and February Brent fell about 6% to US$84.77, briefly dipping below US$85 during the session. Reports cited strong Persian Gulf crude exports, a shrinking Middle East risk premium and a rate outlook that could weigh on growth as investors pulled out of oil, with thin year-end trading amplifying the drop. The slide pulled the US 10-year Treasury yield down 2 basis points to 4.89%, while energy stocks Exxon Mobil and Chevron each fell more than 5%."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "聯合新聞網（中央社）",
+      "en": "UDN (CNA)"
+     },
+     "url": "https://udn.com/news/story/6811/9935593"
+    },
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "Liberty Times Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5670520"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6690796"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "紐約聯準會重啟購債　月購百億美元短債",
+    "en": "NY Fed restarts bill buying to ease year-end strain"
+   },
+   "body": {
+    "zh": "紐約聯邦準備銀行 11 日宣布，將在 12 月 14 日至明年 1 月 14 日期間，透過「準備金管理購買」機制買進約 100 億美元短期國庫券，另進行 124 億美元再投資購買以抵銷到期債券。聯準會表示，年底與春季報稅期前金融體系流動性常趨緊，此舉屬技術性操作，與通膨及就業目標無關。這項購債宣布距聯準會本週升息僅兩天；聯準會目前總資產約 6.7 兆美元，分析人士估計相關購買可能使資產負債表增加 1,000 億至 2,000 億美元，主席華許則主張縮小資產負債表。",
+    "en": "The New York Fed said on December 11 that it will buy about US$10 billion of short-term Treasury bills between December 14 and January 14 under its reserve management purchase programme, plus US$12.4 billion of reinvestment purchases to offset maturing bonds. The Fed said liquidity often tightens around year-end and before the spring tax date, and described the move as technical and separate from its inflation and jobs goals. The announcement came two days after the Fed raised rates this week; the Fed holds about US$6.7 trillion in assets, analysts estimate such purchases could add US$100 billion to US$200 billion to the balance sheet, and Chair Kevin Warsh favours a smaller one."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "路透（Yahoo 財經轉載）",
+      "en": "Reuters via Yahoo Finance"
+     },
+     "url": "https://finance.yahoo.com/economy/policy/articles/ny-fed-restart-management-purchases-204903486.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "英國10月經濟零成長　歐股收黑",
+    "en": "UK economy stalls in October; European stocks fall"
+   },
+   "body": {
+    "zh": "英國國家統計局 11 日公布，10 月國內生產毛額（GDP）月增 0%，低於經濟學家預期的 0.1%；服務業萎縮 0.1%，其中面向消費者的服務業減少 0.7%，製造業下滑 0.4%，營建業則成長 0.7%。截至 10 月的 3 個月 GDP 成長 0.6%，與 AI 相關的服務業成長 2.2%，高於整體服務業的 0.6%；英國財政大臣表示，數據反映全球持續的不確定性對英國經濟造成壓力。歐股當天收黑，倫敦富時 100 指數下跌 0.79% 收 10,790.92 點，法蘭克福 DAX 指數下跌 1.13% 收 25,315.60 點，巴黎 CAC 40 指數下跌 0.37% 收 8,230.29 點。",
+    "en": "Britain's Office for National Statistics said on December 11 that GDP was flat in October, against economists' forecast of 0.1% growth; services shrank 0.1%, with consumer-facing services down 0.7%, manufacturing fell 0.4% and construction grew 0.7%. GDP rose 0.6% in the three months to October, and AI-related services grew 2.2%, outpacing services overall at 0.6%; the Chancellor said the figures confirmed the pressure on the UK economy from continued global uncertainty. European stocks closed lower, with London's FTSE 100 down 0.79% at 10,790.92, Frankfurt's DAX down 1.13% at 25,315.60 and Paris's CAC 40 down 0.37% at 8,230.29."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "ITV 新聞",
+      "en": "ITV News"
+     },
+     "url": "https://www.itv.com/news/2026-12-11/uk-economy-flatlines-in-october-with-no-growth-recorded"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612120002.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "台股單週重挫逾一成　市值蒸發13.56兆",
+    "en": "TAIEX loses 10% in a week, NT$13.56tn wiped out"
+   },
+   "body": {
+    "zh": "加權指數 11 日收 36,814.39 點，本週累計下跌 4,149.07 點、約 10.13%，電子零組件類股週跌 18.08% 跌幅最大，生技醫療類股逆勢上漲 3.58%；上市公司總市值約 120.70 兆元，較上週減少約 13.56 兆元。指數距 10 月 6 日盤中高點 49,968.92 點已下跌 26.33%，外資 11 日單日賣超 501.88 億元。金管會表示持續關注市場與國際情勢，已要求證交所與櫃買中心建置「台股儀表板」提升資訊透明度，並呼籲投資人理性判斷、做好風險控管。",
+    "en": "The TAIEX closed at 36,814.39 on December 11, down 4,149.07 points or about 10.13% for the week, with electronic components the worst sector at -18.08% and biotech and medical stocks bucking the trend with a 3.58% gain; the total market value of listed companies fell by about NT$13.56 trillion from the previous week to about NT$120.70 trillion. The index is now 26.33% below its October 6 intraday high of 49,968.92, and foreign investors sold a net NT$50.19 billion on December 11 alone. The Financial Supervisory Commission said it is monitoring the market and international developments, has asked the stock exchange and the TPEx to build a market dashboard to improve transparency, and urged investors to stay rational and manage risk."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/7251/9935130"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/7251/9934564"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "好市多季獲利優於預期　美同店銷售增12.2%",
+    "en": "Costco beats forecasts; US comparable sales up 12.2%"
+   },
+   "body": {
+    "zh": "美國量販業者好市多（Costco）10 日（美東時間）盤後公布截至 11 月 22 日的會計年度第一季財報，營收 757.7 億美元，高於市場預期的 745.4 億美元；每股盈餘 5.66 美元，也高於預期的 4.92 美元，其中包含特別股利租稅扣抵與關稅退款等一次性利益。全公司同店銷售成長 11%，美國成長 12.2%、加拿大成長 5.9%，電子商務銷售成長 19.6%；會費收入 14.1 億美元，高於去年同期的 13.3 億美元。",
+    "en": "US warehouse retailer Costco reported after the bell on December 10 (US time) results for its fiscal first quarter ended November 22, with revenue of US$75.77 billion, above the expected US$74.54 billion, and earnings per share of US$5.66, above the forecast US$4.92, including one-off benefits such as a tax deduction tied to a special dividend and tariff refunds. Company-wide comparable sales rose 11%, with the US up 12.2% and Canada up 5.9%, and digital sales grew 19.6%; membership fee income was US$1.41 billion, up from US$1.33 billion a year earlier."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "Investing.com",
+      "en": "Investing.com"
+     },
+     "url": "https://hk.investing.com/news/earnings/article-1800598"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-11",
+   "close": 36814.39,
+   "change": -2065.73,
+   "pct": -5.31,
+   "open": 37758.85,
+   "high": 37758.85,
+   "low": 36743.82,
+   "prev": 38880.12,
+   "turnover": {
+    "zh": "5,761.73 億元",
+    "en": "NT$576.17 billion"
+   },
+   "headline": {
+    "zh": "台股重挫2066點　史上第6大跌點",
+    "en": "TAIEX plunges 2,066 points, sixth-biggest drop"
+   },
+   "body": {
+    "zh": "加權指數 11 日以 37,758.85 點開出即為全日最高，盤中最低 36,743.82 點，終場重挫 2,065.73 點（5.31%）收 36,814.39 點，失守 37,000 點，為史上第 6 大跌點；成交值 5,761.73 億元，上市上漲 49 家、下跌 1,026 家、平盤 33 家。美股前一交易日因 AI 基礎建設融資疑慮重挫、費半大跌 4.69%，科技股成為重災區：台積電下跌 100 元（4.74%）收 2,010 元，拖累指數約 760 點，聯發科跌 8.17% 收 3,485 元，台達電跌 8.61% 收 955 元，鴻海跌 3.29% 收 206 元，PCB 與 CPO 族群多檔跌停。櫃買指數重挫 19.57 點（6.31%）收 290.70 點；新台幣收 33.096 元兌 1 美元，為逾半個月低點。",
+    "en": "The TAIEX opened at its day high of 37,758.85 on December 11, fell as low as 36,743.82 and closed down 2,065.73 points (5.31%) at 36,814.39, losing the 37,000 mark in the sixth-biggest point drop on record; turnover was NT$576.17 billion, with 49 listed stocks up, 1,026 down and 33 unchanged. Tech stocks bore the brunt after Wall Street's slide the previous session on AI infrastructure funding worries, including a 4.69% drop in the SOX: TSMC fell NT$100 (4.74%) to NT$2,010, taking about 760 points off the index, MediaTek lost 8.17% to NT$3,485, Delta Electronics 8.61% to NT$955 and Hon Hai 3.29% to NT$206, while many PCB and CPO stocks hit limit-down. The TPEx index plunged 19.57 points (6.31%) to 290.70, and the Taiwan dollar closed at 33.096 per US dollar, its weakest in more than half a month."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": -501.88
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": -97.52
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": -108.5
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": -707.9,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資賣超 501.88 億元，投信賣超 97.52 億元，自營商賣超 108.50 億元（自行買賣賣超 75.78 億元、避險賣超 32.72 億元），三大法人合計賣超 707.90 億元，連續第 6 個交易日賣超。",
+    "en": "Foreign investors sold a net NT$50.19 billion, investment trusts NT$9.75 billion and dealers NT$10.85 billion (proprietary trading -NT$7.58 billion, hedging -NT$3.27 billion), for a combined net sale of NT$70.79 billion, a sixth straight day of net selling."
+   },
+   "otc": {
+    "close": 290.7,
+    "change": -19.57,
+    "pct": -6.31
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612110129.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社（華視轉載）",
+      "en": "CNA via CTS"
+     },
+     "url": "https://news.cts.com.tw/cna/money/202612/202612113110981.html"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/7251/9934564"
+    },
+    {
+     "name": {
+      "zh": "方格子（時空旅人）",
+      "en": "Vocus (Time Traveler Lab)"
+     },
+     "url": "https://vocus.cc/article/6b1bed78fd897800011e3fab"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612110213.aspx"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-11",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 48993.88,
+     "change": -154.71,
+     "pct": -0.31
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7066.17,
+     "change": 19.6,
+     "pct": 0.28
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 23587.96,
+     "change": 253.62,
+     "pct": 1.09
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9167.84,
+     "change": 372.9,
+     "pct": 4.24
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 330.97,
+     "change": null,
+     "pct": 2.07
+    }
+   ],
+   "headline": {
+    "zh": "晶片股反彈費半漲4%　道瓊仍收黑",
+    "en": "Chips rebound, SOX up 4%; Dow still slips"
+   },
+   "body": {
+    "zh": "美股 11 日漲跌互見，晶片股在前一日重挫後反彈，國際油價大跌也帶動公債殖利率下滑，但 AI 基礎建設融資疑慮仍在。道瓊下跌 154.71 點（0.31%）收 48,993.88 點，標普 500 上漲 19.60 點（0.28%）收 7,066.17 點，那斯達克上漲 253.62 點（1.09%）收 23,587.96 點；費城半導體指數大漲 372.90 點（4.24%）收 9,167.84 點，台積電 ADR 上漲 2.07%。個股方面，博通漲 8.72%、美光漲 6.62%、Meta 漲 5.85%、輝達漲 1.56%，艾克森美孚與雪佛龍各跌逾 5%，GameStop 因申請可能增發最多 6 億股重挫 17.56%；本週道瓊與標普 500 均跌逾 3%、連 2 週下跌，那斯達克週跌逾 2%，終止連 2 週上漲。",
+    "en": "US stocks were mixed on December 11 as chipmakers rebounded from the previous day's rout and a sharp fall in oil pulled Treasury yields lower, though worries about AI infrastructure funding lingered. The Dow fell 154.71 points (0.31%) to 48,993.88, the S&P 500 rose 19.60 points (0.28%) to 7,066.17 and the Nasdaq gained 253.62 points (1.09%) to 23,587.96, while the SOX jumped 372.90 points (4.24%) to 9,167.84 and the TSMC ADR rose 2.07%. Broadcom climbed 8.72%, Micron 6.62%, Meta 5.85% and Nvidia 1.56%, Exxon Mobil and Chevron each lost more than 5%, and GameStop sank 17.56% after filing to potentially sell up to 600 million new shares; for the week the Dow and S&P 500 each fell more than 3%, a second weekly loss, and the Nasdaq lost more than 2%, ending a two-week winning streak."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6690796"
+    },
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "Liberty Times Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5670520"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612120010.aspx"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/12 13:01（台北）",
+     "en": "Dec 12, 1:01 p.m. Taipei"
+    },
+    "text": {
+     "zh": "美國聯邦政府現行經費到期（美東 12 日凌晨 0 時 1 分），參院須完成臨時撥款案最終表決並送川普簽署，才能避免停擺",
+     "en": "US federal funding expires (12:01 a.m. ET Dec 12); the Senate must pass the stopgap and send it to Trump to avoid a shutdown"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/14 起",
+     "en": "From Dec 14"
+    },
+    "text": {
+     "zh": "紐約聯準會展開為期約 1 個月、約 100 億美元的短期國庫券購買",
+     "en": "New York Fed begins about US$10 billion of Treasury bill purchases running for about a month"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/14–15",
+     "en": "Dec 14-15"
+    },
+    "text": {
+     "zh": "20 國集團（G20）峰會在美國佛羅里達州多拉爾舉行",
+     "en": "G20 leaders' summit in Doral, Florida"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "Spokesman-Review",
+     "en": "Spokesman-Review"
+    },
+    "url": "https://www.spokesman.com/stories/2026/dec/11/senate-tees-up-vote-to-avert-shutdown-but-daylight/"
+   },
+   {
+    "name": {
+     "zh": "路透（Yahoo 財經轉載）",
+     "en": "Reuters via Yahoo Finance"
+    },
+    "url": "https://finance.yahoo.com/economy/policy/articles/ny-fed-restart-management-purchases-204903486.html"
+   },
+   {
+    "name": {
+     "zh": "NBC 邁阿密",
+     "en": "NBC Miami"
+    },
+    "url": "https://www.nbcmiami.com/g20-miami/what-is-g20-summit-miami-world-leaders-will-gather-in-doral-for-the-annual-meeting/3895110/"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-07",
+     38886.28
+    ],
+    [
+     "2026-12-08",
+     38976.81
+    ],
+    [
+     "2026-12-09",
+     38633.29
+    ],
+    [
+     "2026-12-10",
+     38880.12
+    ],
+    [
+     "2026-12-11",
+     36814.39
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-07",
+     23826.04
+    ],
+    [
+     "2026-12-08",
+     24026.1
+    ],
+    [
+     "2026-12-09",
+     24063.38
+    ],
+    [
+     "2026-12-10",
+     23334.34
+    ],
+    [
+     "2026-12-11",
+     23587.96
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-07",
+     8991.85
+    ],
+    [
+     "2026-12-08",
+     8933.82
+    ],
+    [
+     "2026-12-09",
+     9228.14
+    ],
+    [
+     "2026-12-10",
+     8794.94
+    ],
+    [
+     "2026-12-11",
+     9167.84
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612070112.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6683755"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612080130.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6685032"
+   },
+   {
+    "name": {
+     "zh": "中央社（華視轉載）",
+     "en": "CNA via CTS"
+    },
+    "url": "https://news.cts.com.tw/cna/money/202612/202612093110098.html"
+   },
+   {
+    "name": {
+     "zh": "新頭殼",
+     "en": "Newtalk"
+    },
+    "url": "https://newtalk.tw/news/view/2026-12-10/1076237"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612100133.aspx"
+   },
+   {
+    "name": {
+     "zh": "工商時報",
+     "en": "Commercial Times"
+    },
+    "url": "https://www.ctee.com.tw/news/20261211700392-430702"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612110129.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6690796"
+   }
+  ]
+ }
+}
