@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-12",
+ "latest": "2026-12-13",
  "days": [
+  {
+   "date": "2026-12-13",
+   "summary": {
+    "zh": "塞爾維亞炸藥廠爆炸11死；央行升息預期升溫",
+    "en": "Serbian plant blast kills 11; Taiwan rate-hike bets rise"
+   }
+  },
   {
    "date": "2026-12-12",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "艾森柯特報告組閣成功；日銀擬升息至1.5%",
     "en": "Eisenkot says he can govern; BOJ eyes 1.5% rate"
-   }
-  },
-  {
-   "date": "2026-12-06",
-   "summary": {
-    "zh": "伊朗稱荷莫茲5油輪爆炸；比特幣跌破4.1萬",
-    "en": "Iran claims 5 tankers blew up; bitcoin dips below $41K"
    }
   }
  ]

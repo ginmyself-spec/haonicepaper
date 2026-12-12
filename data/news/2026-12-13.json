@@ -1,0 +1,645 @@
+{
+ "date": "2026-12-13",
+ "updated": "2026-12-13T07:50:37+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "塞爾維亞炸藥廠爆炸11死；央行升息預期升溫",
+  "en": "Serbian plant blast kills 11; Taiwan rate-hike bets rise"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "塞爾維亞炸藥廠連環爆　11死逾1700傷",
+    "en": "Serbian explosives plant blasts kill 11, injure 1,700+"
+   },
+   "body": {
+    "zh": "塞爾維亞首都貝爾格勒西南方約 30 公里的巴里奇（Baric）一座炸藥工廠，12 日凌晨約 3 時 40 分起接連爆炸，官方統計至少 11 人死亡、逾 1,700 人受傷，傷者包括 41 名兒童與 14 名中國籍人士。國家地震研究機構測得規模 2.8 的震動，全鎮數千名居民奉命撤離，當局並警告自來水已遭汙染、不可飲用。國防部長加西奇表示將徹底調查、不排除蓄意破壞等任何原因，代理總統庫皮奇則呼籲媒體勿臆測；看守總理馬丘特宣布自 13 日起全國哀悼 3 天。",
+    "en": "A string of explosions tore through an explosives factory in Baric, about 30 km southwest of Belgrade, from around 3:40 a.m. on December 12, killing at least 11 people and injuring more than 1,700, including 41 children and 14 Chinese nationals, according to officials. The national seismological institute recorded a magnitude 2.8 tremor, the town's several thousand residents were ordered to evacuate, and authorities warned that tap water was contaminated and unsafe to drink. Defense Minister Bratislav Gasic said there would be a thorough investigation that would not rule out any cause, including sabotage, while Acting President Aleksandar Cupic urged the media not to speculate; caretaker Prime Minister Djuro Macut declared three days of national mourning starting December 13."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "PBS 新聞（美聯社）",
+      "en": "PBS NewsHour (AP)"
+     },
+     "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612130005.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "川普與澤倫斯基通話　傳施壓赴莫斯科談判",
+    "en": "Trump reportedly presses Zelensky to talk in Moscow"
+   },
+   "body": {
+    "zh": "英國《金融時報》引述獲簡報的烏克蘭與歐洲官員報導，美國總統川普 12 日與烏克蘭總統澤倫斯基通話約 50 分鐘，氣氛緊繃，川普敦促烏方盡快與俄羅斯總統普丁達成協議，並表示澤倫斯基應親赴莫斯科談判。報導指出，川普多次質疑基輔是否真心想結束戰爭；澤倫斯基要求增加愛國者防空飛彈時，川普表示美國自己也需要，烏方不應期待美方再提供。白宮未立即回應置評請求。",
+    "en": "The Financial Times, citing Ukrainian and European officials briefed on the call, reported that US President Donald Trump and Ukrainian President Volodymyr Zelensky spoke for about 50 minutes on December 12 in a tense conversation in which Trump urged Kyiv to reach a deal with Russian President Vladimir Putin quickly and said Zelensky should go to Moscow to negotiate. According to the report, Trump repeatedly questioned whether Kyiv really wants to end the war, and when Zelensky asked for more Patriot air-defense missiles, Trump said the US needs them too and Ukraine should not expect more. The White House did not immediately respond to a request for comment."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612130006.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "川普簽署臨時撥款法案　聯邦政府免停擺",
+    "en": "Trump signs stopgap, averting shutdown"
+   },
+   "body": {
+    "zh": "美國參議院 11 日晚間（美東時間）在經費到期前數小時，以 82 票對 14 票通過臨時撥款案，川普 12 日簽署，聯邦政府避免停擺。法案讓多數機構經費維持現行水準至明年 3 月 19 日，退伍軍人事務部、軍事工程與立法部門則取得全年度預算。參院多數黨領袖圖恩表示，對未能一併處理更多法案感到失望；民主黨參議員達克沃絲與凱恩則另提修正案，要求停止撥款支應伊朗戰爭中的攻擊行動。",
+    "en": "The US Senate passed a stopgap funding bill 82-14 on the evening of December 11 (US time), hours before funding ran out, and Trump signed it on December 12, averting a federal shutdown. The measure keeps most agencies funded at current levels through March 19, while the Department of Veterans Affairs, military construction and the legislative branch receive full-year budgets. Senate Majority Leader John Thune said he was disappointed the chamber did not do more, while Democratic Senators Tammy Duckworth and Tim Kaine offered an amendment to cut off funding for offensive operations in the Iran war."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "PBS 新聞",
+      "en": "PBS NewsHour"
+     },
+     "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown"
+    },
+    {
+     "name": {
+      "zh": "Government Executive",
+      "en": "Government Executive"
+     },
+     "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "比利時預算談判破局　國王接受總理請辭",
+    "en": "Belgian king accepts PM's resignation over budget"
+   },
+   "body": {
+    "zh": "比利時五黨執政聯盟未能就明年預算達成共識，總理德威弗（Bart De Wever）12 日向國王菲利普請辭，王室在約兩小時會面後宣布接受，政府將以看守身分處理日常事務。聯盟原計畫削減 100 億歐元支出，因利率與通膨上升，目標擴大至 130 億歐元，各黨在醫療支出刪減與調高加值稅上僵持，佛拉蒙社會黨 Vooruit 主張改向富人課稅。德威弗表示深感失望、形容危機非常嚴重；後續可能組成新聯盟、改由他人出任總理或提前大選。",
+    "en": "Belgium's five-party coalition failed to agree on next year's budget, and Prime Minister Bart De Wever tendered his resignation to King Philippe on December 12; the palace accepted it after a meeting of about two hours, and the government will stay on in a caretaker role. The coalition had aimed to cut €10 billion in spending, a target that grew to €13 billion as interest rates and inflation rose, and the parties deadlocked over healthcare cuts and a VAT increase, with the Flemish socialist party Vooruit pushing for a tax on the wealthy instead. De Wever said he was deeply disappointed and called the crisis very serious; options now include a new coalition, a different prime minister or early elections."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612130008.aspx"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網（中央社）",
+      "en": "UDN (CNA)"
+     },
+     "url": "https://udn.com/news/story/6809/9936767"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "川習G20晚宴會談　美方不預期重大宣布",
+    "en": "US expects no big announcement from Trump-Xi dinner"
+   },
+   "body": {
+    "zh": "白宮副新聞秘書凱利與一名資深官員 12 日（美東時間）表示，川普將在 14 日至 15 日於佛羅里達州多拉爾舉行的 20 國集團（G20）峰會期間，於 15 日晚間與中國國家主席習近平舉行小型雙邊晚宴，主要盤點現有貿易協議進展，不預期有重大宣布。官員說，美中貿易休兵將於明年 1 月 10 日到期，只要中國持續增購美國農產品並維持關鍵礦產供應，「沒有理由」不延長；出口管制則不在議程上。這將是兩人今年第 4 度會面。",
+    "en": "White House deputy press secretary Anna Kelly and a senior official said on December 12 (US time) that Trump will host Chinese President Xi Jinping for a small bilateral dinner on the evening of December 15 during the G20 summit in Doral, Florida, held December 14-15, mainly to review progress on existing trade agreements, with no major announcements expected. Officials said the US-China trade truce expires on January 10 and there is no reason not to extend it as long as China keeps increasing purchases of US farm goods and keeps critical minerals flowing; export controls are not on the agenda. It will be the leaders' fourth meeting this year."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612130004.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "北韓擬鎖定日長程武器基地　批日擴軍",
+    "en": "North Korea to target Japan's long-range weapon sites"
+   },
+   "body": {
+    "zh": "北韓官方朝中社 12 日發布勞動黨高層官員金正植的談話，稱日本自衛隊部署長程攻擊武器的地點將被北韓列為首要軍事目標，相關措施將在年底前的重要會議上批准，北韓也將更新戰略武器的目標資料。北韓並指控日本準備對鄰國發動先制攻擊。日本 11 日在鄰近俄羅斯的北海道部署 25 式高速滑翔彈，同日公布 5 年內將國防支出提高至國內生產毛額 3% 的計畫。",
+    "en": "North Korea's state news agency KCNA on December 12 carried a statement by senior ruling-party official Kim Jong Sik saying sites where Japan's Self-Defense Forces deploy long-range strike weapons will be treated as primary military targets, a step to be approved at an important meeting later this year, and that the North will update targeting data for its strategic weapons. Pyongyang also accused Japan of preparing pre-emptive attacks on its neighbors. On December 11 Japan deployed Type-25 high-speed gliding missiles in Hokkaido near Russia and unveiled a plan to raise defense spending to 3% of GDP within five years."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612130002.aspx"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "彭博估央行17日升半碼　終結連10凍",
+    "en": "Bloomberg sees Taiwan rate hike on Dec 17"
+   },
+   "body": {
+    "zh": "經濟日報 13 日引述彭博報導，彭博預測中央銀行 17 日理監事會將把重貼現率調升半碼（0.125 個百分點）至 2.125%，結束連續 10 次會議按兵不動，並預期明年第一季再升半碼至 2.25%。主要理由包括 11 月消費者物價指數（CPI）年增 2.53%、核心 CPI 年增約 2.31%，CPI 已連 7 個月高於 2% 警戒線，另有新台幣走弱與資金外流、輸入性通膨及銀行流動性覆蓋比率吃緊等壓力。工商時報同日報導，合庫金控首席經濟學家徐千婷估升息半碼機率約 7 成，但業界仍有人認為央行可能維持利率不變。",
+    "en": "The Economic Daily News reported on December 13, citing Bloomberg, that Taiwan's central bank is expected to raise its discount rate by 0.125 percentage point to 2.125% at its December 17 board meeting, ending a run of 10 meetings without a change, with another such hike to 2.25% expected in the first quarter of next year. Reasons cited include November consumer prices rising 2.53% year on year and core CPI about 2.31%, with headline CPI above the 2% alert line for seven straight months, along with pressure from a weak Taiwan dollar and capital outflows, imported inflation and tight bank liquidity coverage ratios. The Commercial Times reported the same day that Taiwan Cooperative Financial chief economist Hsu Chien-ting puts the chance of a 0.125-point hike at about 70%, though some in the industry still see a hold as possible."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5613/9936691"
+    },
+    {
+     "name": {
+      "zh": "工商時報",
+      "en": "Commercial Times"
+     },
+     "url": "https://www.chinatimes.com/newspapers/20261213000159-260202"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "大摩示警AI競賽　恐重燃美中貿易戰",
+    "en": "Morgan Stanley warns AI race may reignite trade war"
+   },
+   "body": {
+    "zh": "經濟日報 13 日報導，摩根士丹利策略師薩爾瓦多雷（Ariana Salvatore）在報告中指出，美中人工智慧競賽將在 2027 年進入關鍵階段，若美國在前沿 AI 取得領先，北京可能以限制稀土等關鍵礦產出口回應，使 AI 競爭演變為新一輪貿易戰。報告認為，即使川普已延長貿易休兵，AI 相關貿易仍有關稅風險；若談判破裂，美國對中國的有效關稅率可能升至約 40%，但不太可能回到「解放日」時逾 100% 的高峰。",
+    "en": "The Economic Daily News reported on December 13 that Morgan Stanley strategist Ariana Salvatore wrote that the US-China AI race will reach a critical stage in 2027, and that if the US takes the lead in frontier AI, Beijing could respond by restricting exports of critical minerals such as rare earths, turning the AI contest into a new trade war. The report says tariff risk remains for AI-related trade even though Trump has extended the trade truce; if talks break down, the effective US tariff rate on China could rise to about 40%, though a return to the more than 100% peak of 'Liberation Day' is seen as unlikely."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5599/9936680"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "傳百事董事會物色新執行長　評估裝瓶改制",
+    "en": "PepsiCo board weighs CEO change, WSJ says"
+   },
+   "body": {
+    "zh": "華爾街日報 12 日（美東時間）引述知情人士報導，百事公司（PepsiCo）董事會正在評估接替董事長兼執行長拉古塔（Ramon Laguarta）的人選，並考慮其他策略調整，包括將更多裝瓶與配送業務轉交獨立裝瓶商，但尚無定案。百事回應，企業策略與經營層接班是董事會每年例行討論多次的議題。百事北美食品部門第 3 季核心營業利益年減 12%，公司 10 月已將今年核心每股盈餘成長預估下修至 1% 至 2%。",
+    "en": "The Wall Street Journal reported on December 12 (US time), citing people familiar with the matter, that PepsiCo's board is weighing possible successors to Chairman and CEO Ramon Laguarta and considering other strategic changes, including handing more bottling and distribution to independent bottlers, though no decision has been made. PepsiCo said strategy and management succession are routine topics its board discusses several times a year. Core operating profit at its North American foods unit fell 12% in the third quarter, and in October the company cut its 2026 core earnings-per-share growth outlook to 1% to 2%."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "The Company Chronicle",
+      "en": "The Company Chronicle"
+     },
+     "url": "https://thecompanychronicle.com/story/pepsico-board-weighs-replacing-ceo-laguarta-wsj-december-12-2026"
+    },
+    {
+     "name": {
+      "zh": "Seeking Alpha",
+      "en": "Seeking Alpha"
+     },
+     "url": "https://seekingalpha.com/news/4681916-pepsico-board-evaluating-replacements-for-ceo-ramon-laguarta---wsj?feed_item_type=news"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美出口管制擴及量子技術　15日生效",
+    "en": "US widens export controls to quantum tech"
+   },
+   "body": {
+    "zh": "中央社 12 日引述路透報導，美國商務部工業與安全局（BIS）在聯邦公報公告，對大型氦冷卻系統、低溫電子設計自動化軟體、超穩定共振腔，以及晶片背面供電（BSPD）相關軟體與技術實施全球出口許可要求；法新社報導新規將於 15 日生效。公告指出，氦冷卻系統可滿足破解密碼用量子電腦的大量冷卻需求，管制目的是防止量子與先進半導體技術被用於破壞穩定的軍事現代化等國安用途。",
+    "en": "CNA, citing Reuters, reported on December 12 that the US Commerce Department's Bureau of Industry and Security published a Federal Register notice imposing global export license requirements on large helium-cooled systems, cryogenic electronic design automation software, ultra-stable resonant cavities, and backside power delivery (BSPD) software and technology; AFP reported the rules take effect on December 15. The notice says helium cooling systems can meet the large cooling needs of quantum computers capable of breaking encryption, and that the controls aim to keep quantum and advanced chip technology from feeding destabilizing military modernization and other national security uses."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612120115.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "中油14日起油價不調整　累計凍漲31次",
+    "en": "CPC keeps fuel prices unchanged from Dec 14"
+   },
+   "body": {
+    "zh": "台灣中油 12 日宣布，14 日至 20 日國內汽、柴油價格不調整，92、95、98 無鉛汽油每公升分別維持 31.2 元、32.7 元、34.7 元，超級柴油 29.9 元。中油表示，美國商業原油庫存增幅高於預期，但市場仍擔憂中東能源設施遭攻擊與荷莫茲海峽航運風險，國際油價持續震盪。在政府擴大貨物稅減徵之外，中油本週再吸收汽油每公升 1.7 元、柴油 3.0 元，2 月 28 日至 13 日累計吸收約 378.3 億元，期間凍漲 31 次。",
+    "en": "Taiwan's CPC Corp. said on December 12 that domestic gasoline and diesel prices will stay unchanged from December 14 to 20, with 92, 95 and 98 unleaded at NT$31.2, NT$32.7 and NT$34.7 a liter and premium diesel at NT$29.9. CPC said US commercial crude stocks rose more than expected, but worries about attacks on Middle East energy facilities and shipping risks in the Strait of Hormuz keep international oil prices volatile. On top of an expanded commodity tax cut, CPC will absorb a further NT$1.7 a liter on gasoline and NT$3.0 on diesel this week, bringing its total absorbed from February 28 to December 13 to about NT$37.83 billion, with prices frozen 31 times in that period."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報（中央社）",
+      "en": "Economic Daily News (CNA)"
+     },
+     "url": "https://money.udn.com/money/story/122328/9936403"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-11",
+   "close": 36814.39,
+   "change": -2065.73,
+   "pct": -5.31,
+   "open": 37758.85,
+   "high": 37758.85,
+   "low": 36743.82,
+   "prev": 38880.12,
+   "turnover": {
+    "zh": "5,761.73 億元",
+    "en": "NT$576.17 billion"
+   },
+   "headline": {
+    "zh": "台股重挫2066點　史上第6大跌點",
+    "en": "TAIEX plunges 2,066 points, sixth-biggest drop"
+   },
+   "body": {
+    "zh": "加權指數 11 日以 37,758.85 點開出即為全日最高，盤中最低 36,743.82 點，終場重挫 2,065.73 點（5.31%）收 36,814.39 點，失守 37,000 點，為史上第 6 大跌點；成交值 5,761.73 億元，上市上漲 49 家、下跌 1,026 家、平盤 33 家。美股前一交易日因 AI 基礎建設融資疑慮重挫、費半大跌 4.69%，科技股成為重災區：台積電下跌 100 元（4.74%）收 2,010 元，拖累指數約 760 點，聯發科跌 8.17% 收 3,485 元，台達電跌 8.61% 收 955 元，鴻海跌 3.29% 收 206 元，PCB 與 CPO 族群多檔跌停。櫃買指數重挫 19.57 點（6.31%）收 290.70 點；新台幣收 33.096 元兌 1 美元，為逾半個月低點。",
+    "en": "The TAIEX opened at its day high of 37,758.85 on December 11, fell as low as 36,743.82 and closed down 2,065.73 points (5.31%) at 36,814.39, losing the 37,000 mark in the sixth-biggest point drop on record; turnover was NT$576.17 billion, with 49 listed stocks up, 1,026 down and 33 unchanged. Tech stocks bore the brunt after Wall Street's slide the previous session on AI infrastructure funding worries, including a 4.69% drop in the SOX: TSMC fell NT$100 (4.74%) to NT$2,010, taking about 760 points off the index, MediaTek lost 8.17% to NT$3,485, Delta Electronics 8.61% to NT$955 and Hon Hai 3.29% to NT$206, while many PCB and CPO stocks hit limit-down. The TPEx index plunged 19.57 points (6.31%) to 290.70, and the Taiwan dollar closed at 33.096 per US dollar, its weakest in more than half a month."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": -501.88
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": -97.52
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": -108.5
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": -707.9,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資賣超 501.88 億元，投信賣超 97.52 億元，自營商賣超 108.50 億元（自行買賣賣超 75.78 億元、避險賣超 32.72 億元），三大法人合計賣超 707.90 億元，連續第 6 個交易日賣超。",
+    "en": "Foreign investors sold a net NT$50.19 billion, investment trusts NT$9.75 billion and dealers NT$10.85 billion (proprietary trading -NT$7.58 billion, hedging -NT$3.27 billion), for a combined net sale of NT$70.79 billion, a sixth straight day of net selling."
+   },
+   "otc": {
+    "close": 290.7,
+    "change": -19.57,
+    "pct": -6.31
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612110129.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社（華視轉載）",
+      "en": "CNA via CTS"
+     },
+     "url": "https://news.cts.com.tw/cna/money/202612/202612113110981.html"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/7251/9934564"
+    },
+    {
+     "name": {
+      "zh": "方格子（時空旅人）",
+      "en": "Vocus (Time Traveler Lab)"
+     },
+     "url": "https://vocus.cc/article/6b1bed78fd897800011e3fab"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612110213.aspx"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-11",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 48993.88,
+     "change": -154.71,
+     "pct": -0.31
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7066.17,
+     "change": 19.6,
+     "pct": 0.28
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 23587.96,
+     "change": 253.62,
+     "pct": 1.09
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9167.84,
+     "change": 372.9,
+     "pct": 4.24
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 330.97,
+     "change": null,
+     "pct": 2.07
+    }
+   ],
+   "headline": {
+    "zh": "晶片股反彈費半漲4%　道瓊仍收黑",
+    "en": "Chips rebound, SOX up 4%; Dow still slips"
+   },
+   "body": {
+    "zh": "美股 11 日漲跌互見，晶片股在前一日重挫後反彈，國際油價大跌也帶動公債殖利率下滑，但 AI 基礎建設融資疑慮仍在。道瓊下跌 154.71 點（0.31%）收 48,993.88 點，標普 500 上漲 19.60 點（0.28%）收 7,066.17 點，那斯達克上漲 253.62 點（1.09%）收 23,587.96 點；費城半導體指數大漲 372.90 點（4.24%）收 9,167.84 點，台積電 ADR 上漲 2.07%。個股方面，博通漲 8.72%、美光漲 6.62%、Meta 漲 5.85%、輝達漲 1.56%，艾克森美孚與雪佛龍各跌逾 5%，GameStop 因申請可能增發最多 6 億股重挫 17.56%；本週道瓊與標普 500 均跌逾 3%、連 2 週下跌，那斯達克週跌逾 2%，終止連 2 週上漲。",
+    "en": "US stocks were mixed on December 11 as chipmakers rebounded from the previous day's rout and a sharp fall in oil pulled Treasury yields lower, though worries about AI infrastructure funding lingered. The Dow fell 154.71 points (0.31%) to 48,993.88, the S&P 500 rose 19.60 points (0.28%) to 7,066.17 and the Nasdaq gained 253.62 points (1.09%) to 23,587.96, while the SOX jumped 372.90 points (4.24%) to 9,167.84 and the TSMC ADR rose 2.07%. Broadcom climbed 8.72%, Micron 6.62%, Meta 5.85% and Nvidia 1.56%, Exxon Mobil and Chevron each lost more than 5%, and GameStop sank 17.56% after filing to potentially sell up to 600 million new shares; for the week the Dow and S&P 500 each fell more than 3%, a second weekly loss, and the Nasdaq lost more than 2%, ending a two-week winning streak."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6690796"
+    },
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "Liberty Times Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5670520"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612120010.aspx"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/14–15",
+     "en": "Dec 14-15"
+    },
+    "text": {
+     "zh": "20 國集團（G20）峰會在美國佛羅里達州多拉爾舉行；川普預定 15 日晚間（美東時間）與習近平晚宴會談",
+     "en": "G20 summit in Doral, Florida; Trump is due to host Xi Jinping for dinner on the evening of Dec 15 (US time)"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/15",
+     "en": "Dec 15"
+    },
+    "text": {
+     "zh": "美國對量子運算相關設備與技術的新出口管制規定生效",
+     "en": "New US export controls on quantum-related equipment and technology take effect"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/17",
+     "en": "Dec 17"
+    },
+    "text": {
+     "zh": "中央銀行第 4 季理監事會，市場關注是否升息",
+     "en": "Taiwan central bank's fourth-quarter board meeting; markets watch for a rate hike"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/aopl/202612130004.aspx"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/aopl/202612120115.aspx"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/5613/9936691"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-07",
+     38886.28
+    ],
+    [
+     "2026-12-08",
+     38976.81
+    ],
+    [
+     "2026-12-09",
+     38633.29
+    ],
+    [
+     "2026-12-10",
+     38880.12
+    ],
+    [
+     "2026-12-11",
+     36814.39
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-07",
+     23826.04
+    ],
+    [
+     "2026-12-08",
+     24026.1
+    ],
+    [
+     "2026-12-09",
+     24063.38
+    ],
+    [
+     "2026-12-10",
+     23334.34
+    ],
+    [
+     "2026-12-11",
+     23587.96
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-07",
+     8991.85
+    ],
+    [
+     "2026-12-08",
+     8933.82
+    ],
+    [
+     "2026-12-09",
+     9228.14
+    ],
+    [
+     "2026-12-10",
+     8794.94
+    ],
+    [
+     "2026-12-11",
+     9167.84
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612070112.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6683755"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612080130.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6685032"
+   },
+   {
+    "name": {
+     "zh": "中央社（華視轉載）",
+     "en": "CNA via CTS"
+    },
+    "url": "https://news.cts.com.tw/cna/money/202612/202612093110098.html"
+   },
+   {
+    "name": {
+     "zh": "新頭殼",
+     "en": "Newtalk"
+    },
+    "url": "https://newtalk.tw/news/view/2026-12-10/1076237"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612100133.aspx"
+   },
+   {
+    "name": {
+     "zh": "工商時報",
+     "en": "Commercial Times"
+    },
+    "url": "https://www.ctee.com.tw/news/20261211700392-430702"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612110129.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6690796"
+   }
+  ]
+ }
+}
