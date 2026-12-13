@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-13",
+ "latest": "2026-12-14",
  "days": [
+  {
+   "date": "2026-12-14",
+   "summary": {
+    "zh": "G20峰會今登場；伊朗稱油輪觸雷美方否認",
+    "en": "G20 summit opens; US denies Iran mine claims"
+   }
+  },
   {
    "date": "2026-12-13",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "川普揚言停擺撤軍；台股崩跌2077點",
     "en": "Trump threatens troop pullout; TAIEX plunges 2,077"
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "summary": {
-    "zh": "艾森柯特報告組閣成功；日銀擬升息至1.5%",
-    "en": "Eisenkot says he can govern; BOJ eyes 1.5% rate"
    }
   }
  ]

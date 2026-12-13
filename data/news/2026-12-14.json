@@ -1,0 +1,662 @@
+{
+ "date": "2026-12-14",
+ "updated": "2026-12-14T07:55:35+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "G20峰會今登場；伊朗稱油輪觸雷美方否認",
+  "en": "G20 summit opens; US denies Iran mine claims"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "G20峰會今在邁阿密登場　普丁視訊與會",
+    "en": "G20 summit opens near Miami; Putin joins by video"
+   },
+   "body": {
+    "zh": "20 國集團（G20）領袖峰會 14 日至 15 日（美東時間）在美國佛羅里達州邁阿密近郊、川普旗下的多拉爾（Doral）度假村舉行，這是美國第 3 度主辦、首度移師佛州。中國官媒報導，國家主席習近平 13 日抵達佛州，外長王毅與副總理何立峰隨行，川普預定 15 日與習近平晚宴，為兩人今年第 4 度會面。克里姆林宮發言人培斯科夫表示，俄羅斯總統普丁將以視訊方式參加，由外長拉夫羅夫率團親赴；烏克蘭總統澤倫斯基未獲邀請，川普表示烏克蘭並非 G20 成員。日本首相高市早苗 13 日晚間啟程赴會，日媒報導白宮公布的行程中沒有美日領袖會談，她將尋求與川普短暫交談。",
+    "en": "The G20 leaders' summit runs December 14-15 (US Eastern time) at Trump's Doral resort near Miami, Florida, the third time the US has hosted and the first time in Florida. Chinese state media said President Xi Jinping arrived in Florida on December 13 with Foreign Minister Wang Yi and Vice Premier He Lifeng, and Trump is due to host Xi for dinner on December 15, their fourth meeting this year. Kremlin spokesman Dmitry Peskov said Russian President Vladimir Putin will take part by video while Foreign Minister Sergei Lavrov leads the delegation in person; Ukrainian President Volodymyr Zelensky was not invited, with Trump saying Ukraine is not a G20 member. Japanese Prime Minister Sanae Takaichi left for the summit on the evening of December 13; Japanese media said the White House schedule shows no US-Japan leaders' meeting, so she will seek a brief conversation with Trump."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612140002.aspx"
+    },
+    {
+     "name": {
+      "zh": "美聯社（WSLS 轉載）",
+      "en": "AP via WSLS"
+     },
+     "url": "https://www.wsls.com/news/world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/"
+    },
+    {
+     "name": {
+      "zh": "自由時報",
+      "en": "Liberty Times"
+     },
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5671643"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612130140.aspx"
+    },
+    {
+     "name": {
+      "zh": "今日美國（Yahoo 轉載）",
+      "en": "USA Today via Yahoo"
+     },
+     "url": "https://www.yahoo.com/news/politics/articles/attending-g20-summit-miami-know-142239038.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "伊朗稱5船荷莫茲觸雷　美軍斥為不實",
+    "en": "Iran says 5 ships hit Hormuz mines; US says false"
+   },
+   "body": {
+    "zh": "伊朗伊斯蘭革命衛隊海軍 13 日宣稱，當天共有 5 艘商船在荷莫茲海峽觸及水雷，其中 2 艘油輪分別在甘南島（Ghanam Island）以北與海峽東段觸雷，引發爆炸與火勢；革命衛隊指這些船隻違反其通行規定，並警告將採取「果斷行動」，但未公布船名。美國中央司令部隨後在社群平台 X 發文，稱相關說法「不實」，表示從未有船隻在國際認可航道上觸雷，美軍今年稍早已完成主要航道掃雷且維持暢通。荷莫茲海峽戰前承載全球約五分之一的石油消費量，自 2 月 28 日美國與以色列對伊朗發動攻擊後，商業航運量仍遠低於戰前水準。",
+    "en": "Iran's Revolutionary Guards navy claimed on December 13 that five commercial vessels hit naval mines in the Strait of Hormuz that day, including two tankers struck north of Ghanam Island and in the eastern part of the strait, causing explosions and fires; it said the ships had violated its transit rules and warned of decisive action, but did not name the vessels. US Central Command responded on X that the claim was false, saying no ship has ever hit a mine in the internationally recognized traffic lanes and that US forces cleared the main transit routes earlier this year and they remain clear. Before the war about a fifth of global oil consumption passed through the strait, and commercial traffic remains well below prewar levels since the US and Israel began striking Iran on February 28."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "阿拉伯衛星台英文網",
+      "en": "Al Arabiya English"
+     },
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz"
+    },
+    {
+     "name": {
+      "zh": "阿拉伯衛星台英文網",
+      "en": "Al Arabiya English"
+     },
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz"
+    },
+    {
+     "name": {
+      "zh": "News Beep",
+      "en": "News Beep"
+     },
+     "url": "https://www.newsbeep.com/846131/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "塞爾維亞爆炸增至14死　國防設施升級維安",
+    "en": "Serbia blast toll hits 14; defense sites on alert"
+   },
+   "body": {
+    "zh": "路透 13 日報導，塞爾維亞貝爾格勒近郊國營軍火與化學品工廠的連環爆炸，死亡人數已增至 14 人，另有逾 1,700 人受傷、數百棟房屋嚴重受損。代理總統丘皮奇在國家安全委員會會議後表示，已下令提高重要國防設施的維安等級，並對其他國防工業設施與電力系統的安全表達關切。爆炸原因仍未查明，案件已移交組織犯罪檢察署偵辦，當局不排除蓄意破壞；近幾個月歐洲安全機構曾警告，供應烏克蘭武器的國防企業面臨威脅，塞國則否認直接向烏克蘭輸送武器。",
+    "en": "Reuters reported on December 13 that the death toll from the chain of explosions at a state-owned munitions and chemicals plant near Belgrade has risen to 14, with more than 1,700 injured and hundreds of homes badly damaged. Acting President Aleksandar Cupic said after a National Security Council meeting that he had ordered a higher security level at key defense facilities, voicing concern about the safety of other defense-industry sites and the power system. The cause is still unknown and the case has been handed to the organized-crime prosecutor, with authorities not ruling out sabotage; security agencies have warned in recent months that defense firms supplying Ukraine face threats, while Serbia denies sending weapons directly to Ukraine."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612140006.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "以色列與西愛修復邦交　艾森科特將會川普",
+    "en": "Israel restores ties with Spain, Ireland"
+   },
+   "body": {
+    "zh": "以色列外長拉皮德 13 日宣布，將重開駐愛爾蘭都柏林大使館並恢復派駐西班牙大使，與兩國全面恢復外交關係，推翻前總理納坦雅胡時期的決定；西、愛兩國曾指控以色列在加薩犯下種族滅絕，並於 2024 年承認巴勒斯坦國。歐盟執委會主席范德賴恩向 10 日就任的總理艾森科特表示，歐洲準備「重設」與以色列的關係；約旦外長薩法迪也與拉皮德通話，為 2023 年 10 月哈瑪斯戰爭爆發以來兩國外長首度通話。法新社引述消息人士報導，艾森科特計畫在耶誕節前一週赴佛州海湖莊園，與川普首度會面。",
+    "en": "Israeli Foreign Minister Yair Lapid announced on December 13 that Israel will reopen its embassy in Dublin and return an ambassador to Madrid, fully restoring diplomatic relations with Ireland and Spain and reversing decisions made under former Prime Minister Benjamin Netanyahu; both countries had accused Israel of genocide in Gaza and recognized a Palestinian state in 2024. European Commission President Ursula von der Leyen told Prime Minister Gadi Eisenkot, who took office on December 10, that Europe is ready to reset relations, and Jordanian Foreign Minister Ayman Safadi spoke with Lapid in the first call between the two foreign ministers since the Hamas war began in October 2023. AFP, citing a source, reported that Eisenkot plans to visit Mar-a-Lago in Florida the week before Christmas for his first meeting with Trump."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612140008.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "俄一週射1740架無人機　澤倫斯基示警",
+    "en": "Zelensky: Russia fired 1,740 drones in a week"
+   },
+   "body": {
+    "zh": "烏克蘭總統澤倫斯基 13 日表示，過去一週俄羅斯對烏克蘭發射約 1,740 架無人機、近 1,500 枚空投炸彈與 80 多枚飛彈，前一晚的攻擊損及札波羅熱、切爾尼戈夫、尼古拉耶夫、聶伯等多州關鍵基礎設施。他警告盟友，在俄方企圖讓烏克蘭冬季大停電之際，不應歡迎俄羅斯重返國際舞台，並指俄方拖延對和平方案的決定。美國總統川普 12 日晚間對記者表示，他在與澤倫斯基通話時告訴對方必須達成協議；普丁助理烏沙科夫則說，雙方各 1,702 人的換俘將於 15 日至 16 日進行。",
+    "en": "Ukrainian President Volodymyr Zelensky said on December 13 that over the past week Russia launched about 1,740 drones, nearly 1,500 aerial bombs and more than 80 missiles at Ukraine, with overnight attacks damaging critical infrastructure in regions including Zaporizhzhia, Chernihiv, Mykolaiv and Dnipro. He warned partners against welcoming Russia back onto the international stage while it tries to cause winter blackouts in Ukraine, and said Moscow has been delaying decisions on peace proposals. US President Donald Trump told reporters on the evening of December 12 that he had told Zelensky in their call that Ukraine must make a deal, while Putin aide Yuri Ushakov said a prisoner exchange of 1,702 people from each side will take place on December 15-16."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "美聯社（WSLS 轉載）",
+      "en": "AP via WSLS"
+     },
+     "url": "https://www.wsls.com/news/world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "加拿大前總理馬丁辭世　享壽88歲",
+    "en": "Former Canadian PM Paul Martin dies at 88"
+   },
+   "body": {
+    "zh": "加拿大政府 13 日宣布，前總理馬丁（Paul Martin）逝世，享壽 88 歲，他的 3 個兒子當晚發布消息，未透露死因。馬丁於 2003 年至 2006 年擔任總理，現任總理卡尼發表聲明致哀，稱他為加拿大第 21 任總理。美聯社指出，馬丁擔任財政部長期間消除了聯邦預算赤字，並協助創立 G20。",
+    "en": "The Canadian government announced on December 13 that former Prime Minister Paul Martin has died at 88; his three sons announced the news that evening without giving a cause of death. Martin served as prime minister from 2003 to 2006, and Prime Minister Mark Carney issued a statement of condolence, calling him Canada's 21st prime minister. The Associated Press noted that as finance minister Martin eliminated the federal budget deficit and helped establish the G20."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612140009.aspx"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "記憶體推升PC大漲價　本週多國央行擬升息",
+    "en": "Memory costs drive record PC price jumps"
+   },
+   "body": {
+    "zh": "經濟日報 14 日引述《金融時報》報導，AI 資料中心需求推高記憶體價格，帶動個人電腦售價出現有紀錄以來最大漲幅：美國電腦價格截至 11 月年增 10.5%，歐元區截至 10 月上漲逾 13%，加拿大 10.8%、英國近 8%。南韓 DRAM 以美元計價的出口價格截至 10 月的一年間漲逾 3 倍；摩根大通經濟學家萊因哈特估計，記憶體漲勢將推升美國核心通膨 0.2 至 0.4 個百分點。報導指出，經濟學家預期歐洲央行、英國央行與日本央行本週升息，其中日銀預料將利率目標調高至 1.5%。",
+    "en": "The Economic Daily News reported on December 14, citing the Financial Times, that AI data-center demand has driven up memory prices and pushed personal computer prices up by a record amount: US computer prices rose 10.5% year on year through November, eurozone prices more than 13% through October, Canada 10.8% and the UK nearly 8%. South Korea's dollar-denominated DRAM export prices more than tripled in the year through October, and JPMorgan economist Reinhart estimates the memory rally will add 0.2 to 0.4 percentage point to US core inflation. Economists expect the European Central Bank, Bank of England and Bank of Japan to raise rates this week, with the BOJ seen lifting its target to 1.5%, the report said."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5599/9937969"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "傳台積成熟製程漲約1成　IC設計跟進",
+    "en": "TSMC said to lift mature-node prices ~10%"
+   },
+   "body": {
+    "zh": "經濟日報 14 日報導，供應鏈傳出台積電下季成熟製程報價將調漲約 1 成，IC 設計業者也陸續把成本轉嫁給客戶，晶圓代工與 IC 設計報價明年第一季可望續漲。報導指出，韓系晶圓代工產能縮減使訂單轉向台灣與中國大陸，成熟製程供給趨緊；一名 IC 設計業者表示，今年已漲價一次、僅流失部分低階訂單，明年 1 月起將再調漲。台積電表示不評論價格、訂價以策略為導向，瑞昱也不予評論，但先前在法說會表示將審慎訂價。",
+    "en": "The Economic Daily News reported on December 14 that supply-chain sources say TSMC will raise mature-process prices by about 10% next quarter, while chip designers are passing costs on to customers, with foundry and IC design prices expected to keep rising in the first quarter of next year. The report said reduced Korean foundry capacity has shifted orders to Taiwan and mainland China, tightening mature-node supply; one IC design executive said the company raised prices once this year, losing only some low-end orders, and will raise them again from January. TSMC declined to comment on pricing, saying it is strategy-driven, and Realtek also declined to comment, though it earlier told investors it would take a prudent approach to pricing."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5612/9937893"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "英擬看齊歐盟　大幅調高中國車關稅",
+    "en": "UK weighs steep tariff rise on Chinese cars"
+   },
+   "body": {
+    "zh": "中央社 14 日引述英國《星期日泰晤士報》報導，英國政府正考慮讓汽車關稅政策與歐盟接軌，可能大幅調高目前對中國進口汽車課徵的 10% 關稅；歐盟目前對中國汽車課徵最高約 45% 的關稅。中國製汽車約占英國新車登記量 2 成，上汽集團旗下名爵（MG）已是英國第 5 大暢銷品牌，領先福特與賓士，比亞迪與奇瑞旗下品牌也逼近前 10 名。彭博分析師認為，中國車廠可能吸收相當部分新增成本以維持價格競爭力。",
+    "en": "CNA, citing The Sunday Times, reported on December 14 that the UK government is considering aligning its car tariff policy with the EU, which could sharply raise the current 10% tariff on cars imported from China; the EU now levies tariffs of up to about 45% on Chinese cars. Chinese-made cars account for about 20% of new UK car registrations, SAIC's MG has become the UK's fifth best-selling brand ahead of Ford and Mercedes-Benz, and brands from BYD and Chery are close to the top 10. A Bloomberg analyst said Chinese carmakers may absorb a significant share of the added costs to stay price-competitive."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612143003.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美議員擬調閱黃仁勳機密備忘錄",
+    "en": "US lawmaker seeks classified memo on Nvidia's Huang"
+   },
+   "body": {
+    "zh": "可望出任美國眾議院情報委員會主席的民主黨眾議員海姆斯 13 日在哥倫比亞廣播公司節目中表示，將向政府索取國務卿盧比歐先前傳閱的一份機密情報備忘錄，內容是對輝達執行長黃仁勳與中國女商人黃樂關係的警告；若政府拒絕，委員會將發出傳票。海姆斯說，盧比歐在今年 3 月就提出警告，他希望了解政府當時掌握哪些資訊，此事最早由彭博披露。另據整理，黃仁勳 10 日曾重返眾院情報委員會閉門聽證並為安全判斷疏失致歉，參院銀行委員會要求的書面答覆期限為 14 日。",
+    "en": "Democratic Representative Jim Himes, expected to chair the House Intelligence Committee, said on CBS on December 13 that he will ask the government for a classified intelligence memo, previously circulated by Secretary of State Marco Rubio, warning about the relationship between Nvidia CEO Jensen Huang and Chinese businesswoman Huang Le, and that the committee will issue a subpoena if the request is refused. Himes said Rubio raised the warning in March and he wants to know what the government knew at the time; Bloomberg first reported the story. Separately, Huang returned to a closed House Intelligence Committee hearing on December 10 and apologized for a lapse in security judgment, and written responses requested by the Senate Banking Committee are due on December 14."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612143001.aspx"
+    },
+    {
+     "name": {
+      "zh": "蕃薯藤新聞",
+      "en": "Yam News"
+     },
+     "url": "https://n.yam.com/Article/20261214898614"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "川習會前夕　美中AI對話傳陷停滯",
+    "en": "US-China AI dialogue stalls before Trump-Xi talks"
+   },
+   "body": {
+    "zh": "中央社 14 日引述英國《金融時報》報導，3 名知情人士透露，美中原規劃在邁阿密 G20 峰會期間推進的人工智慧（AI）對話已陷入停滯。這項對話機制今年 9 月成立，用以討論 AI 事故通報等議題，但上月深圳亞太經合會（APEC）峰會前預期的會談並未舉行。消息人士指出，美方限制中國遠端取用最先進晶片，以及涉及輝達執行長黃仁勳的風波，都讓談判更加複雜；其中一人說，美國商務部上月公布 AI 遠端存取規定前未事先知會中方，令北京質疑對話機制的價值。",
+    "en": "CNA, citing the Financial Times, reported on December 14 that, according to three people familiar with the matter, a US-China artificial intelligence dialogue planned to advance around the Miami G20 summit has stalled. The mechanism was set up in September to discuss issues such as AI incident notification, but an expected meeting before last month's APEC summit in Shenzhen did not take place. Sources said US limits on Chinese remote access to the most advanced chips and the scandal involving Nvidia CEO Jensen Huang have complicated the talks, and one said the US Commerce Department did not notify China before publishing AI remote-access rules last month, leading Beijing to question the dialogue's value."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612140003.aspx"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-11",
+   "close": 36814.39,
+   "change": -2065.73,
+   "pct": -5.31,
+   "open": 37758.85,
+   "high": 37758.85,
+   "low": 36743.82,
+   "prev": 38880.12,
+   "turnover": {
+    "zh": "5,761.73 億元",
+    "en": "NT$576.17 billion"
+   },
+   "headline": {
+    "zh": "台股重挫2066點　史上第6大跌點",
+    "en": "TAIEX plunges 2,066 points, sixth-biggest drop"
+   },
+   "body": {
+    "zh": "加權指數 11 日以 37,758.85 點開出即為全日最高，盤中最低 36,743.82 點，終場重挫 2,065.73 點（5.31%）收 36,814.39 點，失守 37,000 點，為史上第 6 大收盤跌點；成交值 5,761.73 億元，上市上漲 49 家、下跌 1,026 家、平盤 33 家。費半重挫與 AI 基礎建設融資疑慮拖累科技股：台積電下跌 100 元（4.74%）收 2,010 元，聯發科跌 8.17% 收 3,485 元，台達電跌 8.61% 收 955 元，日月光投控跌 8.58% 收 490 元。櫃買指數重挫 19.57 點（6.31%）收 290.70 點；新台幣收 33.096 元兌 1 美元，為逾半個月低點。",
+    "en": "The TAIEX opened at its day high of 37,758.85 on December 11, fell as low as 36,743.82 and closed down 2,065.73 points (5.31%) at 36,814.39, losing the 37,000 mark in the sixth-biggest closing point drop on record; turnover was NT$576.17 billion, with 49 listed stocks up, 1,026 down and 33 unchanged. A slump in US chip stocks and worries over AI infrastructure financing weighed on tech: TSMC fell NT$100 (4.74%) to NT$2,010, MediaTek lost 8.17% to NT$3,485, Delta Electronics 8.61% to NT$955 and ASE Technology 8.58% to NT$490. The TPEx index plunged 19.57 points (6.31%) to 290.70, and the Taiwan dollar closed at 33.096 per US dollar, its weakest in more than half a month."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": -501.88
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": -97.52
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": -108.5
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": -707.9,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資賣超 501.88 億元，投信賣超 97.52 億元，自營商賣超 108.50 億元，三大法人合計賣超 707.90 億元；外資已連續第 6 個交易日賣超。",
+    "en": "Foreign investors sold a net NT$50.19 billion, investment trusts NT$9.75 billion and dealers NT$10.85 billion, for a combined net sale of NT$70.79 billion; foreign investors have now been net sellers for six straight sessions."
+   },
+   "otc": {
+    "close": 290.7,
+    "change": -19.57,
+    "pct": -6.31
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612110129.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612110213.aspx"
+    },
+    {
+     "name": {
+      "zh": "鏡週刊（三立新聞）",
+      "en": "Mirror Media (SETN)"
+     },
+     "url": "https://www.mirrormedia.mg/external/setn_1953004"
+    },
+    {
+     "name": {
+      "zh": "旺得富（工商時報）",
+      "en": "Wantrich (Commercial Times)"
+     },
+     "url": "https://wantrich.chinatimes.com/news/20261211900365-420101"
+    },
+    {
+     "name": {
+      "zh": "口袋證券",
+      "en": "Pocket Securities"
+     },
+     "url": "https://www.pocket.tw/school/articles/article-mxioxa92/"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-11",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 48993.88,
+     "change": -154.71,
+     "pct": -0.31
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7066.17,
+     "change": 19.6,
+     "pct": 0.28
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 23587.96,
+     "change": 253.62,
+     "pct": 1.09
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9167.84,
+     "change": 372.89,
+     "pct": 4.24
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 330.97,
+     "change": null,
+     "pct": 2.07
+    }
+   ],
+   "headline": {
+    "zh": "晶片股反彈費半漲4%　道瓊仍收黑",
+    "en": "Chips rebound, SOX up 4%; Dow still slips"
+   },
+   "body": {
+    "zh": "美股 11 日漲跌互見，晶片股在前一日重挫後反彈，國際油價大跌至 8 月以來低點則拖累能源股，市場對 AI 基礎建設融資的疑慮仍在。道瓊下跌 154.71 點（0.31%）收 48,993.88 點，標普 500 上漲 19.60 點（0.28%）收 7,066.17 點，那斯達克上漲 253.62 點（1.09%）收 23,587.96 點；費城半導體指數大漲 372.89 點（4.24%）收 9,167.84 點，台積電 ADR 上漲 2.07% 收 330.97 美元。個股方面，博通漲 8.72%、美光漲 6.62%、Meta 漲 5.85%、輝達漲 1.56%，艾克森美孚跌 5.26%，GameStop 重挫 17.56%；本週道瓊與標普 500 均跌逾 3%、連 2 週下跌，那斯達克週跌逾 2%，終止連 2 週上漲。",
+    "en": "US stocks were mixed on December 11 as chipmakers rebounded from the previous day's rout, while a plunge in oil to its lowest since August weighed on energy shares and worries about AI infrastructure financing lingered. The Dow fell 154.71 points (0.31%) to 48,993.88, the S&P 500 rose 19.60 points (0.28%) to 7,066.17 and the Nasdaq gained 253.62 points (1.09%) to 23,587.96, while the SOX jumped 372.89 points (4.24%) to 9,167.84 and the TSMC ADR rose 2.07% to US$330.97. Broadcom climbed 8.72%, Micron 6.62%, Meta 5.85% and Nvidia 1.56%, Exxon Mobil lost 5.26% and GameStop sank 17.56%; for the week the Dow and S&P 500 each fell more than 3%, a second weekly loss, and the Nasdaq lost more than 2%, ending a two-week winning streak."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6690796"
+    },
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "Liberty Times Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5670520"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/14–15",
+     "en": "Dec 14-15"
+    },
+    "text": {
+     "zh": "G20 領袖峰會在美國佛州邁阿密近郊舉行（美東時間）；川普預定 15 日與習近平晚宴",
+     "en": "G20 leaders' summit near Miami, Florida (US time); Trump due to host Xi Jinping for dinner on Dec 15"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/15 清晨",
+     "en": "Dec 15 early"
+    },
+    "text": {
+     "zh": "甲骨文（Oracle）於美股 14 日盤後公布財報，市場關注 AI 基礎建設支出與融資",
+     "en": "Oracle reports earnings after the US close on Dec 14; focus on AI infrastructure spending and financing"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/15",
+     "en": "Dec 15"
+    },
+    "text": {
+     "zh": "中國公布 11 月工業生產、零售銷售等經濟數據；美國公布 11 月生產者物價指數（PPI）",
+     "en": "China releases November activity data; US November producer price index (PPI)"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/17–18",
+     "en": "Dec 17-18"
+    },
+    "text": {
+     "zh": "台灣央行理監事會、歐洲央行與英國央行 17 日公布利率決策；日本央行 18 日決策，市場預期升息至 1.5%",
+     "en": "Taiwan's central bank, the ECB and the Bank of England decide rates on Dec 17; the BOJ decides on Dec 18, with a hike to 1.5% widely expected"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/5607/9938166"
+   },
+   {
+    "name": {
+     "zh": "Newsquawk",
+     "en": "Newsquawk"
+    },
+    "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/5613/9936691"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-07",
+     38886.28
+    ],
+    [
+     "2026-12-08",
+     38976.81
+    ],
+    [
+     "2026-12-09",
+     38633.29
+    ],
+    [
+     "2026-12-10",
+     38880.12
+    ],
+    [
+     "2026-12-11",
+     36814.39
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-07",
+     23826.04
+    ],
+    [
+     "2026-12-08",
+     24026.1
+    ],
+    [
+     "2026-12-09",
+     24063.38
+    ],
+    [
+     "2026-12-10",
+     23334.34
+    ],
+    [
+     "2026-12-11",
+     23587.96
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-07",
+     8991.85
+    ],
+    [
+     "2026-12-08",
+     8933.82
+    ],
+    [
+     "2026-12-09",
+     9228.14
+    ],
+    [
+     "2026-12-10",
+     8794.94
+    ],
+    [
+     "2026-12-11",
+     9167.84
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612070112.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6683755"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612080130.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6685032"
+   },
+   {
+    "name": {
+     "zh": "中央社（華視轉載）",
+     "en": "CNA via CTS"
+    },
+    "url": "https://news.cts.com.tw/cna/money/202612/202612093110098.html"
+   },
+   {
+    "name": {
+     "zh": "新頭殼",
+     "en": "Newtalk"
+    },
+    "url": "https://newtalk.tw/news/view/2026-12-10/1076237"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612100133.aspx"
+   },
+   {
+    "name": {
+     "zh": "工商時報",
+     "en": "Commercial Times"
+    },
+    "url": "https://www.ctee.com.tw/news/20261211700392-430702"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612110129.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6690796"
+   }
+  ]
+ }
+}
