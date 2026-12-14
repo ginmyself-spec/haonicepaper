@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-14",
+ "latest": "2026-12-15",
  "days": [
+  {
+   "date": "2026-12-15",
+   "summary": {
+    "zh": "G20開幕習近平批保護主義；費半重挫3%",
+    "en": "G20 opens as Xi slams protectionism; SOX sinks 3%"
+   }
+  },
   {
    "date": "2026-12-14",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "飛彈擊中利雅德市中心；台股震盪收漲90點",
     "en": "Missile hits central Riyadh; TAIEX ends up 90"
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "summary": {
-    "zh": "川普揚言停擺撤軍；台股崩跌2077點",
-    "en": "Trump threatens troop pullout; TAIEX plunges 2,077"
    }
   }
  ]
