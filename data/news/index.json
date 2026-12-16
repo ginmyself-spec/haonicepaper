@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-15",
+ "latest": "2026-12-16",
  "days": [
+  {
+   "date": "2026-12-16",
+   "summary": {
+    "zh": "G20閉幕巴西拒簽宣言；道瓊重挫786點",
+    "en": "G20 closes as Brazil skips declaration; Dow sinks 786"
+   }
+  },
   {
    "date": "2026-12-15",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "以國會今表決新政府；聯準會升息1碼",
     "en": "Knesset votes on new government; Fed hikes"
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "summary": {
-    "zh": "飛彈擊中利雅德市中心；台股震盪收漲90點",
-    "en": "Missile hits central Riyadh; TAIEX ends up 90"
    }
   }
  ]
