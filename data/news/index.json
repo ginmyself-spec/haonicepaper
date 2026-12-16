@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-16",
+ "latest": "2026-12-17",
  "days": [
+  {
+   "date": "2026-12-17",
+   "summary": {
+    "zh": "以軍砲擊聯合國哨所4死；費半飆6%",
+    "en": "Israeli shell kills 4 UN peacekeepers; SOX soars 6%"
+   }
+  },
   {
    "date": "2026-12-16",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "艾森科特任以色列總理；道瓊重挫1586點",
     "en": "Eisenkot becomes Israel PM; Dow sinks 1,586"
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "summary": {
-    "zh": "以國會今表決新政府；聯準會升息1碼",
-    "en": "Knesset votes on new government; Fed hikes"
    }
   }
  ]
