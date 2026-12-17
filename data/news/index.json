@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-17",
+ "latest": "2026-12-18",
  "days": [
+  {
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "美國會推翻川普否決；費半飆8.65%",
+    "en": "Congress overrides Trump veto; SOX soars 8.65%"
+   }
+  },
   {
    "date": "2026-12-17",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "川普稱俄烏同意假期停火；台股週挫逾一成",
     "en": "Trump says holiday truces agreed; TAIEX down 10% on week"
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "summary": {
-    "zh": "艾森科特任以色列總理；道瓊重挫1586點",
-    "en": "Eisenkot becomes Israel PM; Dow sinks 1,586"
    }
   }
  ]
