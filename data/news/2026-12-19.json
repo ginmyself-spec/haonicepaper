@@ -1,0 +1,725 @@
+{
+ "date": "2026-12-19",
+ "updated": "2026-12-19T07:50:44+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "川普會李在明揚言撤軍；美股連3漲",
+  "en": "Trump warns Lee of troop exit; US stocks up 3rd day"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "川普會李在明　揚言貿易談不攏就撤軍",
+    "en": "Trump tells Lee US troops may leave without trade deal"
+   },
+   "body": {
+    "zh": "南韓總統李在明 18 日下午（美東時間，台北時間 19 日清晨）在佛州海湖莊園與川普舉行兩人第 4 次峰會。川普當著李在明的面把駐韓美軍去留與貿易掛鉤，稱美國對南韓有約 900 億美元逆差、卻幾乎免費提供軍事保護，希望能談出結果，若談不攏美軍就得離開；國務卿盧比歐表示相關議題仍在協商，當天不會定案或宣布。李在明回應各國都應為自身防衛負責，南韓將逐步把國防支出提高到 GDP 的 3.5%；川普另表示預計明年與北韓領導人金正恩會面。",
+    "en": "South Korean President Lee Jae-myung held his fourth summit with Donald Trump at Mar-a-Lago in Florida on the afternoon of December 18 (US Eastern time; early December 19 in Taipei). With Lee at his side, Trump tied the future of US troops in Korea to trade, citing a roughly US$90 billion deficit and what he called nearly free military protection, and said that if no deal could be worked out the troops would have to leave; Secretary of State Marco Rubio said the issue was part of ongoing talks and nothing would be finalized or announced that day. Lee replied that every country should be responsible for its own defense and said Seoul will gradually raise defense spending to 3.5% of GDP, while Trump said he expects to meet North Korean leader Kim Jong Un next year."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "韓國時報",
+      "en": "The Korea Times"
+     },
+     "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-threatens-to-pull-us-troops-from-south-korea-if-no-trade-deal-is-reached"
+    },
+    {
+     "name": {
+      "zh": "韓國先驅報",
+      "en": "The Korea Herald"
+     },
+     "url": "https://www.koreaherald.com/article/10974551"
+    },
+    {
+     "name": {
+      "zh": "首爾經濟日報",
+      "en": "Seoul Economic Daily"
+     },
+     "url": "https://en.sedaily.com/politics/2026/12/19/lee-says-he-will-discuss-koreas-role-in-economy-security"
+    },
+    {
+     "name": {
+      "zh": "ETtoday 新聞雲",
+      "en": "ETtoday"
+     },
+     "url": "https://www.ettoday.net/news/20261219/3291362.htm"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612190008.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "川普：台灣製晶片就是中國製",
+    "en": "Trump says Taiwan-made chips are 'made in China'"
+   },
+   "body": {
+    "zh": "川普 18 日（美東時間）在佛州棕櫚灘回答記者有關先進晶片出口管制的提問時表示，晶片是在大家談論的那個國家製造，「確切地說是台灣，也就是中國製」。法新社指出，這番話似乎把台灣製造等同於中國製造；美國政策是認知北京對台灣的立場，但並未表示認同。發言背景是商務部長盧特尼克本週在參院作證時，被議員質疑輝達晶片走私至中國的國安問題。",
+    "en": "Answering reporters' questions in Palm Beach, Florida, on December 18 (US Eastern time) about export controls on advanced chips, Trump said the chips are made in the country everyone is talking about, adding that they are made in Taiwan, \"to be exact,\" meaning China. AFP noted that the remark appeared to treat Taiwan-made products as made in China, whereas US policy acknowledges Beijing's position on Taiwan without endorsing it. The comments came after Commerce Secretary Howard Lutnick faced questions in the Senate this week over Nvidia chips being smuggled to China."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612193001.aspx"
+    },
+    {
+     "name": {
+      "zh": "自由馬來西亞今日（法新社）",
+      "en": "Free Malaysia Today (AFP)"
+     },
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/trump-labels-taiwan-made-chips-as-made-in-china"
+    },
+    {
+     "name": {
+      "zh": "anews（法新社）",
+      "en": "anews (AFP)"
+     },
+     "url": "https://www.anews.com.tr/world/2026/12/18/trump-labels-taiwan-made-chips-as-made-in-china"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "川普稱兩週後伊朗將無油　卡達續斡旋",
+    "en": "Trump says Iran to run out of oil in two weeks; Qatar keeps mediating"
+   },
+   "body": {
+    "zh": "川普 18 日（美東時間，台北時間 19 日清晨）表示，再過兩週伊朗將沒有石油，並稱美國需要一部國防授權法案，好讓美方能在伊朗「完成任務」。同日卡達總理穆罕默德表示，卡達仍與夥伴持續在美伊之間斡旋、縮小雙方歧見；伊朗外長阿拉格齊則說，任何與美國的協議都必須保障伊朗國家利益並防止戰爭擴大。伊朗革命衛隊海軍另宣布，將對未經授權的海上原油船對船轉運加強情報監控。",
+    "en": "Trump said on December 18 (US Eastern time; early December 19 in Taipei) that in another two weeks Iran will have no oil, adding that the US needs a defense bill that lets it finish the job in Iran. The same day, Qatari Prime Minister Sheikh Mohammed bin Abdulrahman Al Thani said Qatar is continuing to mediate between Washington and Tehran with partners to narrow their differences, while Iranian Foreign Minister Abbas Araghchi said any agreement with the US must protect Iran's national interests and prevent further war. Iran's Revolutionary Guards navy also said unauthorized ship-to-ship crude transfers will be placed under closer intelligence surveillance."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "Newsquawk",
+      "en": "Newsquawk"
+     },
+     "url": "https://www.newsquawk.com/headlines/us-president-trump-says-in-another-two-weeks-iran-will-have-no-oil-the-us-needs-a-defence-bill-that-lets-it-finish-the-job-in-iran"
+    },
+    {
+     "name": {
+      "zh": "伊朗國際",
+      "en": "Iran International"
+     },
+     "url": "https://www.iranintl.com/en/liveblog/202612126297"
+    },
+    {
+     "name": {
+      "zh": "半島電視台",
+      "en": "Al Jazeera"
+     },
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+    },
+    {
+     "name": {
+      "zh": "歐洲新聞台",
+      "en": "Euronews"
+     },
+     "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "北海道東方外海規模7.1強震　無海嘯",
+    "en": "M7.1 quake strikes off eastern Hokkaido; no tsunami"
+   },
+   "body": {
+    "zh": "日本北海道東部外海 18 日晚間約 9 時 55 分（日本時間）發生強烈地震，美國地質調查所測得規模 7.1，日本氣象廳初步測定為 7.2，最大震度在北海道別海町達「5 強」。日本氣象廳表示沒有海嘯危險，美國海嘯預警系統一度發布警報後也宣告威脅解除。美聯社報導，震後未立即傳出傷亡或損害，日本原子力規制委員會也表示青森縣核電設施未見異常。",
+    "en": "A strong earthquake struck off the eastern coast of Hokkaido, Japan, at about 9:55 p.m. on December 18 (Japan time), measured at magnitude 7.1 by the US Geological Survey and a preliminary 7.2 by the Japan Meteorological Agency, with the strongest shaking, upper 5 on Japan's scale, in Betsukai, Hokkaido. The JMA said there was no tsunami danger, and the US tsunami warning system lifted an initial alert. The Associated Press reported no immediate injuries or damage, and Japan's Nuclear Regulation Authority found no abnormalities at a nuclear facility in Aomori prefecture."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "Outlook India",
+      "en": "Outlook India"
+     },
+     "url": "https://www.outlookindia.com/international/japan-earthquake-today-71-magnitude-hokkaido-tsunami-threat-lifted"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "克里米亞大橋再遭攻擊　交通暫停",
+    "en": "Crimean Bridge attacked again; traffic halted"
+   },
+   "body": {
+    "zh": "俄羅斯任命的克里米亞首長阿克肖諾夫 18 日在 Telegram 表示，連接克里米亞與俄羅斯本土的克里米亞大橋再次遭烏克蘭攻擊，目前已暫停通行、相關單位正在處理。這項說法來自俄方官員，烏克蘭方面未見證實，損害情形也尚未公布。烏克蘭 11 月曾在一週內 3 度攻擊這座大橋，造成部分車行路面坍塌。",
+    "en": "Sergei Aksyonov, the Russian-installed head of Crimea, said on Telegram on December 18 that the Crimean Bridge linking the peninsula to mainland Russia had again been attacked by Ukraine, and that traffic was suspended while authorities dealt with the situation. The claim came from Russian officials and was not confirmed by Ukraine, and no damage details were released. In November, Ukraine struck the bridge three times in one week, causing part of its road deck to collapse."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/6809/9948948"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "秘魯安地斯山區土石流　至少19死",
+    "en": "Andes mudslide in Peru kills at least 19"
+   },
+   "body": {
+    "zh": "秘魯中部安地斯山區萬卡維利卡省阿森西翁區 17 日夜間（當地時間）發生夾帶石塊的土石流，掩埋多棟山坡住宅，秘魯當局 18 日表示至少 19 人罹難、13 人失蹤。國防部副部長薩加拉在當天搜救告一段落後說明最新數字，並指出數十戶居民被迫撤離家園，搜救工作持續進行。",
+    "en": "A mudslide carrying rocks buried several hillside homes in Ascension district of Huancavelica province in Peru's Andes on the night of December 17 (local time), and Peruvian authorities said on December 18 that at least 19 people had died and 13 were missing. Deputy Defense Minister Edwin Zegarra gave the figures after the day's search efforts ended, saying dozens of households had been displaced and that search and rescue work was continuing."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612180279.aspx"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "美商務部47實體入黑名單　防AI晶片轉運",
+    "en": "US blacklists 47 entities to curb AI chip diversion"
+   },
+   "body": {
+    "zh": "美國商務部 18 日（華府時間，台北時間 19 日清晨）將 47 個實體列入出口管制「實體清單」，涵蓋 12 個目的地、其中包括 3 家中國企業，以及新加坡雲端業者 Megaspeed 的印尼子公司。商務部工業暨安全局指出，這些區域雲端業者有向未經授權或遠端的疑慮用戶提供大量算力的「重大風險」，並宣布新規定，阻止中國客戶遠端使用東南亞資料中心內的美國 AI 晶片。Megaspeed 表示公司依法營運、遵守出口管制；民主黨參議員范霍倫則批評，今年在此之前僅新增 7 家，遠少於 2024 年的 494 家。",
+    "en": "The US Commerce Department added 47 entities across 12 destinations to its export-control Entity List on December 18 (Washington time; early December 19 in Taipei), including three Chinese companies and the Indonesian unit of Singapore cloud provider Megaspeed. The Bureau of Industry and Security said these regional cloud providers posed a \"significant risk\" of supplying large amounts of computing power to unauthorized or remote end users of concern, and announced a new rule to stop Chinese customers from remotely using US AI chips in Southeast Asian data centers. Megaspeed said it operates lawfully and complies with export rules, while Democratic Senator Chris Van Hollen criticized the pace, noting only seven companies had been added earlier this year versus 494 in 2024."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612190006.aspx"
+    },
+    {
+     "name": {
+      "zh": "The News",
+      "en": "The News (Pakistan)"
+     },
+     "url": "https://www.thenews.com.pk/latest/1428236-us-blacklists-megaspeed-and-46-firms-over-ai-chip-diversion-risks"
+    },
+    {
+     "name": {
+      "zh": "IJR",
+      "en": "IJR"
+     },
+     "url": "https://ijr.com/discover/world-2026-12-18-us-blacklists-47-entities-chip-diversion-concerns-6f1d0add"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美光股價重挫逾6%　記憶體股同步走弱",
+    "en": "Micron slides over 6%; memory stocks follow"
+   },
+   "body": {
+    "zh": "美光公布優於預期的財報後，股價 18 日（美東時間）重挫 6.22%、收 806.37 美元，路透指出公司點名美國出口管制、中國需求疲弱及資料中心監管趨嚴等不利因素，鉅亨網則指其財測僅略高於市場預期。記憶體相關股同步下跌，威騰電子跌 3.93%、SanDisk 跌 4.38%、希捷跌 2.73%，SK 海力士 ADR 跌 3.33%。台股 18 日記憶體股也已先反應，南亞科跌 8.98%、華邦電跌停。",
+    "en": "Micron shares fell 6.22% to US$806.37 on December 18 (US Eastern time) despite better-than-expected results, as Reuters noted the company flagged US export controls, weak China demand and stricter data-center regulation, and Anue said its guidance was only slightly above expectations. Memory-related stocks also fell, with Western Digital down 3.93%, SanDisk 4.38%, Seagate 2.73% and SK Hynix's ADR 3.33%. Taiwan's memory names had already reacted on December 18, when Nanya Technology fell 8.98% and Winbond closed limit-down."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6698439"
+    },
+    {
+     "name": {
+      "zh": "路透（WHBL 轉載）",
+      "en": "Reuters via WHBL"
+     },
+     "url": "https://whbl.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
+    },
+    {
+     "name": {
+      "zh": "口袋證券",
+      "en": "Pocket Securities"
+     },
+     "url": "https://www.pocket.tw/school/articles/article-mxsnqvlx/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "紐約聯儲威廉斯：政策需更緊縮",
+    "en": "Fed's Williams says policy must get tighter"
+   },
+   "body": {
+    "zh": "紐約聯邦準備銀行總裁威廉斯 18 日（美東時間）接受 CNBC 訪問表示，通膨來源正由供給衝擊轉向需求推動，意味利率需要再高一些，貨幣政策應「更具限制性」以平衡供需。聯準會已於 9 日升息 1 碼至 4% 至 4.25%，官員預估明年再升 2 碼；威廉斯並將通膨回到 2% 目標的預期時間由 2028 年延後至 2029 年。美國 10 年期公債殖利率當天升至約 4.99%，美元走強。",
+    "en": "New York Fed President John Williams told CNBC on December 18 (US Eastern time) that inflation is shifting from supply shocks to demand-driven pressure, which implies somewhat higher interest rates, and that policy needs to be somewhat more restrictive to balance supply and demand. The Fed raised its target range by a quarter point to 4% to 4.25% on December 9, with officials penciling in another half point of hikes next year, and Williams pushed back his expected return of inflation to the 2% target from 2028 to 2029. The US 10-year Treasury yield rose to about 4.99% that day and the dollar strengthened."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "路透（WKZO 轉載）",
+      "en": "Reuters via WKZO"
+     },
+     "url": "https://wkzo.com/2026/12/18/feds-williams-says-demand-driven-inflation-calls-for-tighter-monetary-policy-cnbc/"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6698439"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "日銀升息至1.5%　利率創31年新高",
+    "en": "BOJ lifts rate to 1.5%, a 31-year high"
+   },
+   "body": {
+    "zh": "日本央行 18 日宣布升息 1 碼，政策利率由約 1.25% 調升至約 1.5%，為 1995 年以來最高，也是繼 6 月、9 月後今年第 3 次升息，為 1989 年以來首度一年升息 3 次。決議以 7 比 2 通過，委員淺田統一郎與佐藤綾野主張應先評估先前升息的效果。總裁植田和男表示未來會議將評估是否進一步升息，但日圓仍走弱，決議後美元兌日圓一度回到約 161.30。",
+    "en": "The Bank of Japan raised its policy rate by a quarter point on December 18, from about 1.25% to about 1.5%, the highest since 1995 and its third hike this year after June and September, making 2026 the first year with three hikes since 1989. The decision passed 7-2, with board members Toichiro Asada and Ayano Sato arguing the effects of earlier hikes should be assessed first. Governor Kazuo Ueda said future meetings will consider whether to raise rates further, but the yen still weakened, with the dollar returning to about 161.30 yen after the decision."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "今周刊",
+      "en": "Business Today"
+     },
+     "url": "https://www.businesstoday.com.tw/article/category/183025/post/202612180010/"
+    },
+    {
+     "name": {
+      "zh": "NHK",
+      "en": "NHK"
+     },
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6698439"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "油輪遇襲推升油價　布蘭特週漲逾6%",
+    "en": "Tanker attacks lift oil; Brent up over 6% on week"
+   },
+   "body": {
+    "zh": "國際油價 18 日（美東時間）收盤，布蘭特原油 2 月期貨上漲 0.39% 至每桶 90.01 美元，全週大漲 6.18%；西德州原油 1 月期貨下跌 0.32% 至 81.25 美元，全週上漲 5.25%。中東海域油輪接連遇襲加深供應疑慮，兩大油價週三、週四分別上漲約 3% 與 4%，美國能源資訊署公布商業原油庫存減少約 210 萬桶也提供支撐。不過，市場預期 2027 年全球供給過剩，加上中東出口維持韌性，限制了漲幅。",
+    "en": "Brent crude futures for February settled up 0.39% at US$90.01 a barrel on December 18 (US Eastern time), for a weekly gain of 6.18%, while January WTI fell 0.32% to US$81.25, up 5.25% on the week. Repeated attacks on tankers in Middle East waters stoked supply worries, with both benchmarks rising about 3% on Wednesday and 4% on Thursday, and an EIA-reported draw of about 2.1 million barrels in US commercial crude stocks also offered support. Expectations of a global supply surplus in 2027 and resilient Middle East exports, however, capped the gains."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "EnergyNow（路透）",
+      "en": "EnergyNow (Reuters)"
+     },
+     "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-18",
+   "close": 38437.38,
+   "change": 170.15,
+   "pct": 0.44,
+   "open": 39030.44,
+   "high": 39409.04,
+   "low": 38131.29,
+   "prev": 38267.23,
+   "turnover": {
+    "zh": "1 兆 211.88 億元",
+    "en": "NT$1.02 trillion"
+   },
+   "headline": {
+    "zh": "台股漲170點　盤中衝破39000點後回吐",
+    "en": "TAIEX up 170 after giving back a run past 39,000"
+   },
+   "body": {
+    "zh": "加權指數 18 日在美股費半前一日大漲 8.65% 帶動下，以 39,030.44 點開出、開盤大漲 763 點，盤中最高 39,409.04 點、一度上漲 1,141 點，但隨後獲利了結賣壓湧現，最低回到 38,131.29 點，終場上漲 170.15 點（0.44%）收 38,437.38 點，全週上漲 1,622.99 點。成交值在富時指數調整帶動下達 1 兆 211.88 億元，上漲 613 家、下跌 416 家、平盤 84 家。台積電上漲 35 元（1.67%）收 2,125 元，鴻海漲 3.01% 收 222.5 元、聯發科漲 20 元收 3,630 元；美光盤後股價走弱拖累記憶體股，南亞科跌 8.98%、華邦電跌停，前一日漲停的 PCB 材料股聯茂跌 8.90%；央行房市管制鬆綁當天生效，營建類股漲 2.5%。櫃買指數下跌 3.46 點（1.14%）收 300.16 點。",
+    "en": "Lifted by the SOX's 8.65% surge the previous day, the TAIEX opened at 39,030.44 on December 18, up 763 points, and climbed as much as 1,141 points to 39,409.04 before profit-taking dragged it as low as 38,131.29; it closed up 170.15 points (0.44%) at 38,437.38, for a weekly gain of 1,622.99 points. Turnover reached NT$1.02 trillion, boosted by FTSE index rebalancing, with 613 stocks up, 416 down and 84 unchanged. TSMC rose NT$35 (1.67%) to NT$2,125, Hon Hai 3.01% to NT$222.5 and MediaTek NT$20 to NT$3,630, while Micron's after-hours slide weighed on memory stocks, with Nanya Technology down 8.98% and Winbond limit-down, and PCB-materials maker ITEQ, limit-up the day before, fell 8.90%; construction stocks rose 2.5% as the central bank's easing of property-lending curbs took effect. The TPEx index fell 3.46 points (1.14%) to 300.16."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": 207.71
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": -20.51
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": 17.81
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": 205.02,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資買超 207.71 億元，投信賣超 20.51 億元，自營商買超 17.81 億元（自行買賣買超 29.38 億元、避險賣超 11.57 億元），三大法人合計買超 205.02 億元（依證交所元為單位之數字加總，各項四捨五入後合計略有差異）。",
+    "en": "Foreign investors bought a net NT$20.77 billion, investment trusts sold NT$2.05 billion and dealers bought NT$1.78 billion (proprietary trading +NT$2.94 billion, hedging -NT$1.16 billion), for a combined net purchase of NT$20.50 billion (summed from the exchange's figures in NT dollars, so rounded items may not add up exactly)."
+   },
+   "otc": {
+    "close": 300.16,
+    "change": -3.46,
+    "pct": -1.14
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612180145.aspx"
+    },
+    {
+     "name": {
+      "zh": "ETtoday 財經雲",
+      "en": "ETtoday Finance"
+     },
+     "url": "https://finance.ettoday.net/news/3291047"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 奇摩新聞",
+      "en": "Yahoo News Taiwan"
+     },
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A139000%E9%BB%9E%E5%BE%97%E8%80%8C%E5%BE%A9%E5%A4%B1-%E9%80%B1%E7%B7%9A%E4%B8%8A%E6%BC%B21622%E9%BB%9E-064145161.html"
+    },
+    {
+     "name": {
+      "zh": "口袋證券",
+      "en": "Pocket Securities"
+     },
+     "url": "https://www.pocket.tw/school/articles/article-mxsnqvlx/"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 股市",
+      "en": "Yahoo Finance Taiwan"
+     },
+     "url": "https://tw.stock.yahoo.com/news/12-18%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85205-02%E5%84%84%E5%85%83-070500508.html"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-18",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 49574.63,
+     "change": 600.84,
+     "pct": 1.23
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7301.33,
+     "change": 104.73,
+     "pct": 1.46
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 24888.18,
+     "change": 468.0,
+     "pct": 1.92
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 10194.41,
+     "change": 14.38,
+     "pct": 0.14
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 355.06,
+     "change": -2.01,
+     "pct": -0.56
+    }
+   ],
+   "headline": {
+    "zh": "美股連3漲　那指單週漲5.5%",
+    "en": "US stocks rise for third day; Nasdaq up 5.5% on week"
+   },
+   "body": {
+    "zh": "美股 18 日科技股領漲、四大指數連 3 日收紅，標普 500 的 11 大類股全數上漲。道瓊上漲 600.84 點（1.23%）收 49,574.63 點，標普 500 上漲 104.73 點（1.46%）收 7,301.33 點，那斯達克上漲 468 點（1.92%）收 24,888.18 點；全週道瓊漲 1.2%、標普漲 3.3%、那指漲 5.5%。費城半導體指數前兩日大漲 15.2% 後僅小漲 14.38 點（0.14%）收 10,194.41 點，輝達漲 2.50%，美光則因財測僅略優於預期重挫 6.22%，台積電 ADR 下跌 0.56% 收 355.06 美元。Google 推出新 AI 模型帶動 Alphabet 漲 1.21%；當天適逢季度選擇權到期，花旗估到期規模約 7.6 兆美元創紀錄，12 月密西根大學消費者信心終值則升至 10 個月高點。",
+    "en": "US stocks rose for a third straight day on December 18, led by technology, with all 11 S&P 500 sectors higher. The Dow gained 600.84 points (1.23%) to 49,574.63, the S&P 500 rose 104.73 points (1.46%) to 7,301.33 and the Nasdaq added 468 points (1.92%) to 24,888.18; for the week the Dow rose 1.2%, the S&P 500 3.3% and the Nasdaq 5.5%. After a 15.2% two-day surge, the SOX edged up 14.38 points (0.14%) to 10,194.41, as Nvidia rose 2.50% while Micron slumped 6.22% on guidance only slightly above expectations, and the TSMC ADR slipped 0.56% to US$355.06. Alphabet gained 1.21% after Google released a new AI model; the session coincided with quarterly options expiration, estimated by Citi at a record of about US$7.6 trillion, and the final University of Michigan consumer sentiment reading for December rose to a 10-month high."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "Liberty Times Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5677464"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6698439"
+    },
+    {
+     "name": {
+      "zh": "路透（WHBL 轉載）",
+      "en": "Reuters via WHBL"
+     },
+     "url": "https://whbl.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/19–12/20",
+     "en": "Dec 19–20"
+    },
+    "text": {
+     "zh": "週末台股、美股休市",
+     "en": "Taiwan and US stock markets closed for the weekend"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/21（一）",
+     "en": "Dec 21 (Mon)"
+    },
+    "text": {
+     "zh": "中國公布 12 月 1 年期與 5 年期貸款市場報價利率（LPR）；Anthropic 於美股開盤前納入那斯達克 100 指數",
+     "en": "China announces December 1-year and 5-year Loan Prime Rates; Anthropic joins the Nasdaq-100 before the US open"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/22（二）",
+     "en": "Dec 22 (Tue)"
+    },
+    "text": {
+     "zh": "台灣公布 11 月外銷訂單與失業率；美國公布 12 月經諮會消費者信心指數",
+     "en": "Taiwan releases November export orders and unemployment; US December Conference Board consumer confidence"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/23（三）",
+     "en": "Dec 23 (Wed)"
+    },
+    "text": {
+     "zh": "美國公布第三季 GDP 終值與 11 月個人所得、支出及 PCE 物價指數；日銀公布會議紀要",
+     "en": "US third-quarter GDP final estimate and November personal income, spending and PCE price index; BOJ releases meeting minutes"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "MoneyDJ 理財網",
+     "en": "MoneyDJ"
+    },
+    "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0f95fbac-5cbb-48cd-9b16-b6d470f7e117"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6698439"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-14",
+     37028.17
+    ],
+    [
+     "2026-12-15",
+     36102.06
+    ],
+    [
+     "2026-12-16",
+     36866.52
+    ],
+    [
+     "2026-12-17",
+     38267.23
+    ],
+    [
+     "2026-12-18",
+     38437.38
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-14",
+     23308.75
+    ],
+    [
+     "2026-12-15",
+     23106.43
+    ],
+    [
+     "2026-12-16",
+     23448.5
+    ],
+    [
+     "2026-12-17",
+     24420.18
+    ],
+    [
+     "2026-12-18",
+     24888.18
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-14",
+     8886.08
+    ],
+    [
+     "2026-12-15",
+     8840.19
+    ],
+    [
+     "2026-12-16",
+     9369.93
+    ],
+    [
+     "2026-12-17",
+     10180.03
+    ],
+    [
+     "2026-12-18",
+     10194.41
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612140118.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6692871"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612150140.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6694704"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612160146.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6695090"
+   },
+   {
+    "name": {
+     "zh": "中央社（聯合新聞網轉載）",
+     "en": "CNA via UDN"
+    },
+    "url": "https://udn.com/news/story/7251/9946311"
+   },
+   {
+    "name": {
+     "zh": "中央社（經濟日報轉載）",
+     "en": "CNA via Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/123398/9947515"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612180145.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6698439"
+   }
+  ]
+ }
+}

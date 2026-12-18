@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-18",
+ "latest": "2026-12-19",
  "days": [
+  {
+   "date": "2026-12-19",
+   "summary": {
+    "zh": "川普會李在明揚言撤軍；美股連3漲",
+    "en": "Trump warns Lee of troop exit; US stocks up 3rd day"
+   }
+  },
   {
    "date": "2026-12-18",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "塞爾維亞炸藥廠爆炸11死；央行升息預期升溫",
     "en": "Serbian plant blast kills 11; Taiwan rate-hike bets rise"
-   }
-  },
-  {
-   "date": "2026-12-12",
-   "summary": {
-    "zh": "川普稱俄烏同意假期停火；台股週挫逾一成",
-    "en": "Trump says holiday truces agreed; TAIEX down 10% on week"
    }
   }
  ]
