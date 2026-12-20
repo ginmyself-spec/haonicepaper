@@ -1,0 +1,676 @@
+{
+ "date": "2026-12-20",
+ "updated": "2026-12-20T08:12:05+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "伊朗稱荷莫茲4油輪起火；美指俄策動塞國爆炸",
+  "en": "Iran: 4 tankers ablaze in Hormuz; US links Russia to Serbia blast"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "伊朗稱荷莫茲4油輪起火　海峽暫停通行",
+    "en": "Iran says 4 tankers ablaze in Hormuz; strait shut"
+   },
+   "body": {
+    "zh": "伊朗革命衛隊海軍 19 日表示，荷莫茲海峽及其以東海域共有 4 艘油輪發生爆炸起火，其中 2 艘據稱觸雷，另 2 艘在進行船對船原油轉運時爆炸；伊朗官方媒體播出油輪燃燒畫面，路透表示無法立即證實。伊朗荷姆茲甘省當局同日以強風等惡劣天候為由，宣布海峽暫停所有船舶通行至 20 日上午。法新社先前檢視多份事故報告後指出，近期船隻受損較可能來自無人機與飛彈，而非水雷；國際原油期貨將於台北時間 21 日清晨恢復交易。",
+    "en": "Iran's Revolutionary Guards navy said on December 19 that four tankers caught fire after explosions in and east of the Strait of Hormuz, two of them reportedly after hitting mines and two during ship-to-ship crude transfers; Iranian state media aired footage of burning tankers, and Reuters said it could not immediately verify the claims. Authorities in Iran's Hormozgan province the same day suspended all shipping through the strait until the morning of December 20, citing strong winds and bad weather. An earlier AFP review of incident reports found that recent damage to ships points to drones and missiles rather than mines; oil futures resume trading early on December 21, Taipei time."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "愛爾蘭時報（路透）",
+      "en": "The Irish Times (Reuters)"
+     },
+     "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/"
+    },
+    {
+     "name": {
+      "zh": "黎明報即時更新",
+      "en": "Dawn live updates"
+     },
+     "url": "https://www.dawn.com/live/iran-israel-war"
+    },
+    {
+     "name": {
+      "zh": "Stock Circle",
+      "en": "Stock Circle"
+     },
+     "url": "https://stockcircle.com/feed/iran-reports-four-oil-tankers-on-fire-in-the-strait-of-hormuz-putting-90-oil-86472948"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "紐時：美情報指俄軍情局策動塞國爆炸",
+    "en": "NYT: US intel ties Russia's GRU to Serbia blast"
+   },
+   "body": {
+    "zh": "《紐約時報》19 日（美東時間）引述美國官員與一名盟國情報官員報導，美國情報評估俄羅斯軍事情報總局（GRU）是塞爾維亞炸藥廠 Prva Iskra 大爆炸的幕後主使，這起爆炸已造成至少 14 人死亡、逾 1,700 人受傷。報導指出，這座歐洲大型 TNT 生產廠曾低調透過歐洲中間商將武器輸往烏克蘭。塞爾維亞當局尚未公開說明爆炸原因，但官員未排除人為破壞；報導未提及俄方回應。",
+    "en": "The New York Times reported on December 19 (US Eastern time), citing US officials and an allied intelligence officer, that US intelligence has assessed Russia's GRU military intelligence agency was behind the huge explosion at Serbia's Prva Iskra explosives plant, which killed at least 14 people and injured more than 1,700. The report said the plant, one of Europe's large TNT producers, had quietly shipped weapons to Ukraine through European intermediaries. Serbian authorities have not publicly explained the cause, though officials have not ruled out sabotage; the report cited no Russian response."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612200003.aspx"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/6809/9950942"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "黑海3商船遭無人機攻擊　羅馬尼亞指俄",
+    "en": "Drones hit 3 ships in Black Sea; Romania blames Russia"
+   },
+   "body": {
+    "zh": "3 艘商船 19 日在黑海羅馬尼亞海域附近遭無人機攻擊，其中 2 艘位於羅國領海內，火勢已撲滅、船員平安，另一艘在領海外約 1 浬處遇襲，船長失蹤、1 名船員受傷。羅馬尼亞總統丹恩聽取安全簡報後表示，依無人機飛行路徑與殘骸鑑識，這些無人機無疑來自俄羅斯、由克里米亞半島發射，並稱這是莫斯科對歐洲混合戰的一部分。歐洲理事會主席柯斯塔譴責攻擊嚴重威脅黑海航行安全；自 10 月以來羅馬尼亞與保加利亞外海已有 18 艘船遇襲，報導未提及俄方回應。",
+    "en": "Three merchant ships were hit by drones in or near Romania's sector of the Black Sea on December 19; fires on the two inside Romanian territorial waters were put out and their crews were safe, while on the third, struck about one nautical mile outside, the captain was missing and one crew member was injured. Romanian President Nicusor Dan said after a security briefing that flight paths and debris forensics showed the drones were unquestionably Russian and launched from Crimea, calling it part of Moscow's hybrid war on Europe. European Council President Antonio Costa condemned the attacks as a serious threat to navigation in the Black Sea; 18 ships have been attacked off Romania and Bulgaria since October, and the report cited no Russian response."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612200002.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "古巴總統：不願與美開戰　警告入侵者",
+    "en": "Cuba's leader says he wants no war with US"
+   },
+   "body": {
+    "zh": "古巴總統狄亞士－卡奈 19 日在國會會期最後一天表示，古巴不希望與美國爆發軍事衝突，但任何攻擊古巴的人都將面臨「人間煉獄」，古巴仍願以認真對話化解部分歧見，並已強化防務。美國總統川普同日在佛州表示，古巴兩年內會有「非常重大且正面」的發展，被問到古巴領導層是否會被推翻時稱可能更快。美國有線電視新聞網（CNN）引述消息人士報導，國防部長赫格塞斯的幕僚長本週曾主持會議，討論對古巴採取軍事行動的可能選項。",
+    "en": "Cuban President Miguel Diaz-Canel told the National Assembly on the last day of its session on December 19 that Cuba does not want a military conflict with the United States, but that anyone who attacks the island would face a \"living hell\"; he said Cuba still seeks serious dialogue to settle some differences and has strengthened its defenses. US President Donald Trump said in Florida the same day that Cuba would see \"very significant and positive\" developments within two years, and when asked about the leadership being toppled said it could happen sooner. CNN, citing sources, reported that Defense Secretary Pete Hegseth's chief of staff chaired a meeting this week on possible military options against Cuba."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612200005.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "川普延長中國介選調查　稱獲敏感文件",
+    "en": "Trump extends China election probe, cites documents"
+   },
+   "body": {
+    "zh": "美國總統川普 19 日（美東時間）在社群平台「真實社群」發文表示，白宮調查中國是否介入 2020 年美國大選的專案小組，將持續運作到 2027 年 1 月 28 日。他說，小組最近找到一些極為敏感、必須公諸於世的文件，但並未說明文件內容。",
+    "en": "US President Donald Trump said in a Truth Social post on December 19 (US Eastern time) that the White House task force investigating whether China interfered in the 2020 US election will keep operating until January 28, 2027. He said the group had recently found extremely sensitive documents that must be made public, but gave no details about what they contain."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612200006.aspx"
+    },
+    {
+     "name": {
+      "zh": "自由時報",
+      "en": "Liberty Times"
+     },
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5678201"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "烏軍前總司令查盧日尼　請辭駐英大使",
+    "en": "Ukraine's ex-army chief Zaluzhnyi quits UK post"
+   },
+   "body": {
+    "zh": "一名烏克蘭資深官員 19 日表示，前烏軍總司令查盧日尼已辭去駐英國大使一職，確切日期與原因未公布。查盧日尼在 2022 年俄羅斯全面入侵初期領軍擋下俄軍進逼基輔，在國內享有高人氣；2023 年反攻失利後，他據報歸咎總統澤倫斯基投入資源不足。兩人出現分歧後，他在 2024 年遭撤換，隨後轉任駐英大使。",
+    "en": "A senior Ukrainian official said on December 19 that former armed forces commander-in-chief Valeriy Zaluzhnyi has resigned as ambassador to the United Kingdom, without giving the exact date or reason. Zaluzhnyi led the forces that halted Russia's initial push on Kyiv after the 2022 full-scale invasion, earning wide popularity at home; after the 2023 counteroffensive failed, he reportedly blamed President Volodymyr Zelensky for committing too few resources. He was removed in 2024 following their disagreements and then appointed ambassador to Britain."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612190130.aspx"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "中國續對美韓歐橡膠課反傾銷稅　今生效",
+    "en": "China extends EPDM anti-dumping duties from today"
+   },
+   "body": {
+    "zh": "中國商務部 19 日公告，對原產於美國、南韓和歐盟的進口三元乙丙橡膠（EPDM）繼續課徵反傾銷稅，自 20 日起實施，為期 5 年。商務部表示，期終複審認定若終止措施，傾銷及對中國產業的損害可能繼續或再度發生，決定由國務院關稅稅則委員會依其建議作出。這項措施最早於 2020 年 12 月 20 日生效，EPDM 廣泛用於汽車、建築、電線電纜與交通運輸等領域。",
+    "en": "China's Commerce Ministry announced on December 19 that it will keep anti-dumping duties on ethylene-propylene-diene monomer (EPDM) rubber imported from the United States, South Korea and the European Union for another five years, starting December 20. The ministry said an expiry review found that ending the measures could lead to continued or renewed dumping and injury to China's industry, and the State Council Tariff Commission made the decision on its recommendation. The duties first took effect on December 20, 2020; EPDM is widely used in cars, construction, wire and cable, and transportation."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "新華網",
+      "en": "Xinhua"
+     },
+     "url": "https://www.news.cn/fortune/20261219/497a56e69336464ca8810db0a09c2767/c.html"
+    },
+    {
+     "name": {
+      "zh": "中國商務部",
+      "en": "China Ministry of Commerce"
+     },
+     "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_b5970796634446bfae47dabca3c466dd.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美黑名單列10台企　智邦澄清非列管實體",
+    "en": "US list names 10 Taiwan firms; Accton says it isn't one"
+   },
+   "body": {
+    "zh": "美國商務部 18 日（華府時間）新增的 47 個出口管制實體中，包括 10 家台灣企業與 2 名個人，其中華運國際物流的別名欄位列出智邦科技的英文名稱。智邦 19 日晚間發布重大訊息表示，公司並非列管實體，與華運無股權或控制關係，雙方往來僅限倉庫租賃與報關運輸，已暫停相關業務，並將聘請美國出口管制律師向工業暨安全局申請更正。同樣入列的德晉科技則表示，事件源於一名已於 7 月解僱的前員工個人行為，將委請國際律師尋求除名。",
+    "en": "Among the 47 entities the US Commerce Department added to its export-control list on December 18 (Washington time) are 10 Taiwanese companies and two individuals, and the alias field for Fortune Global Logistics lists the English name of networking-equipment maker Accton Technology. In a filing on the evening of December 19, Accton said it is not a listed entity and has no equity or control ties to Fortune Global, that their dealings were limited to a warehouse lease and customs and transport services, which it has suspended, and that it will hire US export-control counsel to ask the Bureau of Industry and Security for a correction. Skardin Industrial, also listed, said the matter stemmed from the personal conduct of a former employee dismissed in July and that it will seek removal with international lawyers."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612190163.aspx"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5607/9950936"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "輝達要求雲端商　查核「客戶的客戶」",
+    "en": "Nvidia tells cloud firms to vet customers' customers"
+   },
+   "body": {
+    "zh": "工商時報 19 日引述外媒取得的文件報導，輝達已要求新興 AI 雲端算力業者強化客戶審查，須查核「客戶的客戶」、依要求提供紀錄，並直接向輝達通報已知或疑似違反出口管制的情形。兩名知情人士表示，新規定可能使部分晶片出貨延遲；新加坡一家晶片經銷商指出，伺服器機櫃交期已由約 8 個月拉長到 12 個月。執行長黃仁勳本月 3 日在參院作證時曾表示，要追蹤供應鏈多層之外的終端用戶幾乎不可能。",
+    "en": "Commercial Times reported on December 19, citing documents seen by foreign media, that Nvidia has told emerging AI cloud-computing providers to tighten customer checks, vetting their customers' customers, supplying records on request and reporting known or suspected export-control violations directly to Nvidia. Two people familiar with the matter said the new requirement could delay some chip shipments, and a Singapore chip distributor said lead times for server racks have stretched from about eight months to 12. CEO Jensen Huang told a Senate hearing on December 3 that tracking end users several layers down the supply chain is nearly impossible."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "工商時報",
+      "en": "Commercial Times"
+     },
+     "url": "https://www.ctee.com.tw/news/20261219700260-430704"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5607/9950936"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "中油21日起油價凍漲　累計吸收383億",
+    "en": "CPC freezes fuel prices again; absorbed NT$38.3bn"
+   },
+   "body": {
+    "zh": "台灣中油 19 日宣布，21 日至 27 日汽柴油價格不調整，92、95、98 無鉛汽油每公升分別為 31.2、32.7、34.7 元，超級柴油 29.9 元，累計第 32 度凍漲。中油指出，中東油輪遇襲事件增加，市場憂心供應中斷，油價波動劇烈；本週汽油、柴油每公升分別吸收 4.5 元與 4.2 元，2 月 28 日至 12 月 20 日累計吸收約 383.2 億元。伊朗 19 日另以天候為由宣布荷莫茲海峽暫停通行，國際原油期貨將於台北時間 21 日清晨恢復交易。",
+    "en": "Taiwan's CPC Corp. said on December 19 that gasoline and diesel prices will stay unchanged from December 21 to 27, at NT$31.2, NT$32.7 and NT$34.7 per liter for 92, 95 and 98 unleaded and NT$29.9 for super diesel, its 32nd price freeze in all. CPC cited more attacks on tankers in the Middle East, market fears of supply disruption and volatile oil prices; it is absorbing NT$4.5 per liter on gasoline and NT$4.2 on diesel this week, bringing the total absorbed from February 28 to December 20 to about NT$38.32 billion. Iran separately suspended traffic through the Strait of Hormuz on December 19, citing weather, and oil futures resume trading early on December 21, Taipei time."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612190152.aspx"
+    },
+    {
+     "name": {
+      "zh": "Stock Circle",
+      "en": "Stock Circle"
+     },
+     "url": "https://stockcircle.com/feed/iran-reports-four-oil-tankers-on-fire-in-the-strait-of-hormuz-putting-90-oil-86472948"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "路透：美司法部曾欲約談商務次長",
+    "en": "Reuters: DOJ sought to question Commerce official"
+   },
+   "body": {
+    "zh": "路透 18 日（美東時間）引述兩名知情人士報導，負責出口管制的美國商務部次長凱斯勒曾要求取得一宗輝達晶片涉嫌走私至中國案件的資訊，司法部數月前試圖就此約談他，但他當時拒絕回答。一名政府官員表示雙方後來已透過正式管道會面；凱斯勒未回應置評，商務部發言人則表示兩部會密切合作、經常互相諮詢。眾院外委會與中共問題特別委員會已各兩度要求凱斯勒作證，民主黨下月掌控國會後預料將再提出要求。",
+    "en": "Reuters reported on December 18 (US Eastern time), citing two people familiar with the matter, that Jeffrey Kessler, the Commerce Department under secretary overseeing export controls, had sought information about a case involving Nvidia chips allegedly smuggled to China, and that the Justice Department tried months ago to interview him about it but he declined to answer at the time. A government official said the two sides later met through formal channels; Kessler did not respond to a request for comment, while a Commerce spokesperson said the departments cooperate closely and consult often. The House Foreign Affairs Committee and the Select Committee on the CCP have each asked Kessler twice to testify, and Democrats are expected to ask again when they take control of Congress next month."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "鉅亨網（路透）",
+      "en": "Anue (Reuters)"
+     },
+     "url": "https://news.cnyes.com/news/id/6698743"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-18",
+   "close": 38437.38,
+   "change": 170.15,
+   "pct": 0.44,
+   "open": 39030.44,
+   "high": 39409.04,
+   "low": 38131.29,
+   "prev": 38267.23,
+   "turnover": {
+    "zh": "1 兆 211.88 億元",
+    "en": "NT$1.02 trillion"
+   },
+   "headline": {
+    "zh": "台股漲170點　盤中衝破39000點後回吐",
+    "en": "TAIEX up 170 after giving back a run past 39,000"
+   },
+   "body": {
+    "zh": "加權指數 18 日在美股費半前一日大漲帶動下，以 39,030.44 點開出，盤中最高 39,409.04 點、一度上漲逾 1,141 點，但隨後獲利了結賣壓湧現，最低回到 38,131.29 點，終場上漲 170.15 點（0.44%）收 38,437.38 點，週線上漲約 1,622 點。成交值達 1 兆 211.88 億元，上漲 613 家、下跌 416 家、平盤 84 家。台積電上漲 35 元（1.67%）收 2,125 元；美光財測未獲市場青睞拖累記憶體與 PCB 族群，華邦電跌停，南亞科、聯茂跌近 9%，機器人與工業電腦股則多檔漲停；央行房市管制鬆綁當天生效，營建類股漲 2.5%、居各類股之冠。櫃買指數下跌 3.46 點（1.14%）收 300.16 點。",
+    "en": "Lifted by the SOX's surge the previous day, the TAIEX opened at 39,030.44 on December 18 and climbed as high as 39,409.04, up more than 1,141 points, before profit-taking dragged it as low as 38,131.29; it closed up 170.15 points (0.44%) at 38,437.38, for a weekly gain of about 1,622 points. Turnover reached NT$1.02 trillion, with 613 stocks up, 416 down and 84 unchanged. TSMC rose NT$35 (1.67%) to NT$2,125, while Micron's guidance weighed on memory and PCB names, with Winbond limit-down and Nanya Technology and ITEQ down nearly 9%, as several robotics and industrial-PC stocks hit limit-up; construction stocks led all sectors with a 2.5% gain as the central bank's easing of property-lending curbs took effect. The TPEx index fell 3.46 points (1.14%) to 300.16."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": 207.71
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": -20.51
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": 17.81
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": 205.02,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資買超 207.71 億元，投信賣超 20.51 億元，自營商買超 17.81 億元（自行買賣買超 29.38 億元、避險賣超 11.57 億元），三大法人合計買超 205.02 億元（依證交所元為單位之數字加總；部分報導四捨五入為 205.01 億元）。",
+    "en": "Foreign investors bought a net NT$20.77 billion, investment trusts sold NT$2.05 billion and dealers bought NT$1.78 billion (proprietary trading +NT$2.94 billion, hedging -NT$1.16 billion), for a combined net purchase of NT$20.50 billion (summed from the exchange's figures in NT dollars; some reports round the total to NT$205.01 hundred million)."
+   },
+   "otc": {
+    "close": 300.16,
+    "change": -3.46,
+    "pct": -1.14
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612180145.aspx"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 奇摩新聞（新頭殼）",
+      "en": "Yahoo News Taiwan (Newtalk)"
+     },
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1-%E9%96%8B%E9%AB%98%E8%B5%B0%E4%BD%8E-%E6%88%90%E4%BA%A4%E7%A0%B4%E5%85%86-%E5%A4%96%E8%B3%87%E5%9B%9E%E9%A0%AD%E8%B2%B7207%E5%84%84-3%E6%97%8F%E7%BE%A4%E6%8E%80%E6%BC%B2%E5%81%9C%E6%BD%AE-073102307.html"
+    },
+    {
+     "name": {
+      "zh": "方格子（金秘書財經整理）",
+      "en": "Vocus"
+     },
+     "url": "https://vocus.cc/article/6b24e6d3fd8978000140f2b9"
+    },
+    {
+     "name": {
+      "zh": "中央社（華視新聞網轉載）",
+      "en": "CNA via CTS"
+     },
+     "url": "https://news.cts.com.tw/cna/money/202612/202612183113420.html"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-18",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 49574.63,
+     "change": 600.84,
+     "pct": 1.23
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7301.33,
+     "change": 104.73,
+     "pct": 1.46
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 24888.18,
+     "change": 468.0,
+     "pct": 1.92
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 10194.41,
+     "change": 14.38,
+     "pct": 0.14
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 355.06,
+     "change": -2.01,
+     "pct": -0.56
+    }
+   ],
+   "headline": {
+    "zh": "美股連3漲　那指單週漲5.5%",
+    "en": "US stocks rise for third day; Nasdaq up 5.5% on week"
+   },
+   "body": {
+    "zh": "美股 18 日由大型科技股帶動，四大指數連 3 日收紅。道瓊上漲 600.84 點（1.23%）收 49,574.63 點，標普 500 上漲 104.73 點（1.46%）收 7,301.33 點，那斯達克上漲 468 點（1.92%）收 24,888.18 點；全週道瓊漲 1.19%、標普漲 3.33%、那指漲 5.51%。費城半導體指數僅小漲 14.38 點（0.14%）收 10,194.41 點，輝達漲 2.5%，美光雖營收獲利創紀錄但財測僅略優於預期，重挫 6.22%，台積電 ADR 下跌 0.56% 收 355.06 美元。Anthropic 在 21 日美股開盤前納入那斯達克 100 指數前大漲 12.78%；當天適逢年度最後一次四巫日，10 年期美債殖利率收在約 4.97%。",
+    "en": "US stocks rose for a third straight day on December 18, led by big tech. The Dow gained 600.84 points (1.23%) to 49,574.63, the S&P 500 rose 104.73 points (1.46%) to 7,301.33 and the Nasdaq added 468 points (1.92%) to 24,888.18; for the week the Dow rose 1.19%, the S&P 500 3.33% and the Nasdaq 5.51%. The SOX edged up 14.38 points (0.14%) to 10,194.41, as Nvidia rose 2.5% while Micron slumped 6.22% despite record results because its guidance was only slightly above expectations, and the TSMC ADR slipped 0.56% to US$355.06. Anthropic jumped 12.78% ahead of joining the Nasdaq-100 before the US open on December 21; the session was the year's last quadruple-witching day, and the 10-year Treasury yield ended at about 4.97%."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "工商時報",
+      "en": "Commercial Times"
+     },
+     "url": "https://www.ctee.com.tw/news/20261219700247-430702"
+    },
+    {
+     "name": {
+      "zh": "The Company Chronicle",
+      "en": "The Company Chronicle"
+     },
+     "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 股市",
+      "en": "Yahoo Finance Taiwan"
+     },
+     "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr18%E6%97%A5%E4%B8%8B%E8%B7%8C2-01%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%850-56-%E6%8A%98%E5%8F%B0%E8%82%A12350-85%E5%85%83-002613629.html"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/20（日）",
+     "en": "Dec 20 (Sun)"
+    },
+    "text": {
+     "zh": "週末台股、美股休市；伊朗宣布荷莫茲海峽因天候暫停通行至 20 日上午（當地時間）",
+     "en": "Taiwan and US stock markets closed; Iran has suspended Hormuz shipping until the morning of Dec 20 (local time), citing weather"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/21（一）07:00",
+     "en": "Dec 21 (Mon) 07:00"
+    },
+    "text": {
+     "zh": "國際原油期貨恢復交易（美東時間 20 日晚間 6 時）；Anthropic 於美股開盤前納入那斯達克 100 指數",
+     "en": "Oil futures resume trading (6 p.m. US Eastern on Dec 20); Anthropic joins the Nasdaq-100 before the US open"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/22（二，美東時間）",
+     "en": "Dec 22 (Tue, US Eastern)"
+    },
+    "text": {
+     "zh": "川普與以色列總理艾森科特在海湖莊園會談，議題包括伊朗、加薩、黎巴嫩與敘利亞",
+     "en": "Trump meets Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago to discuss Iran, Gaza, Lebanon and Syria"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/23（三）",
+     "en": "Dec 23 (Wed)"
+    },
+    "text": {
+     "zh": "美國公布 PCE 物價指數",
+     "en": "US PCE price index release"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "Stock Circle",
+     "en": "Stock Circle"
+    },
+    "url": "https://stockcircle.com/feed/iran-reports-four-oil-tankers-on-fire-in-the-strait-of-hormuz-putting-90-oil-86472948"
+   },
+   {
+    "name": {
+     "zh": "工商時報",
+     "en": "Commercial Times"
+    },
+    "url": "https://www.ctee.com.tw/news/20261219700247-430702"
+   },
+   {
+    "name": {
+     "zh": "黎明報即時更新",
+     "en": "Dawn live updates"
+    },
+    "url": "https://www.dawn.com/live/iran-israel-war"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/5607/9950936"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-14",
+     37028.17
+    ],
+    [
+     "2026-12-15",
+     36102.06
+    ],
+    [
+     "2026-12-16",
+     36866.52
+    ],
+    [
+     "2026-12-17",
+     38267.23
+    ],
+    [
+     "2026-12-18",
+     38437.38
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-14",
+     23308.75
+    ],
+    [
+     "2026-12-15",
+     23106.43
+    ],
+    [
+     "2026-12-16",
+     23448.5
+    ],
+    [
+     "2026-12-17",
+     24420.18
+    ],
+    [
+     "2026-12-18",
+     24888.18
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-14",
+     8886.08
+    ],
+    [
+     "2026-12-15",
+     8840.19
+    ],
+    [
+     "2026-12-16",
+     9369.93
+    ],
+    [
+     "2026-12-17",
+     10180.03
+    ],
+    [
+     "2026-12-18",
+     10194.41
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612140118.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6692871"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612150140.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6694704"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612160146.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6695090"
+   },
+   {
+    "name": {
+     "zh": "中央社（聯合新聞網轉載）",
+     "en": "CNA via UDN"
+    },
+    "url": "https://udn.com/news/story/7251/9946311"
+   },
+   {
+    "name": {
+     "zh": "中央社（經濟日報轉載）",
+     "en": "CNA via Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/123398/9947515"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612180145.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6698439"
+   }
+  ]
+ }
+}

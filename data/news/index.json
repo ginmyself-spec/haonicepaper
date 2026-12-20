@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-19",
+ "latest": "2026-12-20",
  "days": [
+  {
+   "date": "2026-12-20",
+   "summary": {
+    "zh": "伊朗稱荷莫茲4油輪起火；美指俄策動塞國爆炸",
+    "en": "Iran: 4 tankers ablaze in Hormuz; US links Russia to Serbia blast"
+   }
+  },
   {
    "date": "2026-12-19",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "G20峰會今登場；伊朗稱油輪觸雷美方否認",
     "en": "G20 summit opens; US denies Iran mine claims"
-   }
-  },
-  {
-   "date": "2026-12-13",
-   "summary": {
-    "zh": "塞爾維亞炸藥廠爆炸11死；央行升息預期升溫",
-    "en": "Serbian plant blast kills 11; Taiwan rate-hike bets rise"
    }
   }
  ]
