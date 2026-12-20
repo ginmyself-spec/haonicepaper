@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-20",
+ "latest": "2026-12-21",
  "days": [
+  {
+   "date": "2026-12-21",
+   "summary": {
+    "zh": "美參院擋國防法65年首見；晶片管制案闖關",
+    "en": "Senate stalls defense bill; chip curbs advance"
+   }
+  },
   {
    "date": "2026-12-20",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "G20開幕習近平批保護主義；費半重挫3%",
     "en": "G20 opens as Xi slams protectionism; SOX sinks 3%"
-   }
-  },
-  {
-   "date": "2026-12-14",
-   "summary": {
-    "zh": "G20峰會今登場；伊朗稱油輪觸雷美方否認",
-    "en": "G20 summit opens; US denies Iran mine claims"
    }
   }
  ]

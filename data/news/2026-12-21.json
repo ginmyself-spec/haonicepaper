@@ -1,0 +1,664 @@
+{
+ "date": "2026-12-21",
+ "updated": "2026-12-21T07:51:23+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "美參院擋國防法65年首見；晶片管制案闖關",
+  "en": "Senate stalls defense bill; chip curbs advance"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "美參院擋國防授權法　恐65年來首度難產",
+    "en": "Senate blocks defense bill, risking first miss in 65 years"
+   },
+   "body": {
+    "zh": "美國參議院 20 日（美東時間）就約 1.15 兆美元的下年度《國防授權法案》進行程序表決，結果 56 票贊成、42 票反對，未達推進所需的 60 票門檻。爭議焦點在於民主黨要求附加限制伊朗戰爭經費的條款，白宮則揚言若納入相關限制將予否決；該法案自 1961 年起每年皆獲通過。參議員已於當天提早離開華府，眾院本月也已三度未能通過；民主黨將於明年 1 月 3 日接掌國會兩院，有議員提出 1 月改推精簡版法案。",
+    "en": "The US Senate on December 20 (US Eastern time) voted 56-42 on a procedural motion for the roughly US$1.15 trillion National Defense Authorization Act, falling short of the 60 votes needed to advance it. The dispute centred on Democrats' push to attach limits on funding for the Iran war, while the White House threatened a veto if such limits were included; the bill has passed every year since 1961. Senators left Washington early the same day, and the House has also failed to pass it three times this month; with Democrats taking control of both chambers on January 3, some lawmakers have floated a slimmed-down bill in January."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612200157.aspx"
+    },
+    {
+     "name": {
+      "zh": "華盛頓太陽報",
+      "en": "The Washington Sun"
+     },
+     "url": "https://www.washingtonsun.com/congress/senate-defense-bill-fails-iran-war"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "巴斯拉港油輪遭無人機擊中　伊朗稱2輪觸雷",
+    "en": "Drone hits tanker at Basra; Iran says 2 ships hit mines"
+   },
+   "body": {
+    "zh": "伊拉克軍方 20 日表示，一架不明無人機在巴斯拉港船對船轉運區擊中馬紹爾群島籍油輪 SHT2 的煙囪，殘骸波及鄰近的巴拿馬籍油輪，兩船均無人員傷亡；巴斯拉石油公司消息人士說，原油泵送已暫停以清理裝載區。同日，伊朗革命衛隊海軍稱 2 艘「違規」油輪在荷莫茲海峽一帶觸雷起火，但未公布船名與損害情形，相關說法無法獨立證實。法新社先前檢視約 200 起船隻遇襲事件，並未發現觸雷案例，專家認為損傷較符合無人機與飛彈攻擊。",
+    "en": "Iraq's military said on December 20 that an unidentified drone struck the funnel of the Marshall Islands-flagged tanker SHT2 in the ship-to-ship transfer area at Basra's ports, with debris falling on a nearby Panama-flagged tanker and no casualties on either; a Basra Oil Company source said crude pumping was halted to clear the loading area. The same day, Iran's Revolutionary Guards navy said two 'violating' tankers caught fire after hitting mines around the Strait of Hormuz, without naming the ships or describing damage, and the claim could not be independently verified. An earlier AFP review of about 200 attacks on ships found no case of a mine strike, and experts said the damage fits drone and missile attacks better."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "歐洲新聞台",
+      "en": "Euronews"
+     },
+     "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+    },
+    {
+     "name": {
+      "zh": "GMA 新聞（路透）",
+      "en": "GMA News (Reuters)"
+     },
+     "url": "https://www.gmanetwork.com/news/topstories/world/1013237/two-oil-tankers-struck-by-drone-at-iraq-s-basra-ports-say-sources/story/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "俄襲札波羅熱4死65傷　克里米亞橋再停駛",
+    "en": "Russian strikes kill 4 in Zaporizhzhia; Crimea bridge shut again"
+   },
+   "body": {
+    "zh": "烏克蘭總統澤倫斯基 20 日表示，俄羅斯前一夜攻擊烏國 7 個州的目標，札波羅熱地區造成 4 人死亡、65 人受傷，並波及鐵路、通訊與變電設施，逾 4 萬戶停電。同日，俄方派駐克里米亞官員阿克肖諾夫說，烏克蘭以超過 200 架無人機與飛彈攻擊克里米亞大橋，交通暫停，這是三天內第二度遇襲；俄方稱夜間擊落 488 架烏軍無人機。俄烏先前在美國斡旋下同意於 12 月 24 至 26 日及明年 1 月 6 至 8 日實施停火。",
+    "en": "Ukrainian President Volodymyr Zelensky said on December 20 that Russia struck targets in seven regions overnight, killing four people and wounding 65 in the Zaporizhzhia area, hitting rail, communications and substation facilities and leaving more than 40,000 households without power. The same day, Sergei Aksyonov, Russia's appointed official in Crimea, said Ukraine attacked the Crimean Bridge with more than 200 drones and missiles and that traffic was suspended, the second attack in three days; Russia said it downed 488 Ukrainian drones overnight. After US-mediated talks, the two sides earlier agreed to ceasefires on December 24-26 and January 6-8."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "半島電視台",
+      "en": "Al Jazeera"
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+    },
+    {
+     "name": {
+      "zh": "風傳媒（美聯社）",
+      "en": "Storm Media (AP)"
+     },
+     "url": "https://www.storm.mg/article/11192749"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "挺納坦雅胡示威爆衝突　以總理：絕不屈服",
+    "en": "Pro-Netanyahu rally turns violent; Eisenkot vows not to yield"
+   },
+   "body": {
+    "zh": "以色列右派支持者 19 日在特拉維夫舉行艾森科特 10 日就任總理以來最大規模的反政府示威，群眾封堵主要公路、投擲石塊並縱火，警方表示 43 名員警受傷、45 人被捕。總理艾森科特 20 日在內閣會議上譴責暴力，強調政府不會向暴力屈服；前總理納坦雅胡則透過視訊向示威者喊話，稱新政府建立在謊言之上，呼籲持續抗爭直到政府下台。公安部長戈蘭在社群平台指責納坦雅胡煽動仇恨。",
+    "en": "Right-wing supporters held the largest anti-government protest in Tel Aviv on December 19 since Gadi Eisenkot became prime minister on December 10, blocking a major highway, throwing stones and setting fires; police said 43 officers were injured and 45 people arrested. Eisenkot condemned the violence at a cabinet meeting on December 20, saying the government will not give in to violence, while former prime minister Benjamin Netanyahu, addressing the rally by video, called the new government one built on lies and urged supporters to keep protesting until it falls. Public Security Minister Yair Golan accused Netanyahu on social media of fuelling hatred."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由時報",
+      "en": "Liberty Times"
+     },
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5678642"
+    },
+    {
+     "name": {
+      "zh": "LBC",
+      "en": "LBC"
+     },
+     "url": "https://www.lbc.co.uk/article/dozens-arrested-israel-protests-5Hjdphz_2/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "約旦處決教堂槍擊案3兇手　10月釀9死",
+    "en": "Jordan executes 3 over October church attack"
+   },
+   "body": {
+    "zh": "約旦 20 日清晨在斯瓦卡矯正中心處決 3 名男子，他們因 10 月 23 日在卡拉克省一座希臘正教教堂喪禮期間開槍掃射，被法院以恐怖攻擊與謀殺等罪判處死刑，該案造成至少 9 人死亡、數十人受傷。據報 3 人為兄弟及姻親關係，最高法院已於 11 月 29 日維持死刑判決，罹難者家屬獲准見證行刑。約旦在案發數日後曾空襲敘利亞南部據稱與兇手有關的激進分子據點，事後承認造成平民死亡。",
+    "en": "Jordan executed three men before dawn on December 20 at the Swaqa correctional centre after courts sentenced them to death for terrorism and murder over an October 23 shooting during a funeral at a Greek Orthodox church in Karak governorate, which killed at least nine people and wounded dozens. The three were reportedly brothers and a brother-in-law; the Court of Cassation upheld their sentences on November 29, and victims' relatives were allowed to witness the executions. Days after the attack, Jordan struck militant hideouts in southern Syria said to be linked to the gunmen, later acknowledging that civilians were killed."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由時報",
+      "en": "Liberty Times"
+     },
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5678531"
+    },
+    {
+     "name": {
+      "zh": "希臘記者網",
+      "en": "Greek Reporter"
+     },
+     "url": "https://greekreporter.com/2026/12/20/jordan-greek-orthodox-church-attack-executions/"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "美參院一致通過晶片管制包　眾院今表決",
+    "en": "Senate passes chip export curbs; House votes today"
+   },
+   "body": {
+    "zh": "美國參議院 20 日凌晨（美東時間）以無異議方式通過一套 AI 晶片出口管制法案，整合《AI 監督法》、《晶片安全法》與《MATCH 法》等，內容包括禁止向中國、伊朗等對手國出口最先進 AI 晶片、要求出口晶片具備位置驗證功能，以及限制半導體設備銷往對手國企業並要求盟國比照。眾院預定 21 日以需三分之二多數的快速程序表決，若通過將送交川普簽署。這波立法源於輝達受管制晶片流入中國的爭議；荷蘭政府則因可能進一步限制艾司摩爾對中銷售而反對《MATCH 法》。",
+    "en": "The US Senate passed a package of AI chip export-control bills by unanimous consent early on December 20 (US Eastern time), combining the AI Overwatch Act, the Chip Security Act and the MATCH Act; it would bar exports of the most advanced AI chips to adversaries such as China and Iran, require location verification on exported chips, and restrict sales of chipmaking tools to companies in adversary countries while pressing allies to match the curbs. The House is scheduled to vote on December 21 under a fast-track procedure requiring a two-thirds majority, after which the bills would go to President Trump. The push follows controversy over restricted Nvidia chips reaching China; the Dutch government opposes the MATCH Act because it could further limit ASML's China sales."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "The Next Web",
+      "en": "The Next Web"
+     },
+     "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    },
+    {
+     "name": {
+      "zh": "investingLive",
+      "en": "investingLive"
+     },
+     "url": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+    },
+    {
+     "name": {
+      "zh": "風傳媒（美聯社）",
+      "en": "Storm Media (AP)"
+     },
+     "url": "https://www.storm.mg/article/11192749"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "財政部啟動全球最低稅修法　約170家受影響",
+    "en": "Taiwan moves to adopt global minimum tax; ~170 firms affected"
+   },
+   "body": {
+    "zh": "經濟日報 21 日報導，財政部將修正《所得基本稅額條例》，新增全球最低稅負制相關規定，預估影響約 170 家跨國企業，可望讓目前在海外繳納的上百億元稅收留在台灣。該制度適用年營收 7.5 億歐元以上的大型集團，若在某國有效稅率低於 15%，其他國家可課徵補充稅；新加坡、香港、越南與馬來西亞均已實施相關機制。財政部預定 22 日再辦產業座談，盼明年上半年凝聚共識，實際上路仍須經立法院審議。",
+    "en": "Taiwan's Ministry of Finance plans to amend the Income Basic Tax Act to add global minimum tax rules, the Economic Daily News reported on December 21, a change expected to affect about 170 multinational companies and potentially keep tens of billions of NT dollars now paid abroad in Taiwan. The regime covers groups with annual revenue of at least €750 million, letting other countries levy a top-up tax where a group's effective rate in a jurisdiction falls below 15%; Singapore, Hong Kong, Vietnam and Malaysia have already adopted such mechanisms. The ministry will hold another industry forum on December 22 and hopes to reach consensus in the first half of next year, with implementation subject to legislative review."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "聯合新聞網（經濟日報）",
+      "en": "UDN (Economic Daily News)"
+     },
+     "url": "https://udn.com/news/story/7243/9952096"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "NAND現貨價兩週跌近26%　台記憶體廠承壓",
+    "en": "NAND spot prices drop nearly 26% in two weeks"
+   },
+   "body": {
+    "zh": "聯合報 20 日引述集邦科技數據報導，512Gb TLC NAND 晶圓現貨價從 11 月底的 12.659 美元跌至 12 月 14 日的 9.375 美元，兩週下跌 25.9%；128Gb MLC NAND 合約價 11 月月減 8%，為 2024 年 12 月以來首度下跌。深圳華強北部分快閃記憶體現貨價已跌回一年多前水準，分析人士指出可能壓縮旺宏、群聯、威剛、創見等台廠的低價庫存利益。群聯執行長表示 AI 與伺服器需求仍強，威剛董事長則認為企業級固態硬碟需求明年第一季後可望回溫。",
+    "en": "Citing TrendForce data, United Daily News reported on December 20 that spot prices for 512Gb TLC NAND wafers fell from US$12.659 at the end of November to US$9.375 on December 14, a 25.9% drop in two weeks, while 128Gb MLC NAND contract prices fell 8% month on month in November, the first decline since December 2024. Some flash-memory spot prices in Shenzhen's Huaqiangbei market have returned to levels of more than a year ago, and analysts said this could erode the low-cost inventory gains of Taiwanese firms such as Macronix, Phison, ADATA and Transcend. Phison's CEO said AI and server demand remains strong, while ADATA's chairman expects enterprise SSD demand to recover after the first quarter of next year."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "Yahoo 奇摩新聞（聯合報）",
+      "en": "Yahoo News Taiwan (United Daily News)"
+     },
+     "url": "https://tw.news.yahoo.com/%E5%BF%AB%E9%96%83%E8%A8%98%E6%86%B6%E9%AB%94%E5%83%B9%E8%B7%B3%E6%B0%B4-%E8%8F%AF%E5%BC%B7%E5%8C%97%E9%83%A8%E5%88%86%E7%8F%BE%E8%B2%A8%E8%B7%8C%E5%9B%9E-%E5%B9%B4%E5%A4%9A%E5%89%8D%E6%B0%B4%E6%BA%96-%E4%B8%8D%E5%88%A9%E5%8F%B0%E5%BB%A0-224242195.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "傳英特爾擴大釋單台積電　採2奈米製程",
+    "en": "Intel said to send more Nova Lake work to TSMC N2P"
+   },
+   "body": {
+    "zh": "經濟日報 21 日報導，市場傳出英特爾因自家產能吃緊，將擴大委託台積電代工，Nova Lake 處理器的運算模組將採台積電 2 奈米家族的 N2P 製程，兩家公司均未回應。外資原先估計英特爾約八到九成 Nova Lake 運算晶粒將自製，但最新傳聞指主流與高階晶粒將交由台積電，入門款仍留在自家 18A-P。業界預估英特爾 2027 至 2028 年仍可望位居台積電前七大客戶。",
+    "en": "Intel is rumoured to be expanding orders at TSMC because of tight in-house capacity, with the compute tiles of its Nova Lake processors to be made on TSMC's N2P process from the 2-nanometre family, the Economic Daily News reported on December 21; neither company commented. Foreign analysts had estimated Intel would make about 80-90% of Nova Lake compute dies in its own fabs, but the latest talk is that mainstream and high-end dies will go to TSMC while entry-level ones stay on Intel's 18A-P. Industry estimates put Intel among TSMC's top seven customers in 2027-2028."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "聯合新聞網（經濟日報）",
+      "en": "UDN (Economic Daily News)"
+     },
+     "url": "https://udn.com/news/story/7240/9952089"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "華郵：白宮防黃仁勳與川普獨處　關係轉淡",
+    "en": "WaPo: White House aides avoid leaving Huang alone with Trump"
+   },
+   "body": {
+    "zh": "《華盛頓郵報》19 日（美東時間）引述兩名知情人士報導，因輝達執行長黃仁勳與涉嫌和中國情報有關的女子黃樂有婚外情、引發國安疑慮，白宮幕僚開始在黃仁勳與川普會面時安排人員在場，但這並非正式政策。報導指國務卿盧比歐曾向川普提交備忘錄示警，川普私下則表示不會讓此事拖累經濟；黃仁勳日前受邀出席海湖莊園的 G20 晚宴但留在加州，報導形容兩人友誼已轉淡。上述說法均來自匿名消息來源。",
+    "en": "The Washington Post reported on December 19 (US Eastern time), citing two people familiar with the matter, that White House aides have begun ensuring a staff member is present when Nvidia CEO Jensen Huang meets President Trump, over national-security concerns about Huang's affair with Alice Huang, a woman suspected of links to Chinese intelligence, though this is not formal policy. The report said Secretary of State Marco Rubio had sent Trump memos warning about her, while Trump privately said he would not let the matter drag down the economy; Huang was invited to a recent G20 dinner at Mar-a-Lago but stayed in California, and the paper described the friendship as having cooled. The claims rest on anonymous sources."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由時報",
+      "en": "Liberty Times"
+     },
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5678641"
+    },
+    {
+     "name": {
+      "zh": "以色列今日報",
+      "en": "Israel Hayom"
+     },
+     "url": "https://www.israelhayom.com/2026/12/20/jensen-huang-trump-inner-circle-liability/"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-18",
+   "close": 38437.38,
+   "change": 170.15,
+   "pct": 0.44,
+   "open": 39030.44,
+   "high": 39409.04,
+   "low": 38131.29,
+   "prev": 38267.23,
+   "turnover": {
+    "zh": "1 兆 211.88 億元",
+    "en": "NT$1.02 trillion"
+   },
+   "headline": {
+    "zh": "台股漲170點　盤中衝破39000點後回吐",
+    "en": "TAIEX up 170 after giving back a run past 39,000"
+   },
+   "body": {
+    "zh": "加權指數 18 日在美股費半前一日大漲帶動下，以 39,030.44 點開出，盤中最高 39,409.04 點、一度上漲逾 1,141 點，但隨後獲利了結賣壓湧現，最低回到 38,131.29 點，終場上漲 170.15 點（0.44%）收 38,437.38 點，週線上漲約 1,622 點。成交值達 1 兆 211.88 億元，上漲 613 家、下跌 416 家、平盤 84 家。台積電上漲 35 元（1.67%）收 2,125 元；美光財測未獲市場青睞拖累記憶體與 PCB 族群，華邦電跌停，南亞科、聯茂跌近 9%，機器人與工業電腦股則多檔漲停；央行房市管制鬆綁當天生效，營建類股漲 2.5%、居各類股之冠。櫃買指數下跌 3.46 點（1.14%）收 300.16 點。",
+    "en": "Lifted by the SOX's surge the previous day, the TAIEX opened at 39,030.44 on December 18 and climbed as high as 39,409.04, up more than 1,141 points, before profit-taking dragged it as low as 38,131.29; it closed up 170.15 points (0.44%) at 38,437.38, for a weekly gain of about 1,622 points. Turnover reached NT$1.02 trillion, with 613 stocks up, 416 down and 84 unchanged. TSMC rose NT$35 (1.67%) to NT$2,125, while Micron's guidance weighed on memory and PCB names, with Winbond limit-down and Nanya Technology and ITEQ down nearly 9%, as several robotics and industrial-PC stocks hit limit-up; construction stocks led all sectors with a 2.5% gain as the central bank's easing of property-lending curbs took effect. The TPEx index fell 3.46 points (1.14%) to 300.16."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": 207.71
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": -20.51
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": 17.81
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": 205.02,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資買超 207.71 億元，投信賣超 20.51 億元，自營商買超 17.81 億元（自行買賣買超 29.38 億元、避險賣超 11.57 億元），三大法人合計買超 205.02 億元（依證交所元為單位之數字加總；部分報導四捨五入為 205.01 億元）。",
+    "en": "Foreign investors bought a net NT$20.77 billion, investment trusts sold NT$2.05 billion and dealers bought NT$1.78 billion (proprietary trading +NT$2.94 billion, hedging -NT$1.16 billion), for a combined net purchase of NT$20.50 billion (summed from the exchange's figures in NT dollars; some reports round the total to NT$205.01 hundred million)."
+   },
+   "otc": {
+    "close": 300.16,
+    "change": -3.46,
+    "pct": -1.14
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612180145.aspx"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 奇摩新聞（新頭殼）",
+      "en": "Yahoo News Taiwan (Newtalk)"
+     },
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1-%E9%96%8B%E9%AB%98%E8%B5%B0%E4%BD%8E-%E6%88%90%E4%BA%A4%E7%A0%B4%E5%85%86-%E5%A4%96%E8%B3%87%E5%9B%9E%E9%A0%AD%E8%B2%B7207%E5%84%84-3%E6%97%8F%E7%BE%A4%E6%8E%80%E6%BC%B2%E5%81%9C%E6%BD%AE-073102307.html"
+    },
+    {
+     "name": {
+      "zh": "方格子（金秘書財經整理）",
+      "en": "Vocus"
+     },
+     "url": "https://vocus.cc/article/6b24e6d3fd8978000140f2b9"
+    },
+    {
+     "name": {
+      "zh": "中央社（華視新聞網轉載）",
+      "en": "CNA via CTS"
+     },
+     "url": "https://news.cts.com.tw/cna/money/202612/202612183113420.html"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-18",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 49574.63,
+     "change": 600.84,
+     "pct": 1.23
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7301.33,
+     "change": 104.73,
+     "pct": 1.46
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 24888.18,
+     "change": 468.0,
+     "pct": 1.92
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 10194.41,
+     "change": 14.38,
+     "pct": 0.14
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 355.06,
+     "change": -2.01,
+     "pct": -0.56
+    }
+   ],
+   "headline": {
+    "zh": "美股連3漲　那指單週漲5.5%",
+    "en": "US stocks rise for third day; Nasdaq up 5.5% on week"
+   },
+   "body": {
+    "zh": "美股 18 日由大型科技股帶動，四大指數連 3 日收紅。道瓊上漲 600.84 點（1.23%）收 49,574.63 點，標普 500 上漲 104.73 點（1.46%）收 7,301.33 點，那斯達克上漲 468 點（1.92%）收 24,888.18 點；全週道瓊漲 1.19%、標普漲 3.33%、那指漲 5.51%。費城半導體指數僅小漲 14.38 點（0.14%）收 10,194.41 點，輝達漲 2.5%，美光雖營收獲利創紀錄但財測僅略優於預期，重挫 6.22%，台積電 ADR 下跌 0.56% 收 355.06 美元。Anthropic 在 21 日美股開盤前納入那斯達克 100 指數前大漲 12.78%；當天適逢年度最後一次四巫日，10 年期美債殖利率收在約 4.97%。",
+    "en": "US stocks rose for a third straight day on December 18, led by big tech. The Dow gained 600.84 points (1.23%) to 49,574.63, the S&P 500 rose 104.73 points (1.46%) to 7,301.33 and the Nasdaq added 468 points (1.92%) to 24,888.18; for the week the Dow rose 1.19%, the S&P 500 3.33% and the Nasdaq 5.51%. The SOX edged up 14.38 points (0.14%) to 10,194.41, as Nvidia rose 2.5% while Micron slumped 6.22% despite record results because its guidance was only slightly above expectations, and the TSMC ADR slipped 0.56% to US$355.06. Anthropic jumped 12.78% ahead of joining the Nasdaq-100 before the US open on December 21; the session was the year's last quadruple-witching day, and the 10-year Treasury yield ended at about 4.97%."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "工商時報",
+      "en": "Commercial Times"
+     },
+     "url": "https://www.ctee.com.tw/news/20261219700247-430702"
+    },
+    {
+     "name": {
+      "zh": "The Company Chronicle",
+      "en": "The Company Chronicle"
+     },
+     "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 股市",
+      "en": "Yahoo Finance Taiwan"
+     },
+     "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr18%E6%97%A5%E4%B8%8B%E8%B7%8C2-01%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%850-56-%E6%8A%98%E5%8F%B0%E8%82%A12350-85%E5%85%83-002613629.html"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/21（一）",
+     "en": "Dec 21 (Mon)"
+    },
+    "text": {
+     "zh": "中國公布 12 月 1 年期與 5 年期貸款市場報價利率（LPR）；香港公布 11 月消費者物價指數",
+     "en": "China announces December 1-year and 5-year loan prime rates; Hong Kong releases November CPI"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/21（一，美東時間）",
+     "en": "Dec 21 (Mon, US Eastern)"
+    },
+    "text": {
+     "zh": "美國眾院以三分之二門檻表決參院通過的 AI 晶片出口管制法案；Anthropic 於美股開盤前納入那斯達克 100 指數",
+     "en": "US House votes, under a two-thirds threshold, on the Senate-passed AI chip export-control package; Anthropic joins the Nasdaq-100 before the US open"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/22（二）",
+     "en": "Dec 22 (Tue)"
+    },
+    "text": {
+     "zh": "財政部舉辦全球最低稅負制產業座談",
+     "en": "Taiwan's Ministry of Finance holds an industry forum on the global minimum tax"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/23（三，美東時間）",
+     "en": "Dec 23 (Wed, US Eastern)"
+    },
+    "text": {
+     "zh": "美國公布 11 月 PCE 物價指數、第三季 GDP 終值、個人所得與支出及耐久財訂單",
+     "en": "US releases November PCE prices, final Q3 GDP, personal income and spending, and durable goods orders"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "Lundgreen's Investor Insights",
+     "en": "Lundgreen's Investor Insights"
+    },
+    "url": "https://www.lundgreensinvestorinsights.com/next-week-in-china-21-25-december-2026/"
+   },
+   {
+    "name": {
+     "zh": "investingLive",
+     "en": "investingLive"
+    },
+    "url": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+   },
+   {
+    "name": {
+     "zh": "Market Index",
+     "en": "Market Index"
+    },
+    "url": "https://www.marketindex.com.au/news/asx-200-live-today-monday-21st-december"
+   },
+   {
+    "name": {
+     "zh": "聯合新聞網（經濟日報）",
+     "en": "UDN (Economic Daily News)"
+    },
+    "url": "https://udn.com/news/story/7243/9952096"
+   },
+   {
+    "name": {
+     "zh": "Yahoo 股市（商傳媒）",
+     "en": "Yahoo Finance Taiwan (SNM)"
+    },
+    "url": "https://tw.stock.yahoo.com/news/2026-12-21-%E5%95%86%E5%82%B3%E5%AA%92-%E7%BE%8E%E8%B2%A1%E7%B6%93-174635341.html"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-14",
+     37028.17
+    ],
+    [
+     "2026-12-15",
+     36102.06
+    ],
+    [
+     "2026-12-16",
+     36866.52
+    ],
+    [
+     "2026-12-17",
+     38267.23
+    ],
+    [
+     "2026-12-18",
+     38437.38
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-14",
+     23308.75
+    ],
+    [
+     "2026-12-15",
+     23106.43
+    ],
+    [
+     "2026-12-16",
+     23448.5
+    ],
+    [
+     "2026-12-17",
+     24420.18
+    ],
+    [
+     "2026-12-18",
+     24888.18
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-14",
+     8886.08
+    ],
+    [
+     "2026-12-15",
+     8840.19
+    ],
+    [
+     "2026-12-16",
+     9369.93
+    ],
+    [
+     "2026-12-17",
+     10180.03
+    ],
+    [
+     "2026-12-18",
+     10194.41
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612140118.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6692871"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612150140.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6694704"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612160146.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6695090"
+   },
+   {
+    "name": {
+     "zh": "中央社（聯合新聞網轉載）",
+     "en": "CNA via UDN"
+    },
+    "url": "https://udn.com/news/story/7251/9946311"
+   },
+   {
+    "name": {
+     "zh": "中央社（經濟日報轉載）",
+     "en": "CNA via Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/123398/9947515"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612180145.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6698439"
+   }
+  ]
+ }
+}
