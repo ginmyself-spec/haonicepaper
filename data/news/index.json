@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-21",
+ "latest": "2026-12-22",
  "days": [
+  {
+   "date": "2026-12-22",
+   "summary": {
+    "zh": "聯合國推代理秘書長；美國會通過晶片管制",
+    "en": "UN picks caretaker chief; Congress passes chip curbs"
+   }
+  },
   {
    "date": "2026-12-21",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "G20閉幕巴西拒簽宣言；道瓊重挫786點",
     "en": "G20 closes as Brazil skips declaration; Dow sinks 786"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "summary": {
-    "zh": "G20開幕習近平批保護主義；費半重挫3%",
-    "en": "G20 opens as Xi slams protectionism; SOX sinks 3%"
    }
   }
  ]
