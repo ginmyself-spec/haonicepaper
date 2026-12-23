@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-22",
+ "latest": "2026-12-23",
  "days": [
+  {
+   "date": "2026-12-23",
+   "summary": {
+    "zh": "川普晤以總理稱暫不攻伊朗；費半重挫4.57%",
+    "en": "Trump, Eisenkot: no immediate Iran strike; SOX sinks 4.57%"
+   }
+  },
   {
    "date": "2026-12-22",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "以軍砲擊聯合國哨所4死；費半飆6%",
     "en": "Israeli shell kills 4 UN peacekeepers; SOX soars 6%"
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "summary": {
-    "zh": "G20閉幕巴西拒簽宣言；道瓊重挫786點",
-    "en": "G20 closes as Brazil skips declaration; Dow sinks 786"
    }
   }
  ]
