@@ -1,0 +1,636 @@
+{
+ "date": "2026-12-24",
+ "updated": "2026-12-24T08:01:43+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "俄烏耶誕停火生效；美中休戰延長半年",
+  "en": "Russia-Ukraine Christmas truce begins; US-China truce extended"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "俄烏耶誕停火48小時生效　停火前基輔紅會遭襲",
+    "en": "48-hour Russia-Ukraine Christmas truce begins after Kyiv Red Cross hit"
+   },
+   "body": {
+    "zh": "俄羅斯國防部宣布，俄烏雙方同意的 48 小時耶誕停火已於莫斯科時間 24 日 0 時 1 分（台北時間 24 日清晨 5 時 1 分）生效，至 26 日 0 時 1 分止，並稱已下令全線停火、停止對烏克蘭縱深空襲；烏克蘭總參謀部也表示將遵守。停火生效前數小時，俄軍 23 日仍對烏克蘭發動猛烈攻擊，紅十字國際委員會位於基輔的總部遭擊中起火，烏克蘭外長希比哈稱建築嚴重受損，紅會主席斯波利亞里奇強烈譴責。克宮發言人佩斯科夫表示，若烏方違反停火，俄方將會回應；澤倫斯基則說俄方若違約，烏克蘭也會反擊。俄方表示，雙方另將在新年（12 月 31 日至 1 月 2 日）與東正教耶誕節（1 月 6 日至 8 日）各停火 48 小時。",
+    "en": "Russia's defence ministry said a 48-hour Christmas ceasefire agreed by Russia and Ukraine took effect at 00:01 Moscow time on December 24 (05:01 Taipei time) and runs until 00:01 on December 26, saying troops were ordered to hold fire along the whole front and halt strikes deep inside Ukraine; Ukraine's General Staff said it would also observe the truce. Hours before it began, Russian forces kept up heavy attacks on December 23, and the International Committee of the Red Cross's headquarters in Kyiv was hit and caught fire, with Ukrainian Foreign Minister Andrii Sybiha saying the building was severely damaged and ICRC President Mirjana Spoljaric Egger strongly condemning the strike. Kremlin spokesman Dmitry Peskov said Russia would respond to any Ukrainian violation, while President Volodymyr Zelensky said Ukraine would respond if Russia broke the truce. Moscow said two more 48-hour pauses are planned for New Year (December 31 to January 2) and Orthodox Christmas (January 6 to 8)."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612240010.aspx"
+    },
+    {
+     "name": {
+      "zh": "新華社",
+      "en": "Xinhua"
+     },
+     "url": "https://english.news.cn/20261224/22cccef656854b409747944acb553fbf/c.html"
+    },
+    {
+     "name": {
+      "zh": "韓國 SBS",
+      "en": "SBS News"
+     },
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008907845"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "阿富汗稱空襲巴國報復　巴軍先轟帕克提卡",
+    "en": "Afghanistan says it struck Pakistan in reprisal for Paktika raids"
+   },
+   "body": {
+    "zh": "阿富汗國防部 23 日表示，阿軍當晚對巴基斯坦西北部北瓦濟里斯坦一處設施發動報復性空襲，聲稱該處由巴國情報人員與「伊斯蘭國」等組織共用，當時約有 60 人在場、多數死傷；路透表示無法獨立查證。此前巴基斯坦 23 日凌晨空襲阿富汗帕克提卡省巴爾馬爾地區，巴方稱擊斃 19 名武裝分子且無平民傷亡，塔利班政府則稱至少 12 人死亡、多為婦孺，聯合國駐阿富汗援助團確認至少 8 名平民喪生、19 人受傷。聯合國呼籲雙方降溫並達成持久停火；巴方指控本月 4 日造成 8 死的雷科迪克金銅礦襲擊與阿富汗有關，塔利班否認支持武裝團體。",
+    "en": "Afghanistan's defence ministry said on December 23 that its forces carried out retaliatory strikes that night on a facility in North Waziristan in northwestern Pakistan, claiming it was shared by Pakistani intelligence officers and groups including Islamic State and that most of the roughly 60 people there were killed or wounded; Reuters said it could not independently verify the claims. Earlier, in the early hours of December 23, Pakistan struck Barmal district in Afghanistan's Paktika province, saying it killed 19 militants with no civilian harm, while the Taliban government said at least 12 people died, mostly women and children, and the UN mission in Afghanistan confirmed at least 8 civilians killed and 19 injured. The UN urged both sides to de-escalate and agree a lasting ceasefire; Pakistan links a December 4 attack on the Reko Diq copper-gold mine that killed 8 to Afghanistan, while the Taliban deny backing armed groups."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "民視新聞（路透）",
+      "en": "FTV News (Reuters)"
+     },
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C24W0057"
+    },
+    {
+     "name": {
+      "zh": "半島電視台",
+      "en": "Al Jazeera"
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "SpaceX首認對烏星鏈限速　已局部解除",
+    "en": "SpaceX admits throttling Starlink in Ukraine, partly lifts curb"
+   },
+   "body": {
+    "zh": "SpaceX 23 日（美東時間，台北時間 24 日）首度證實，曾因發現依美國空軍合約提供給烏克蘭的衛星連線被用於「無人機作戰」，而對當地星鏈終端限速，並表示這類用途不在合約授權範圍內。SpaceX 說，為保護平民免受俄軍攻擊，已解除烏克蘭政府控制區的限速，但在俄軍占領的烏克蘭領土仍維持限制，以防無人機被用於攻擊。SpaceX 指出，美國空軍共為烏克蘭簽下約 3,500 條「星盾漫遊」連線，用途明確限於陸地與海上；烏克蘭官員今年曾多次抱怨限速影響防禦俄軍攻擊。",
+    "en": "SpaceX confirmed for the first time on December 23 (US Eastern time; December 24 in Taipei) that it had throttled Starlink terminals in Ukraine after finding that satellite links provided under a US Air Force contract were being used for \"drone operations\", which it said the agreement did not authorize. The company said it has lifted the speed limit in areas held by the Ukrainian government to help protect civilians from Russian attacks, but kept it in Russian-occupied Ukrainian territory to stop drones being used for strikes. SpaceX said the US Air Force signed about 3,500 \"Starshield Roaming\" links for Ukraine whose use is explicitly limited to land and sea; Ukrainian officials complained several times this year that throttling hurt their ability to defend against Russian attacks."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612240015.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "巫統12名正副部長總辭　安華政府生變",
+    "en": "All 12 UMNO ministers and deputies quit Anwar's government"
+   },
+   "body": {
+    "zh": "馬來西亞巫統 7 名內閣部長與 5 名副部長 23 日集體辭職，巫統秘書長阿斯拉夫在臉書公布 12 封辭職信，稱黨已對首相安華失去信心；國防部長穆罕默德哈列的辭職於 24 日生效。風波起於安華改組內閣、擬以哈列取代巫統主席阿末扎希的副首相職務，扎希 21 日宣布巫統與國陣退出團結政府，哈列也未出席 22 日的宣誓並拒絕升任。安華 22 日表示，部分國陣部長曾向最高元首表達願意留任，與扎希「全員請辭」的說法相左；據報導，國陣 30 名議員隨巫統退出後，政府仍掌握國會 126 席。",
+    "en": "Malaysia's UMNO saw its 7 cabinet ministers and 5 deputy ministers resign en masse on December 23, with party secretary-general Asyraf Wajdi Dusuki posting all 12 resignation letters on Facebook and saying the party had lost confidence in Prime Minister Anwar Ibrahim; Defence Minister Mohamed Khaled Nordin's resignation takes effect on December 24. The rift began with a reshuffle in which Anwar moved to replace UMNO president Ahmad Zahid Hamidi as deputy prime minister with Khaled; Zahid announced on December 21 that UMNO and Barisan Nasional were leaving the unity government, and Khaled skipped the December 22 swearing-in and declined the promotion. Anwar said on December 22 that some BN ministers had told the king they wished to stay, contradicting Zahid's account that all had agreed to quit; reports say the government still holds 126 seats after BN's 30 lawmakers leave with UMNO."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "英文虎報",
+      "en": "The Standard (Hong Kong)"
+     },
+     "url": "https://www.thestandard.com.hk/world/article/352203/All-12-Umno-ministers-deputies-resign-from-Malaysian-PM-Anwars-govt"
+    },
+    {
+     "name": {
+      "zh": "Nation Press",
+      "en": "Nation Press"
+     },
+     "url": "https://www.nationpress.com/international/malaysias-new-cabinet-sworn-in-amid-umno-exit"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "匈牙利獲解凍歐盟資金　100億歐元入帳",
+    "en": "Hungary receives €10 billion in unfrozen EU funds"
+   },
+   "body": {
+    "zh": "匈牙利總理馬扎爾 23 日在 X 平台宣布，歐盟當天將 100 億歐元撥付匈牙利，這筆屬於復甦與韌性計畫的資金在前總理奧班任內遭凍結，其中約 65 億歐元為貸款。歐盟先前把撥款與法治、反貪、司法獨立及保護歐盟預算等 27 項改革掛鉤，歐盟執委會 11 月認定匈牙利已達成相關 127 項里程碑中的 126 項。匈牙利政府預期，其餘遭扣留的 64 億歐元可望在 2027 年取得；爭取解凍資金是馬扎爾所屬提薩黨在 4 月國會大選擊敗奧班時的主要政見。",
+    "en": "Hungarian Prime Minister Peter Magyar announced on X on December 23 that the EU was transferring €10 billion to Hungary that day, recovery and resilience funds frozen under his predecessor Viktor Orbán, of which about €6.5 billion are loans. The EU had tied the money to 27 reforms on the rule of law, anti-corruption, judicial independence and protection of the EU budget, and in November the European Commission found Hungary had met 126 of the 127 related milestones. Budapest expects the remaining €6.4 billion in withheld funds to become available in 2027; unlocking the money was a key pledge of Magyar's Tisza party, which ended Orbán's rule in April's parliamentary election."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "英文虎報",
+      "en": "The Standard (Hong Kong)"
+     },
+     "url": "https://www.thestandard.com.hk/world/article/352200/Hungary-to-receive-10-billion-in-frozen-EU-funds-PM"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "川普暗示可能否決晶片法　憂爆貿易戰",
+    "en": "Trump hints at vetoing chip bill, warns of trade war"
+   },
+   "body": {
+    "zh": "美國總統川普 23 日（美東時間）以簡訊回覆《華爾街日報》表示，可能否決國會剛通過的晶片出口管制法案，警告該法「可能引發大規模貿易戰」，並主張只需限制輝達 Blackwell 及更先進晶片銷往中國。這項法案參院無異議、眾院以 331 票對 0 票通過，將要求美國及盟友限制對中國出口多種晶片製造設備與材料。消息帶動輝達 23 日大漲 4.4% 收 140.81 美元，收復前一日多數跌幅；荷蘭、日本與歐盟此前已對法案表達不滿。",
+    "en": "US President Donald Trump told The Wall Street Journal by text on December 23 (US Eastern time) that he may veto the chip export-control bill Congress just passed, warning it \"could trigger a large-scale trade war\" and arguing the US should restrict only sales of Nvidia's Blackwell and more advanced chips to China. The bill, passed by the Senate without objection and by the House 331-0, would require the US and its allies to curb exports of many chipmaking tools and materials to China. Nvidia jumped 4.4% to US$140.81 on December 23, recovering most of the previous day's losses; the Netherlands, Japan and the EU had already voiced objections to the bill."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/123398/9959254"
+    },
+    {
+     "name": {
+      "zh": "風傳媒",
+      "en": "Storm Media"
+     },
+     "url": "https://storm.mg/article/11193978"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美中貿易休戰再延半年　至明年7月10日",
+    "en": "US-China trade truce extended six months to July 10"
+   },
+   "body": {
+    "zh": "美國財政部長貝森特與貿易代表葛里爾 23 日（美東時間，台北時間 24 日凌晨）發布聯合聲明，宣布美中同意將釜山協議下的貿易休戰延長 6 個月，至 2027 年 7 月 10 日。聲明稱兩國關係處於「史上最佳狀態」，延長休戰可避免對經濟造成不必要的干擾。依報導，休戰條件包括美方不對中國實施新的科技管制、中方不阻擋稀土出口；美中領袖 2025 年 10 月在南韓釜山達成休戰，原訂今年 11 月 10 日到期，9 月曾延至明年 1 月 10 日。",
+    "en": "US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer issued a joint statement on December 23 (US Eastern time; early December 24 in Taipei) saying the US and China agreed to extend the trade truce under the Busan agreement by six months, to July 10, 2027. The statement called relations between the two countries \"the best\" they have ever been and said the extension avoids unnecessary disruption to the economy. Reported terms include the US refraining from new technology controls on China and China not blocking rare-earth exports; the leaders agreed the truce in Busan, South Korea, in October 2025, initially until November 10 this year, and in September extended it to January 10, 2027."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612240016.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "路透：陸考慮擴大稀土管制　反制晶片法",
+    "en": "Reuters: China weighs wider rare-earth curbs over chip bill"
+   },
+   "body": {
+    "zh": "路透 23 日引述兩名知情人士報導，北京正考慮擴大稀土出口管制，甚至可能全面禁止出口，以報復美國國會通過的晶片管制法案，並評估是否把管制延伸到含有中國稀土的外國晶片製造設備。路透表示無法確認北京是否已作出決定；中國自 2025 年 4 月起對 17 種稀土中的 7 種實施出口許可，國際能源總署數據顯示，2024 年中國生產全球 91% 的磁鐵用精煉稀土。中國商務部 22 日已揚言反制，美國官員則說，預期北京會先評估法律如何執行再決定回應。",
+    "en": "Reuters reported on December 23, citing two people familiar with the matter, that Beijing is weighing broader rare-earth export controls, possibly a full export ban, in retaliation for the chip-control bill passed by the US Congress, and is assessing whether to extend controls to foreign chipmaking equipment containing Chinese rare earths. Reuters said it could not confirm whether Beijing has decided on any measures; China has required export licences for 7 of 17 rare earths since April 2025, and IEA data show China produced 91% of the world's refined rare earths for magnets in 2024. China's commerce ministry threatened countermeasures on December 22, while a US official said Washington expects Beijing to see how the law is implemented before deciding how to respond."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社（路透）",
+      "en": "CNA (Reuters)"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612230339.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美核心PCE升至3.4%　創3年新高",
+    "en": "US core PCE inflation rises to 3.4%, a 3-year high"
+   },
+   "body": {
+    "zh": "美國商務部 23 日公布，11 月個人消費支出（PCE）物價指數年增 3.8%，略低於 10 月的 3.9%，但高於市場預期的 3.7%；排除食品與能源的核心 PCE 年增 3.4%、月增 0.2%，為 3 年來最高。第三季 GDP 年化成長率維持 4.3%，11 月實質消費支出月增 0.3%；但 11 月新屋銷售大減 11% 至年率 56.2 萬戶，為 2022 年 9 月以來最低，耐久財訂單減少 1.6%。聯準會本月已第二度升息，數據公布後交易員加碼押注 1 月再升息，美國 10 年期公債殖利率收在 5.027%。",
+    "en": "The US Commerce Department said on December 23 that the November personal consumption expenditures (PCE) price index rose 3.8% from a year earlier, slightly below October's 3.9% but above the 3.7% consensus; core PCE, excluding food and energy, rose 3.4% year on year and 0.2% on the month, the highest in three years. Third-quarter GDP growth held at a 4.3% annualized rate and real consumer spending rose 0.3% in November, but new home sales plunged 11% to a 562,000 annual rate, the lowest since September 2022, and durable goods orders fell 1.6%. The Fed raised rates for the second time this year earlier this month, and traders added to bets on another hike in January after the data, with the 10-year Treasury yield ending at 5.027%."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612230354.aspx"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/123398/9959254"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "傳豐田洽日產引擎合作　豐田否認入股",
+    "en": "Toyota reported in Nissan engine talks, denies stake plan"
+   },
+   "body": {
+    "zh": "日本經濟新聞 23 日報導，日產汽車與豐田汽車正就引擎採購與資本合作進行洽談，豐田可能透過持股的關係企業向日產供應油電混合系統；NHK 也報導豐田已向日產提議在引擎等領域合作。豐田 23 日晚間回應，目前沒有考慮與日產進行資本合作，引擎等業務合作也尚無具體決定，並說公司平時就會與許多企業討論合作可能。日產拒絕評論，僅表示正評估提升競爭力的各種選項；日產先前已終止與本田的合併談判，但仍與本田合作開發次世代車用技術。",
+    "en": "Nikkei reported on December 23 that Nissan and Toyota are in talks on engine procurement and a capital tie-up, under which Toyota might supply hybrid systems to Nissan through an affiliate it holds a stake in; NHK also reported that Toyota had proposed cooperation with Nissan in engines and other areas. Toyota said on the evening of December 23 that it is not considering a capital tie-up with Nissan and has made no specific decision on business cooperation such as engines, adding that it routinely discusses possible partnerships with many companies. Nissan declined to comment beyond saying it is evaluating various options to improve its competitiveness; it earlier ended merger talks with Honda but still works with Honda on next-generation vehicle technology."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "優分析",
+      "en": "UAnalyze"
+     },
+     "url": "https://uanalyze.com.tw/articles/3493664875"
+    },
+    {
+     "name": {
+      "zh": "NHK",
+      "en": "NHK"
+     },
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96477"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-23",
+   "close": 37271.13,
+   "change": -1396.36,
+   "pct": -3.61,
+   "open": 38658.49,
+   "high": 38658.49,
+   "low": 37263.14,
+   "prev": 38667.49,
+   "turnover": {
+    "zh": "7,081.14 億元",
+    "en": "NT$708.1 billion"
+   },
+   "headline": {
+    "zh": "台股重挫1396點　失守3萬8",
+    "en": "TAIEX plunges 1,396, loses 38,000"
+   },
+   "body": {
+    "zh": "加權指數 23 日以 38,658.49 點開出，開盤即為當日最高，隨後一路走低，最低下探 37,263.14 點，終場下跌 1,396.36 點（3.61%）收 37,271.13 點，失守 38,000 點，兩個交易日累計重挫逾 2,200 點。成交值 7,081.14 億元，上漲 191 家、下跌 851 家、平盤 59 家。台積電下跌 80 元（3.73%）收 2,065 元，聯發科跌近 6% 收 3,510 元、台達電跌 6.6% 收 990 元、日月光投控跌 6.32%、聯電跌 4.42%、鴻海跌 2.66%，信驊、南電、景碩、聯茂跌停，電機機械類指數跌 4.28%、金融類指數跌 1%。美國國會通過晶片出口管制法案、輝達遭調降信用評等，加上前一晚美國科技股走弱，壓抑半導體與 AI 供應鏈；分析師另指出年底結帳、ETF 調整與避險賣壓。櫃買指數下跌 14.07 點（4.63%）收 289.94 點。",
+    "en": "The TAIEX opened at its intraday high of 38,658.49 on December 23 and slid steadily, touching 37,263.14 before closing down 1,396.36 points (3.61%) at 37,271.13, below 38,000, for a two-session loss of more than 2,200 points. Turnover was NT$708.1 billion, with 191 stocks up, 851 down and 59 unchanged. TSMC fell NT$80 (3.73%) to NT$2,065, MediaTek lost nearly 6% to NT$3,510, Delta Electronics dropped 6.6% to NT$990, ASE Technology fell 6.32%, UMC 4.42% and Hon Hai 2.66%, while Aspeed, Nan Ya PCB, Kinsus and ITEQ closed limit-down; the electrical machinery sub-index fell 4.28% and financials 1%. Congress's passage of the chip export-control bill, the downgrade of Nvidia's credit rating and weakness in US tech shares the previous night weighed on semiconductor and AI supply-chain stocks, and an analyst also cited year-end book closing, ETF rebalancing and hedging. The TPEx index dropped 14.07 points (4.63%) to 289.94."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": 103.9
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": -77.19
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": -58.75
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": -32.04,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資逆勢買超 103.90 億元，投信賣超 77.19 億元，自營商賣超 58.75 億元（自行買賣賣超 35.93 億元、避險賣超 22.81 億元），三大法人合計賣超 32.04 億元（另有媒體報導為 32.03 億元）。外資台指期淨空單減少 6,563 口至 98,603 口。",
+    "en": "Foreign investors bought a net NT$10.39 billion against the slide, investment trusts sold NT$7.72 billion and dealers sold NT$5.88 billion (NT$3.59 billion proprietary and NT$2.28 billion hedging), for a combined net sale of NT$3.20 billion (some outlets report NT$3.203 billion). Foreign investors' net short position in TAIEX futures fell by 6,563 contracts to 98,603."
+   },
+   "otc": {
+    "close": 289.94,
+    "change": -14.07,
+    "pct": -4.63
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612230151.aspx"
+    },
+    {
+     "name": {
+      "zh": "新頭殼",
+      "en": "Newtalk"
+     },
+     "url": "https://newtalk.tw/news/view/2026-12-23/1078450"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5607/9958367?from=edn_next_story"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-23",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 50106.46,
+     "change": 325.23,
+     "pct": 0.65
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7378.44,
+     "change": 60.37,
+     "pct": 0.82
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 25028.96,
+     "change": 282.98,
+     "pct": 1.14
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9831.27,
+     "change": 168.63,
+     "pct": 1.75
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 349.85,
+     "change": 2.76,
+     "pct": 0.8
+    }
+   ],
+   "headline": {
+    "zh": "川普疑晶片法助輝達　道瓊重回5萬點",
+    "en": "Trump's chip-bill doubts lift Nvidia; Dow back above 50,000"
+   },
+   "body": {
+    "zh": "美股 23 日四大指數收紅，道瓊上漲 325.23 點（0.65%）收 50,106.46 點、重回 50,000 點之上，標普 500 上漲 60.37 點（0.82%）收 7,378.44 點、為 12 月 3 日以來最高，那指上漲 282.98 點（1.14%）收 25,028.96 點。川普暗示可能否決晶片管制法案、美中宣布延長貿易休戰，輝達大漲 4.4%，費城半導體指數上漲 168.63 點（1.75%）收 9,831.27 點，博通漲 2.8%、超微漲 2.5%、美超微漲 5.5%，Anthropic 獲花旗首評買進大漲約 11%，美光則小跌 0.4%。台積電 ADR 上漲 2.76 美元（0.8%）收 349.85 美元，台指期夜盤上漲 798 點。核心 PCE 升至 3 年高點、強化明年續升息預期，盤中走勢震盪；川普稱暫無對伊朗新軍事行動，西德州原油期貨跌 3.6% 收每桶 81.29 美元、布蘭特跌 3.5% 收 90.65 美元。",
+    "en": "All major US indexes rose on December 23: the Dow gained 325.23 points (0.65%) to 50,106.46, back above 50,000; the S&P 500 added 60.37 points (0.82%) to 7,378.44, its highest since December 3; and the Nasdaq climbed 282.98 points (1.14%) to 25,028.96. With Trump hinting he may veto the chip-control bill and the US and China extending their trade truce, Nvidia surged 4.4% and the SOX rose 168.63 points (1.75%) to 9,831.27, as Broadcom gained 2.8%, AMD 2.5% and Super Micro 5.5%, Anthropic jumped about 11% after Citi initiated coverage at Buy, and Micron slipped 0.4%. The TSMC ADR rose US$2.76 (0.8%) to US$349.85, and TAIEX night-session futures gained 798 points. Core PCE hitting a three-year high reinforced expectations of further rate hikes next year, making trading choppy; after Trump said no new military action against Iran is planned, WTI crude futures fell 3.6% to US$81.29 a barrel and Brent 3.5% to US$90.65."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/123398/9959254"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/123398/9959208"
+    },
+    {
+     "name": {
+      "zh": "壹蘋新聞網",
+      "en": "Nextapple"
+     },
+     "url": "https://news.nextapple.com/finance/20261224/4F0AFD6C8C30DBB71C411FD07509D2E7"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612240013.aspx"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/24（四）",
+     "en": "Dec 24 (Thu)"
+    },
+    "text": {
+     "zh": "日本公布 12 月東京 CPI 與 11 月失業率；日銀總裁植田和男發表談話",
+     "en": "Japan releases December Tokyo CPI and November unemployment; BOJ Governor Kazuo Ueda speaks"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/24（四）",
+     "en": "Dec 24 (Thu)"
+    },
+    "text": {
+     "zh": "行政院院會；Swift 公布 10 月人民幣全球支付占比；德、義、瑞士股市休市，英股提前收盤",
+     "en": "Taiwan cabinet meeting; Swift reports the yuan's October share of global payments; German, Italian and Swiss markets closed, UK closes early"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/25（五）凌晨 2 時",
+     "en": "Dec 25 (Fri) 2 a.m."
+    },
+    "text": {
+     "zh": "美股平安夜提前於美東下午 1 時收盤",
+     "en": "US stocks close early at 1 p.m. EST on Christmas Eve"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/25（五）",
+     "en": "Dec 25 (Fri)"
+    },
+    "text": {
+     "zh": "美國及歐洲股市聖誕節休市",
+     "en": "US and European stock markets closed for Christmas"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "Newsquawk",
+     "en": "Newsquawk"
+    },
+    "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/5607/9959258"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-17",
+     38267.23
+    ],
+    [
+     "2026-12-18",
+     38437.38
+    ],
+    [
+     "2026-12-21",
+     39520.69
+    ],
+    [
+     "2026-12-22",
+     38667.49
+    ],
+    [
+     "2026-12-23",
+     37271.13
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-17",
+     24420.18
+    ],
+    [
+     "2026-12-18",
+     24888.18
+    ],
+    [
+     "2026-12-21",
+     25017.28
+    ],
+    [
+     "2026-12-22",
+     24745.98
+    ],
+    [
+     "2026-12-23",
+     25028.96
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-17",
+     10180.03
+    ],
+    [
+     "2026-12-18",
+     10194.41
+    ],
+    [
+     "2026-12-21",
+     10125.62
+    ],
+    [
+     "2026-12-22",
+     9662.64
+    ],
+    [
+     "2026-12-23",
+     9831.27
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社（聯合新聞網轉載）",
+     "en": "CNA via UDN"
+    },
+    "url": "https://udn.com/news/story/7251/9946311"
+   },
+   {
+    "name": {
+     "zh": "中央社（經濟日報轉載）",
+     "en": "CNA via Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/123398/9947515"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612180145.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6698439"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612210111.aspx"
+   },
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Nextapple"
+    },
+    "url": "https://news.nextapple.com/finance/20261222/B12936FFC2BF768E3758F225BD0527DD"
+   },
+   {
+    "name": {
+     "zh": "中央社（華視轉載）",
+     "en": "CNA via CTS"
+    },
+    "url": "https://news.cts.com.tw/cna/money/202612/202612223114583.html"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/123398/9956793"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612230151.aspx"
+   },
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Nextapple"
+    },
+    "url": "https://news.nextapple.com/finance/20261224/4F0AFD6C8C30DBB71C411FD07509D2E7"
+   }
+  ]
+ }
+}

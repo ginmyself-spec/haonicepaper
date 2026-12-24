@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-23",
+ "latest": "2026-12-24",
  "days": [
+  {
+   "date": "2026-12-24",
+   "summary": {
+    "zh": "俄烏耶誕停火生效；美中休戰延長半年",
+    "en": "Russia-Ukraine Christmas truce begins; US-China truce extended"
+   }
+  },
   {
    "date": "2026-12-23",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "美國會推翻川普否決；費半飆8.65%",
     "en": "Congress overrides Trump veto; SOX soars 8.65%"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "summary": {
-    "zh": "以軍砲擊聯合國哨所4死；費半飆6%",
-    "en": "Israeli shell kills 4 UN peacekeepers; SOX soars 6%"
    }
   }
  ]
