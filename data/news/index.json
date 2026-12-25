@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-24",
+ "latest": "2026-12-25",
  "days": [
+  {
+   "date": "2026-12-25",
+   "summary": {
+    "zh": "俄烏停火互控違規；川普稱將簽晶片法",
+    "en": "Russia, Ukraine trade truce charges; Trump to sign chip bill"
+   }
+  },
   {
    "date": "2026-12-24",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "川普會李在明揚言撤軍；美股連3漲",
     "en": "Trump warns Lee of troop exit; US stocks up 3rd day"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "summary": {
-    "zh": "美國會推翻川普否決；費半飆8.65%",
-    "en": "Congress overrides Trump veto; SOX soars 8.65%"
    }
   }
  ]

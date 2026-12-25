@@ -1,0 +1,669 @@
+{
+ "date": "2026-12-25",
+ "updated": "2026-12-25T08:00:33+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "俄烏停火互控違規；川普稱將簽晶片法",
+  "en": "Russia, Ukraine trade truce charges; Trump to sign chip bill"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "俄烏耶誕停火互控違規　普丁稱大致遵守",
+    "en": "Russia, Ukraine trade truce-violation charges; Putin says it holds"
+   },
+   "body": {
+    "zh": "美方斡旋的俄烏 48 小時耶誕停火自基輔時間 23 日晚間 11 時 1 分起實施，預定 25 日同一時間（台北時間 26 日清晨 5 時 1 分）結束；24 日前線未傳出大規模攻勢，但雙方互指對方違約。俄國國防部稱記錄到烏軍 346 次違規，烏克蘭總參謀部則稱俄軍違規逾 100 次；澤倫斯基說前線大致平靜，但俄方以砲擊與 FPV 無人機攻擊造成平民死傷，並呼籲華府促成全面停火，克拉馬托斯克市長稱新一波攻擊導致全市停止供氣。普丁表示雙方大致遵守停火、零星違規影響不大，克宮發言人佩斯科夫說目前只同意三次停火；路透表示無法獨立查證雙方說法。",
+    "en": "The US-brokered 48-hour Russia-Ukraine Christmas truce began at 11:01 p.m. Kyiv time on December 23 and is due to end at the same time on December 25 (5:01 a.m. on December 26 in Taipei); no major offensive was reported on December 24, but each side accused the other of violations. Russia's defence ministry said it recorded 346 Ukrainian violations, while Ukraine's General Staff counted more than 100 by Russia; Volodymyr Zelensky said the front was mostly calm but Russian shelling and FPV drone attacks killed and wounded civilians, and urged Washington to press for a full ceasefire, while Kramatorsk's mayor said a new attack cut gas to the whole city. Vladimir Putin said both sides were broadly observing the truce and minor violations were of little consequence, and Kremlin spokesman Dmitry Peskov said only three truces have been agreed; Reuters said it could not independently verify either side's claims."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612250005.aspx"
+    },
+    {
+     "name": {
+      "zh": "CBS 新聞",
+      "en": "CBS News"
+     },
+     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "川普稱數週內決定　是否對古巴動武",
+    "en": "Trump says he will decide within weeks on Cuba military action"
+   },
+   "body": {
+    "zh": "美國總統川普 24 日（美東時間，台北時間 25 日）在耶誕夜接受 NBC 新聞電話訪問時表示，政府將在未來幾週內決定是否有必要對古巴採取軍事行動，並說「我們還不知道」。被問到美軍介入能否撤換古巴領導層時，川普提到美國與伊朗的衝突，稱古巴在時程上「還早了一點」；NBC 報導，國防部曾評估把可能數百名部隊調往關達那摩灣受訓，官員形容是展示戰備而非已下令行動。古巴總統狄亞士-卡奈爾表示會認真看待美方威脅，稱國防準備密集進行，任何入侵者都將面臨激烈抵抗；國務卿盧比歐則說古巴的改變「需要一些時間」。",
+    "en": "US President Donald Trump said in a Christmas Eve phone interview with NBC News on December 24 (US Eastern time; December 25 in Taipei) that his administration will decide over the next few weeks whether military action against Cuba is warranted, adding \"we don't know\". Asked whether US military involvement could remove Cuba's leadership, Trump pointed to the US conflict with Iran and said Cuba is \"a little bit early on the schedule\"; NBC reported the Pentagon weighed moving potentially hundreds of troops to Guantanamo Bay for training, which officials described as a readiness signal rather than an ordered operation. Cuban President Miguel Díaz-Canel said the island takes US threats seriously, that defence preparations have been intensive and that any invader would meet fierce resistance, while Secretary of State Marco Rubio said change in Cuba would \"take some time\"."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "WLRN（NBC 新聞）",
+      "en": "WLRN (NBC News)"
+     },
+     "url": "https://www.wlrn.org/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "巴基斯坦葬禮遭自殺炸彈　至少27死",
+    "en": "Suicide bomber kills at least 27 at Pakistan funeral"
+   },
+   "body": {
+    "zh": "巴基斯坦西北部開伯爾-普什圖省開伯爾縣巴拉地區一處村莊 24 日舉行葬禮祈禱時，一名自殺炸彈客引爆炸藥，省府發言人表示死亡人數由最初的 18 人升至至少 27 人，另有數十人受傷，傷者送往白沙瓦等地醫院。巴基斯坦塔利班（TTP）否認涉案並譴責攻擊，省警方則稱有可靠情報指向該組織；總統札爾達里、總理夏立夫與內政部長納克維均予以譴責。事件發生前一天，巴國才空襲阿富汗境內據稱的 TTP 據點，喀布爾方面稱造成平民死亡並宣稱已報復，雙方邊境緊張持續升高。",
+    "en": "A suicide bomber set off explosives during funeral prayers in a village in the Bara area of Khyber district in Pakistan's northwestern Khyber Pakhtunkhwa province on December 24, and a provincial spokesperson said the death toll rose from an initial 18 to at least 27, with dozens wounded and taken to hospitals including in Peshawar. The Pakistani Taliban (TTP) denied involvement and condemned the attack, while provincial police said they had credible information pointing to the group; President Asif Ali Zardari, Prime Minister Shehbaz Sharif and Interior Minister Mohsin Naqvi all condemned it. The bombing came a day after Pakistan carried out air raids on what it called TTP hideouts in Afghanistan, which Kabul said killed civilians and answered with claimed reprisals, as cross-border tensions keep rising."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "半島電視台",
+      "en": "Al Jazeera"
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "荷蘭法院禁售Meta智慧眼鏡　憂偷拍",
+    "en": "Dutch court bans sales of Meta smart glasses over covert filming"
+   },
+   "body": {
+    "zh": "荷蘭阿姆斯特丹一家法院 24 日裁定，禁止在荷蘭銷售 Meta 智慧眼鏡，認為這類裝置讓使用者太容易在他人不知情下錄影，可能構成非法、系統性且大規模的隱私侵害。法院指出，眼鏡錄影時正面指示燈雖會閃爍，但設計不顯眼、提醒效果有限，並提到有報導指數百名女性在不知情下遭拍攝，影片後來被上傳社群媒體。據法新社報導，Meta 若未遵守，自 2027 年 1 月 18 日起每天將被罰 10 萬歐元，上限 1,000 萬歐元；本案由荷蘭在地團體以違反歐盟《一般資料保護規則》提告，德國消費者保護組織也表示將對 Meta 及雷朋製造商採取法律行動。",
+    "en": "An Amsterdam court ruled on December 24 that Meta's smart glasses may no longer be sold in the Netherlands, finding the devices make it too easy for wearers to film people without their knowledge and could amount to unlawful, systematic, large-scale privacy violations. The court said the front indicator light blinks during recording but is inconspicuous and of limited effect, citing reports that hundreds of women were filmed unknowingly and the footage later shared on social media. According to AFP, Meta faces fines of €100,000 a day from January 18, 2027, capped at €10 million, if it does not comply; the case was brought by Dutch groups arguing the glasses breach the EU's GDPR, and Germany's consumer protection federation said it will take legal action against Meta and the maker of Ray-Ban."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612250003.aspx"
+    },
+    {
+     "name": {
+      "zh": "NHK",
+      "en": "NHK"
+     },
+     "url": "https://news.web.nhk/newsweb/na/nd-20261225de97270"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "新加坡醫療集團疑遭駭　110萬人個資恐外洩",
+    "en": "Singapore health group hit by suspected hack; 1.1m records at risk"
+   },
+   "body": {
+    "zh": "新加坡公立醫療集團 NHG Health 與國家醫療科技機構 Synapxe 24 日發布聯合聲明，表示 NHG Health 系統疑遭運用 AI 工具的網路攻擊，約 110 萬人的姓名、聯絡方式、身分證號碼、年齡及慢性病相關行政代碼可能遭未經授權存取。Synapxe 表示，是在 22 日的安全威脅檢查中發現今年 8 月至 9 月間 3 起未經授權存取事件，調查仍在進行，並加強對外網路系統的檢查與防護。衛生部長王乙康說，目前沒有證據顯示資料遭竄改、銷毀、下載或竊取，也未收到勒索要求，並表示這可能又是攻擊者利用 AI 工具伺機尋找漏洞的案例。",
+    "en": "Singapore's public healthcare group NHG Health and national health-tech agency Synapxe said in a joint statement on December 24 that NHG Health's systems may have been hit by a cyberattack using AI tools, and that the names, contact details, national ID numbers, ages and chronic-disease administrative codes of about 1.1 million people may have been accessed without authorization. Synapxe said a security threat check on December 22 uncovered three unauthorized access incidents between August and September, that the investigation is ongoing and that checks and protections on internet-facing systems are being tightened. Health Minister Ong Ye Kung said there is so far no evidence that data were altered, destroyed, downloaded or stolen and no ransom demand has been received, adding it may be another case of attackers using AI tools to opportunistically hunt for weaknesses."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612250007.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "馬國元首諭令內閣留任　巫統堅持請辭",
+    "en": "Malaysian king orders cabinet to stay; UMNO insists on quitting"
+   },
+   "body": {
+    "zh": "馬來西亞最高元首蘇丹依布拉欣 24 日諭令全體部長與副部長留任，以維持政局穩定與施政延續，讓政府完成任期；王宮表示，首相安華已呈交有意辭職的部長與副部長名單。巫統秘書長阿斯拉夫發表聲明，強調 7 名部長與 5 名副部長已依聯邦憲法正式提交辭呈，不能再留在政府，巫統將與其他在野黨協商，並於 2027 年 1 月 9 日召開特別代表大會處理元首諭令。投資貿易及工業部長佐哈里則表示將遵從諭令、留任至政府任期結束；馬來西亞下屆大選須在 2028 年 2 月前舉行。",
+    "en": "Malaysia's King Sultan Ibrahim on December 24 ordered all ministers and deputy ministers to stay in office to preserve stability and continuity so the government can complete its term; the palace said Prime Minister Anwar Ibrahim had submitted a list of ministers and deputies intending to resign. UMNO secretary-general Asyraf Wajdi Dusuki said in a statement that 7 ministers and 5 deputy ministers had formally tendered resignations under the Federal Constitution and can no longer remain in government, adding that UMNO will negotiate with other opposition parties and hold a special delegates' congress on January 9, 2027 to address the decree. Investment, Trade and Industry Minister Johari Abdul Ghani said he will comply and stay until the government's term ends; Malaysia's next general election must be held by February 2028."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612240340.aspx"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "川普稱將簽晶片管制法　北京揚言反制",
+    "en": "Trump says he will sign chip-control bill; Beijing vows retaliation"
+   },
+   "body": {
+    "zh": "美國總統川普 24 日（美東時間，台北時間 25 日凌晨）接受 NBC 新聞電話訪問時表示，國會通過的晶片出口管制法案「可能引發許多問題」，但他會簽署，結束外界對他可能否決的揣測。這項《出口管制現代化法》參眾兩院均無異議通過，將進一步限制先進 AI 晶片與晶片製造設備銷往中國，並加強國會對商務部出口許可的監督；報導指出，法案可能衝擊超微、博通與艾司摩爾的銷售，並使美國與日本、荷蘭關係緊繃。中國駐美大使館表示，敦促美方停止將經貿科技問題政治化、武器化並停止推進立法，否則中方將堅決反制；美股 24 日尾盤晶片股因此承壓。",
+    "en": "US President Donald Trump said in a phone interview with NBC News on December 24 (US Eastern time; early December 25 in Taipei) that the chip export-control bill passed by Congress \"can cause lots of problems\" but he will sign it, ending speculation that he might veto it. The Export Controls Modernization Act, passed unanimously by both chambers, would further restrict sales of advanced AI chips and chipmaking equipment to China and increase congressional oversight of Commerce Department licensing; reports say it could hit sales at AMD, Broadcom and ASML and strain US ties with Japan and the Netherlands. China's embassy in the US urged Washington to stop politicizing and weaponizing trade and technology issues and halt the legislation, or China will firmly retaliate; chip stocks came under pressure late in the US session on December 24."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612250011.aspx"
+    },
+    {
+     "name": {
+      "zh": "Axios",
+      "en": "Axios"
+     },
+     "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "日本預算151.7兆圓創新高　今送內閣",
+    "en": "Japan's cabinet set to approve record ¥151.7 trillion budget"
+   },
+   "body": {
+    "zh": "NHK 報導，日本政府預定 25 日召開內閣會議，通過 2027 年度預算案，一般會計總額約 151.7 兆日圓，創歷史新高，新發行國債則壓在約 39.5 兆日圓。據報導，本年度預算為 122.3 兆日圓，稅收預估將創新高、接近 100 兆日圓，財務大臣片山皋月表示另有逾 12 兆日圓稅外收入，以及檢討政府基金後繳回的 3.5 兆日圓。首相高市早苗的政策包括為期兩年的食品消費稅減稅與強化軍備，內閣預定同日一併通過 5 年期的成長投資計畫。",
+    "en": "NHK reported that Japan's cabinet is set to approve the fiscal 2027 budget on December 25, with general-account spending of about ¥151.7 trillion, a record, while new government bond issuance is held to about ¥39.5 trillion. Reports say this year's budget was ¥122.3 trillion and tax revenue is projected at a record of nearly ¥100 trillion, while Finance Minister Satsuki Katayama said there will be over ¥12 trillion in non-tax revenue plus ¥3.5 trillion returned from a review of government funds. Prime Minister Sanae Takaichi's agenda includes a two-year cut to the consumption tax on food and a military build-up, and the cabinet is expected to approve a five-year growth investment plan the same day."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "NHK",
+      "en": "NHK"
+     },
+     "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225"
+    },
+    {
+     "name": {
+      "zh": "Yahoo 財經（Investing.com）",
+      "en": "Yahoo Finance (Investing.com)"
+     },
+     "url": "https://finance.yahoo.com/economy/policy/articles/japan-unveils-record-151-7-053446609.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "本田向日產提資本合作　日產股價一度飆14%",
+    "en": "Honda proposes capital tie-up with Nissan; Nissan shares jump"
+   },
+   "body": {
+    "zh": "NHK 24 日報導，本田已向正在重整的日產汽車提議深化合作，包括可能的資本合作，日產股價 24 日東京早盤一度大漲 14.55%，之後漲幅收斂。在此之前，路透與日經亞洲報導豐田曾向日產提議引擎合作並提供油電技術，但豐田否認考慮與日產進行資本合作。日產未證實個別洽談，僅表示正評估提升競爭力的各種可能；NHK 25 日報導指出，日產同時收到豐田與本田的合作提議，最大股東雷諾的態度也成為焦點。",
+    "en": "NHK reported on December 24 that Honda has approached Nissan, which is restructuring, about deeper cooperation including a possible capital tie-up, and Nissan shares jumped as much as 14.55% in early Tokyo trading that day before paring gains. Earlier, Reuters and Nikkei Asia reported that Toyota had approached Nissan on engine cooperation and hybrid technology, though Toyota denied considering a capital alliance. Nissan did not confirm any specific talks, saying only that it is studying various options to strengthen competitiveness; NHK reported on December 25 that Nissan has received partnership proposals from both Toyota and Honda, putting the stance of top shareholder Renault in focus."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "UrduPoint（路透）",
+      "en": "UrduPoint (Reuters)"
+     },
+     "url": "https://www.urdupoint.com/cars/news/honda-approaches-nissan-on-capital-tie-up-as-toyota-rules-out-stake-n1692.html"
+    },
+    {
+     "name": {
+      "zh": "NHK",
+      "en": "NHK"
+     },
+     "url": "https://news.web.nhk/newsweb/na/nd-20261225de97245"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "奧馳亞日菸提最終出價　帝國菸草傾向接受",
+    "en": "Imperial Brands leans to accept Altria-JT final offer"
+   },
+   "body": {
+    "zh": "英國帝國菸草 24 日表示，傾向接受美國奧馳亞與日本菸草產業聯手提出的第五次收購提案，若收到正式要約，董事會將一致建議股東接受。兩家公司 23 日提出每股 40 英鎊的「最終」出價，交易估值約 302 億英鎊，雙方談判期限已延長至 2027 年 1 月 15 日。帝國菸草旗下擁有大衛杜夫等品牌，執行長帕拉維奇尼表示條件反映公司的成長性與強勁現金流；若交易完成，將是約 10 年來最大的菸草併購案之一。",
+    "en": "Britain's Imperial Brands said on December 24 it is minded to accept a fifth takeover proposal from Altria of the US and Japan Tobacco, and that its board would unanimously recommend shareholders accept if a firm offer is made. The two companies made a \"final\" offer of £40 a share on December 23, valuing the deal at about £30.2 billion, and the deadline for talks has been extended to January 15, 2027. Imperial, which owns brands such as Davidoff, said through CEO Lukas Paravicini that the terms reflect its strength as a growing, cash-generative company; if completed, it would be one of the largest tobacco deals in about a decade."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612240341.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "比特幣一度漲逾6%　今逢百億美元選擇權到期",
+    "en": "Bitcoin jumps over 6% ahead of $10bn Christmas options expiry"
+   },
+   "body": {
+    "zh": "比特幣 24 日一度大漲逾 6%、逼近每枚 5 萬美元，為本週第二度單日漲幅超過 6%；Benzinga 指出，約 100 億美元的比特幣選擇權將於 25 日耶誕節到期，空方在到期前被迫回補推升價格。加密貨幣相關股同步走強，比特幣大戶 Strategy 股價 24 日收漲 7.3%、Coinbase 上漲 3.6%。即使近期反彈，比特幣今年以來跌幅仍超過 40%。",
+    "en": "Bitcoin rose as much as more than 6% on December 24 to near US$50,000, its second daily gain of over 6% this week; Benzinga said short sellers were forced to cover ahead of the expiry of about US$10 billion of bitcoin options on Christmas Day, December 25. Crypto-linked shares also rallied, with major bitcoin holder Strategy closing up 7.3% and Coinbase up 3.6% on December 24. Despite the recent rebound, bitcoin is still down more than 40% this year."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://udn.com/news/story/6811/9961588"
+    },
+    {
+     "name": {
+      "zh": "Benzinga",
+      "en": "Benzinga"
+     },
+     "url": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-24",
+   "close": 38040.02,
+   "change": 768.89,
+   "pct": 2.06,
+   "open": 37460.48,
+   "high": 38215.63,
+   "low": 37460.48,
+   "prev": 37271.13,
+   "turnover": {
+    "zh": "5,732.27 億元",
+    "en": "NT$573.2 billion"
+   },
+   "headline": {
+    "zh": "台股反彈769點　站回3萬8",
+    "en": "TAIEX rebounds 769, reclaims 38,000"
+   },
+   "body": {
+    "zh": "加權指數 24 日以 37,460.48 點開出，開盤即為當日最低，盤中最高來到 38,215.63 點，終場上漲 768.89 點（2.06%）收 38,040.02 點，收復前一日失守的 38,000 點。成交值降至 5,732.27 億元，為近一個月低點，上漲 665 家、下跌 329 家、平盤 116 家。台積電上漲 55 元（2.66%）收 2,120 元，台達電漲 4.55% 收 1,035 元，鴻海漲 2.51% 收 225 元，欣興漲 5.45%、奇鋐盤中漲近 10%，聯發科僅小漲 5 元收 3,515 元，股王信驊則再跌逾 9% 收 9,650 元、跌破萬元。前一晚美股四大指數收紅、輝達反彈，美中貿易休戰延長半年至 2027 年 7 月 10 日，帶動權值股回升；適逢外資耶誕假期與國內連假前夕，成交量萎縮。櫃買指數僅上漲 0.28 點（0.10%）收 290.22 點。台股 25 日行憲紀念日休市，28 日恢復交易。",
+    "en": "The TAIEX opened at its intraday low of 37,460.48 on December 24, rose as high as 38,215.63 and closed up 768.89 points (2.06%) at 38,040.02, reclaiming the 38,000 level lost the previous day. Turnover shrank to NT$573.2 billion, a one-month low, with 665 stocks up, 329 down and 116 unchanged. TSMC gained NT$55 (2.66%) to NT$2,120, Delta Electronics rose 4.55% to NT$1,035, Hon Hai 2.51% to NT$225 and Unimicron 5.45%, while Auras rose nearly 10% intraday; MediaTek edged up just NT$5 to NT$3,515, and top-priced Aspeed fell more than 9% to NT$9,650, below NT$10,000. Gains in all major US indexes overnight, a rebound in Nvidia and the six-month extension of the US-China trade truce to July 10, 2027 lifted heavyweights, while volume thinned with foreign investors on Christmas break and a local long weekend ahead. The TPEx index rose just 0.28 points (0.10%) to 290.22. Taiwan's market is closed on December 25 for Constitution Day and reopens on December 28."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": 252.99
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": -27.09
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": 20.69
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": 246.59,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資買超 252.99 億元，投信賣超 27.09 億元、連 3 日賣超，自營商買超 20.69 億元，三大法人合計買超 246.59 億元。",
+    "en": "Foreign investors bought a net NT$25.30 billion, investment trusts sold NT$2.71 billion for a third straight day of net selling, and dealers bought NT$2.07 billion, for a combined net purchase of NT$24.66 billion."
+   },
+   "otc": {
+    "close": 290.22,
+    "change": 0.28,
+    "pct": 0.1
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612240145.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612240187.aspx"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://udn.com/news/story/7251/9960254"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/7251/9960455"
+    },
+    {
+     "name": {
+      "zh": "方格子",
+      "en": "Vocus"
+     },
+     "url": "https://vocus.cc/article/6b2cda11fd8978000101cfe1"
+    },
+    {
+     "name": {
+      "zh": "中央社（華視轉載）",
+      "en": "CNA via CTS"
+     },
+     "url": "https://news.cts.com.tw/cna/money/202612/202612243115446.html"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-24",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 50539.15,
+     "change": 432.69,
+     "pct": 0.86
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7430.93,
+     "change": 52.49,
+     "pct": 0.71
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 25187.15,
+     "change": 158.19,
+     "pct": 0.63
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9743.25,
+     "change": -88.01,
+     "pct": -0.9
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 348.11,
+     "change": -1.74,
+     "pct": -0.5
+    }
+   ],
+   "headline": {
+    "zh": "美股平安夜收紅　川普將簽晶片法壓抑費半",
+    "en": "US stocks gain on Christmas Eve; chip bill weighs on SOX"
+   },
+   "body": {
+    "zh": "美股 24 日平安夜提前於美東下午 1 時收盤，道瓊上漲 432.69 點（0.86%）收 50,539.15 點，標普 500 上漲 52.49 點（0.71%）收 7,430.93 點，那指上漲 158.19 點（0.63%）收 25,187.15 點。美中貿易休戰延長半年、耶誕行情期待支撐大型股，微軟漲 1.4%、輝達漲 0.7%、Anthropic 漲 2.7%，通訊服務類股漲 1.2%；但川普表示將簽署晶片出口管制法案，引發中國報復疑慮，晶片股尾盤走弱，費城半導體指數下跌 88.01 點（0.90%）收 9,743.25 點，邁威爾跌 2.4%、超微跌 1.3%、美光跌 1.4%。台積電 ADR 下跌 1.74 美元（0.50%）收 348.11 美元；稀土概念股因市場憂中方限制出口而走高。美國 10 年期公債殖利率約 5.03%，布蘭特原油跌 0.4% 收每桶 90.26 美元；美股 25 日耶誕節休市。",
+    "en": "US stocks closed early at 1 p.m. Eastern time on Christmas Eve, December 24: the Dow rose 432.69 points (0.86%) to 50,539.15, the S&P 500 gained 52.49 points (0.71%) to 7,430.93 and the Nasdaq added 158.19 points (0.63%) to 25,187.15. The extended US-China trade truce and hopes for a year-end rally supported large caps, with Microsoft up 1.4%, Nvidia 0.7% and Anthropic 2.7%, and communication services up 1.2%; but Trump's statement that he will sign the chip export-control bill raised fears of Chinese retaliation and chip stocks weakened late, with the SOX falling 88.01 points (0.90%) to 9,743.25, Marvell down 2.4%, AMD 1.3% and Micron 1.4%. The TSMC ADR fell US$1.74 (0.50%) to US$348.11, while rare-earth stocks rose on worries China could restrict exports. The 10-year Treasury yield was about 5.03% and Brent crude fell 0.4% to US$90.26 a barrel; US markets are closed on December 25 for Christmas."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://udn.com/news/story/6811/9961588"
+    },
+    {
+     "name": {
+      "zh": "Beloud",
+      "en": "Beloud"
+     },
+     "url": "https://www.beloud.com/news/154091432"
+    },
+    {
+     "name": {
+      "zh": "世界日報",
+      "en": "World Journal"
+     },
+     "url": "https://worldjournal.com/wj/story/121477/9961503"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/25（五）",
+     "en": "Dec 25 (Fri)"
+    },
+    "text": {
+     "zh": "台股行憲紀念日休市，28 日（一）恢復交易",
+     "en": "Taiwan stock market closed for Constitution Day; trading resumes Dec 28 (Mon)"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/25（五）",
+     "en": "Dec 25 (Fri)"
+    },
+    "text": {
+     "zh": "美國股市耶誕節休市",
+     "en": "US stock markets closed for Christmas"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/25（五）",
+     "en": "Dec 25 (Fri)"
+    },
+    "text": {
+     "zh": "日本內閣會議預定通過 2027 年度預算案",
+     "en": "Japan's cabinet expected to approve the fiscal 2027 budget"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/25（五）",
+     "en": "Dec 25 (Fri)"
+    },
+    "text": {
+     "zh": "約 100 億美元比特幣選擇權到期",
+     "en": "About US$10 billion of bitcoin options expire"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "TVBS 新聞",
+     "en": "TVBS News"
+    },
+    "url": "https://news.tvbs.com.tw/life/4063058"
+   },
+   {
+    "name": {
+     "zh": "Benzinga",
+     "en": "Benzinga"
+    },
+    "url": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally"
+   },
+   {
+    "name": {
+     "zh": "NHK",
+     "en": "NHK"
+    },
+    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-18",
+     38437.38
+    ],
+    [
+     "2026-12-21",
+     39520.69
+    ],
+    [
+     "2026-12-22",
+     38667.49
+    ],
+    [
+     "2026-12-23",
+     37271.13
+    ],
+    [
+     "2026-12-24",
+     38040.02
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-18",
+     24888.18
+    ],
+    [
+     "2026-12-21",
+     25017.28
+    ],
+    [
+     "2026-12-22",
+     24745.98
+    ],
+    [
+     "2026-12-23",
+     25028.96
+    ],
+    [
+     "2026-12-24",
+     25187.15
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-18",
+     10194.41
+    ],
+    [
+     "2026-12-21",
+     10125.62
+    ],
+    [
+     "2026-12-22",
+     9662.64
+    ],
+    [
+     "2026-12-23",
+     9831.27
+    ],
+    [
+     "2026-12-24",
+     9743.25
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612180145.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6698439"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612210111.aspx"
+   },
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Nextapple"
+    },
+    "url": "https://news.nextapple.com/finance/20261222/B12936FFC2BF768E3758F225BD0527DD"
+   },
+   {
+    "name": {
+     "zh": "中央社（華視轉載）",
+     "en": "CNA via CTS"
+    },
+    "url": "https://news.cts.com.tw/cna/money/202612/202612223114583.html"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/123398/9956793"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612230151.aspx"
+   },
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Nextapple"
+    },
+    "url": "https://news.nextapple.com/finance/20261224/4F0AFD6C8C30DBB71C411FD07509D2E7"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612240145.aspx"
+   },
+   {
+    "name": {
+     "zh": "Beloud",
+     "en": "Beloud"
+    },
+    "url": "https://www.beloud.com/news/154091432"
+   }
+  ]
+ }
+}
