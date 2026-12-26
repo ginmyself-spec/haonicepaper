@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-25",
+ "latest": "2026-12-26",
  "days": [
+  {
+   "date": "2026-12-26",
+   "summary": {
+    "zh": "停火甫結束基輔遭飛彈襲；宏國完成復交評估",
+    "en": "Missiles hit Kyiv as truce ends; Honduras weighs Taiwan ties"
+   }
+  },
   {
    "date": "2026-12-25",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "伊朗稱荷莫茲4油輪起火；美指俄策動塞國爆炸",
     "en": "Iran: 4 tankers ablaze in Hormuz; US links Russia to Serbia blast"
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "summary": {
-    "zh": "川普會李在明揚言撤軍；美股連3漲",
-    "en": "Trump warns Lee of troop exit; US stocks up 3rd day"
    }
   }
  ]

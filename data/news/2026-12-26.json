@@ -1,0 +1,774 @@
+{
+ "date": "2026-12-26",
+ "updated": "2026-12-26T08:05:52+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "停火甫結束基輔遭飛彈襲；宏國完成復交評估",
+  "en": "Missiles hit Kyiv as truce ends; Honduras weighs Taiwan ties"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "耶誕停火結束一小時　基輔傳飛彈爆炸",
+    "en": "Blasts hit Kyiv an hour after Christmas truce ends"
+   },
+   "body": {
+    "zh": "美方斡旋的俄烏 48 小時耶誕停火於基輔時間 25 日晚間 11 時 1 分（台北時間 26 日清晨 5 時 1 分）結束，約一小時後的 26 日凌晨，基輔響起飛彈空襲警報並傳出至少兩聲爆炸，市長克里契科呼籲市民留在避難處，目前尚無傷亡或損害報告。停火期間大規模攻擊明顯減少，但雙方互控違約：烏方稱俄軍空襲在頓內次克造成 2 人死亡，俄國國防部則稱烏軍違規 3,556 次、多為無人機攻擊。澤倫斯基與英、法、德、義、波蘭及歐盟領袖聯合呼籲延長停火，克宮則表示普丁未收到任何具體的延長提議；雙方另已同意在新年與東正教耶誕節前後各再停火兩天。",
+    "en": "The US-brokered 48-hour Russia-Ukraine Christmas truce ended at 11:01 p.m. Kyiv time on December 25 (5:01 a.m. on December 26 in Taipei), and about an hour later, in the early hours of December 26, missile air-raid sirens sounded in Kyiv and at least two explosions were heard; Mayor Vitali Klitschko told residents to stay in shelters, and no casualties or damage were immediately reported. Large-scale attacks fell sharply during the truce, but each side accused the other of breaches: Ukraine said Russian strikes killed two people in Donetsk, while Russia's defence ministry counted 3,556 Ukrainian violations, mostly drone attacks. Volodymyr Zelensky and the leaders of Britain, France, Germany, Italy, Poland and the EU jointly called for the ceasefire to be extended, while the Kremlin said Vladimir Putin had received no concrete proposal to prolong it; the two sides have also agreed to two more two-day truces around New Year and Orthodox Christmas."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612260007.aspx"
+    },
+    {
+     "name": {
+      "zh": "基輔獨立報",
+      "en": "Kyiv Independent"
+     },
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "name": {
+      "zh": "法新社（CP24 轉載）",
+      "en": "AFP via CP24"
+     },
+     "url": "https://www.cp24.com/news/world/2026/12/25/russian-missiles-target-kyiv-after-christmas-truce-ends/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "沙國外海油輪遭擊中　伊朗揚言毀美AI設施",
+    "en": "Tanker hit off Saudi coast; Iran threatens US AI sites"
+   },
+   "body": {
+    "zh": "英國海事貿易行動辦公室（UKMTO）表示，25 日一艘油輪在沙烏地阿拉伯朱拜勒東北方約 66 浬處遭不明投射物擊中起火，火勢已撲滅、船員均安，目前無人宣稱犯案。同日伊朗革命衛隊發言人莫赫比在德黑蘭記者會上警告，若美國恢復攻擊伊朗，將把美方在中東的 AI 基礎設施「化為灰燼」，並稱區域石油與天然氣生產將陷入停擺。波灣航運本週接連遇襲，24 日一艘尼加拉瓜籍油輪在阿曼外海遭擊中，船上 13 名印度籍船員中 3 人受傷、2 人失蹤；伊朗革命衛隊海軍則稱有 4 艘油輪在荷莫茲海峽附近觸雷起火，個別事件的責任歸屬尚未獲獨立證實。",
+    "en": "The UK Maritime Trade Operations (UKMTO) said a tanker was struck by an unknown projectile and caught fire about 66 nautical miles northeast of Jubail, Saudi Arabia, on December 25; the fire was put out, the crew is safe and no one has claimed responsibility. The same day, Revolutionary Guards spokesman Hossein Mohebbi warned at a Tehran news conference that if the US resumes attacks on Iran, US AI infrastructure in the Middle East would be turned 'into ashes,' and said regional oil and gas output would be halted. Gulf shipping has been hit repeatedly this week: on December 24 a Nicaragua-flagged tanker was struck off Oman, leaving three of its 13 Indian crew injured and two missing, and the Guards' navy said four tankers hit mines and caught fire near the Strait of Hormuz; responsibility for individual incidents has not been independently established."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中東之眼",
+      "en": "Middle East Eye"
+     },
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says"
+    },
+    {
+     "name": {
+      "zh": "Türkiye Today",
+      "en": "Türkiye Today"
+     },
+     "url": "https://www.turkiyetoday.com/region/unidentified-projectile-sets-tanker-ablaze-off-saudi-arabias-jubail-coast-3235250"
+    },
+    {
+     "name": {
+      "zh": "Türkiye Today",
+      "en": "Türkiye Today"
+     },
+     "url": "https://www.turkiyetoday.com/region/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244"
+    },
+    {
+     "name": {
+      "zh": "民視新聞",
+      "en": "FTV News"
+     },
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C25W0527"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "宏國完成與台復交評估　交總統拍板",
+    "en": "Honduras finishes review of restoring Taiwan ties"
+   },
+   "body": {
+    "zh": "宏都拉斯外交部長阿奎洛 25 日表示，外交部已完成與台灣恢復邦交可能性的評估，從政治、經貿等面向分析後，已送交總統阿斯夫拉作為決策參考。國會議長贊布拉諾稱台灣是友好國家，表示多數議員支持恢復邦交，但決定權在總統而非國會；國會本月已通過成立宏台友好合作小組，成員預計 2027 年初正式訪台。我國外交部 25 日晚間回應，尊重宏國政府的評估與決定，願在既有基礎上持續推動雙方交流合作。宏都拉斯前總統卡蕬楚於 2023 年與台灣斷交、改與北京建交。",
+    "en": "Honduran Foreign Minister Mireya Agüero said on December 25 that her ministry has finished assessing the possibility of restoring diplomatic relations with Taiwan, weighing political, trade and economic factors, and has passed the analysis to President Nasry Asfura to inform his decision. Congress President Tomás Zambrano called Taiwan a friendly country and said most lawmakers back restoring ties, though the decision rests with the president rather than Congress; Congress this month approved a Honduras-Taiwan friendship and cooperation group whose members are expected to make an official visit to Taiwan in early 2027. Taiwan's foreign ministry said on the evening of December 25 that it respects the Honduran government's assessment and decision and is willing to keep building exchanges and cooperation. Former President Xiomara Castro cut ties with Taiwan in 2023 and established relations with Beijing."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社（華視轉載）",
+      "en": "CNA via CTS"
+     },
+     "url": "https://news.cts.com.tw/cna/politics/202612/202612253115926.html"
+    },
+    {
+     "name": {
+      "zh": "聯合報",
+      "en": "United Daily News"
+     },
+     "url": "https://udn.com/news/story/6809/9962883"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/6656/9962684"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "奈及利亞傳發米釀踩踏　至少19死",
+    "en": "Nigeria crush over rumored rice handout kills 19"
+   },
+   "body": {
+    "zh": "奈及利亞南部十字河州首府卡拉巴爾 24 日因傳出將發放耶誕節白米，大批民眾湧入當地支持總統提努布連任的青年組織據點而發生踩踏，警方 25 日證實至少 19 人死亡，多數為女性，另有 12 人受傷。警方表示現場其實並未發放白米，事故原因仍在調查；該組織則稱場地遭借用，並非活動主辦者。國際特赦組織奈及利亞分部呼籲立即調查，並指出 2023 年 5 月以來全國已有逾 180 人死於發米踩踏事件。",
+    "en": "A crush on December 24 at the premises of a youth group backing President Bola Tinubu's re-election in Calabar, capital of Nigeria's southern Cross River State, followed word of a Christmas rice distribution, and police confirmed on December 25 that at least 19 people died, most of them women, and 12 were injured. Police said no rice was actually being handed out and the cause is under investigation, while the group said its premises were used but it did not organise the event. Amnesty International Nigeria called for an immediate inquiry, saying more than 180 people have died in rice-sharing stampedes nationwide since May 2023."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "半島電視台",
+      "en": "Al Jazeera"
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "日本個人編號網站遭駭　30萬人個資恐外洩",
+    "en": "Japan's My Number portal hacked; 300,000 may be exposed"
+   },
+   "body": {
+    "zh": "日本數位廳 25 日表示，供民眾辦理行政手續的「Myna Portal」（個人編號入口網站）遭未經授權存取，約 30 萬人的姓名與地址可能外洩，其中約 9,000 人的個人編號與約 1.1 萬人的銀行帳號也可能外流，資料疑似來自向地方政府提出但未完成的申請；目前未確認有二次損害，部分服務已暫停，數位大臣古川俊治表示政府嚴肅看待。南韓關稅廳同日也表示，旅客申報系統疑遭運用 AI 的駭客攻擊，約 86 萬名旅客的姓名、出生日期與部分護照號碼恐外洩，異常存取已於 22 日被發現。",
+    "en": "Japan's Digital Agency said on December 25 that unauthorized access to Mynaportal, the online portal for government procedures, may have exposed the names and addresses of about 300,000 people, including My Number IDs for about 9,000 and bank account numbers for about 11,000, with the data believed to come from incomplete applications filed with local governments; no secondary damage has been confirmed, some services have been suspended, and Digital Minister Toshiharu Furukawa said the government takes the incident very seriously. South Korea's customs service said the same day that a suspected AI-assisted hack of its traveler declaration system may have exposed the names, birth dates and partial passport numbers of about 860,000 travelers, after abnormal access was detected on December 22."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "NHK",
+      "en": "NHK"
+     },
+     "url": "https://news.web.nhk/newsweb/na/nd-20261225de97443"
+    },
+    {
+     "name": {
+      "zh": "時事通信（Nippon.com 轉載）",
+      "en": "Jiji via Nippon.com"
+     },
+     "url": "https://www.nippon.com/en/articles/-/59548"
+    },
+    {
+     "name": {
+      "zh": "台北時報",
+      "en": "Taipei Times"
+     },
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/26/2003870136"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "東北亞強烈寒流　東京午後可能飄雪",
+    "en": "Cold wave grips Northeast Asia; Tokyo may see snow"
+   },
+   "body": {
+    "zh": "日本今冬最強寒流 26 日來襲，東京與關東南部平地 26 日午後至入夜可能短暫降雪或霰，日本海側則有大雪，部分地區至 27 日傍晚的 48 小時累積雪量可能達約 100 公分，北海道與東北也有暴風雪。寒流適逢日本年末返鄉潮，專家建議出行前留意天氣與交通資訊，必要時調整出發時間或路線。南韓首爾 26 日早晨體感溫度降至攝氏零下 18 度，全國發布寒流特報，西海岸預報最多降雪 20 公分。",
+    "en": "Japan's strongest cold wave of the winter arrived on December 26, with brief snow or graupel possible on the plains of Tokyo and southern Kanto from the afternoon into the evening, heavy snow on the Sea of Japan coast, where some areas could get about 100 cm in the 48 hours to the evening of December 27, and blizzards in Hokkaido and Tohoku. The cold coincides with the year-end travel rush, and experts advised checking weather and transport updates and adjusting departure times or routes if needed. In South Korea, the morning wind chill in Seoul fell to minus 18°C on December 26, cold-wave warnings were issued nationwide, and up to 20 cm of snow was forecast for the west coast."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612250173.aspx"
+    },
+    {
+     "name": {
+      "zh": "SBS 新聞",
+      "en": "SBS News"
+     },
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910145"
+    },
+    {
+     "name": {
+      "zh": "NHK",
+      "en": "NHK"
+     },
+     "url": "https://news.web.nhk/newsweb/na/nd-20261226de97921"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "陳立白：DRAM缺到2030　憂晶片管制反噬",
+    "en": "ADATA chief sees DRAM shortage to 2030, warns on chip curbs"
+   },
+   "body": {
+    "zh": "威剛董事長陳立白 25 日表示，記憶體原廠已與客戶簽訂延伸至 2030 年的長約，DRAM 缺貨將延續到 2030 年，除 AI 外，低軌衛星與機器人帶動的需求可能被低估；他指出大型雲端服務業者並未減少需求，DDR5 供給仍緊，威剛規劃採購 100 單位僅能拿到約 50 至 60 單位，其中低功耗 DDR5 最缺。對美國擴大晶片出口管制，他認為短期將干擾中國 AI 供應鏈、使 GPU 難以取得，對記憶體市場的衝擊最多約兩個月，但可能加速中國科技自主，形容恐成傷己較深的「反向七傷拳」。他也對記憶體廠可能主動減產的說法存疑。",
+    "en": "ADATA Chairman Peter Chen said on December 25 that memory makers have signed long-term contracts running to 2030, so the DRAM shortage will last until then, and that demand from low-Earth-orbit satellites and robotics, on top of AI, may be underestimated; he said large cloud providers have not cut demand and DDR5 supply remains tight, with ADATA able to obtain only about 50 to 60 units for every 100 it plans to buy, and low-power DDR5 the scarcest. On wider US chip export controls, he said they would disrupt China's AI supply chain and make GPUs hard to get in the short term, with an impact on the memory market of at most about two months, but could speed China's push for tech self-reliance, likening the policy to a martial-arts move that hurts the user more than the target. He was also skeptical of reports that memory makers might cut output voluntarily."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "工商時報",
+      "en": "Commercial Times"
+     },
+     "url": "https://www.ctee.com.tw/news/20261226700039-439901"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/7240/9962517"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "東京核心CPI升至3.1%　日股收跌",
+    "en": "Tokyo core CPI hits 3.1%; Nikkei slips"
+   },
+   "body": {
+    "zh": "日本 25 日公布，12 月東京 23 區核心消費者物價指數（不含生鮮食品）年增 3.1%，高於 11 月的 2.8%，主因電費與都市燃氣分別上漲 11.6% 與 18.5%，不含生鮮食品與能源的指數年增 2.6%；同日公布的 11 月失業率為 2.5%，較前月上升 0.1 個百分點。日本央行已於 18 日將政策利率調升至約 1.5%。東京股市 25 日交投清淡，日經 225 指數下跌 370.35 點（0.61%）收 60,245.04 點，東證指數跌 0.37%，軟銀集團、愛德萬測試與東京威力科創等半導體相關股跟隨前一晚費半跌勢走低。",
+    "en": "Japan reported on December 25 that core consumer prices in Tokyo's 23 wards, excluding fresh food, rose 3.1% year on year in December, up from 2.8% in November, driven by 11.6% and 18.5% increases in electricity and city gas, while the index excluding fresh food and energy rose 2.6%; November unemployment, released the same day, was 2.5%, up 0.1 percentage point from the previous month. The Bank of Japan raised its policy rate to about 1.5% on December 18. In thin holiday trading on December 25, the Nikkei 225 fell 370.35 points (0.61%) to 60,245.04 and the TOPIX lost 0.37%, with chip-related names such as SoftBank Group, Advantest and Tokyo Electron following the previous night's drop in the SOX."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "Trend and Ticker",
+      "en": "Trend and Ticker"
+     },
+     "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-25/tokyo-core-inflation-3-1-percent-electricity-gas"
+    },
+    {
+     "name": {
+      "zh": "NHK",
+      "en": "NHK"
+     },
+     "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287"
+    },
+    {
+     "name": {
+      "zh": "中時新聞網",
+      "en": "China Times"
+     },
+     "url": "https://www.chinatimes.com/realtimenews/20261225002384-260410"
+    },
+    {
+     "name": {
+      "zh": "21 財經",
+      "en": "21st Century Business Herald"
+     },
+     "url": "https://m.21jingji.com/article/20261225/herald/cb8e12728ff725e1f7763676cfecfcca.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "日預算151.6兆圓拍板　連3年創新高",
+    "en": "Japan approves record ¥151.66 trillion budget"
+   },
+   "body": {
+    "zh": "日本內閣 25 日通過 2027 年度預算案，一般會計總額 151 兆 6,587 億日圓，連續 3 年創歷史新高，主要因新設「強大富足日本」投資框架等項目推升規模。稅收預估略高於 99 兆日圓，同樣創紀錄，新發行國債約 39.5 兆日圓。預算案將送交國會審議。",
+    "en": "Japan's cabinet approved the fiscal 2027 budget on December 25, with general-account spending of ¥151.6587 trillion, a record for a third straight year, boosted by items including a new investment framework for a 'strong and prosperous Japan.' Tax revenue is projected at just over ¥99 trillion, also a record, and new government bond issuance at about ¥39.5 trillion. The draft now goes to the Diet for deliberation."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "NHK",
+      "en": "NHK"
+     },
+     "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287"
+    },
+    {
+     "name": {
+      "zh": "讀賣新聞（Yahoo 轉載）",
+      "en": "Yomiuri via Yahoo Japan"
+     },
+     "url": "https://news.yahoo.co.jp/articles/3a2f49cfd1c889ba97bc31dfb7b884ec41dce61e"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "陸財政工作會議　2027年擴大支出規模",
+    "en": "China vows bigger fiscal spending in 2027"
+   },
+   "body": {
+    "zh": "中國全國財政工作會議 24 至 25 日在北京召開，財政部長藍佛安表示，2027 年將實施更加積極有效的財政政策，擴大支出規模以支撐經濟成長，更合理分配新增地方政府債務額度，並加大對地方的轉移支付。會議列出十項重點工作，包括擴大內需、化解地方隱性債務、保障基層「三保」，以及加強就業、托育補貼、養老金與長期照護等民生投入。財政部指出，今年約 6 兆元人民幣的隱性債務置換債券已大致發行完畢，平均利率下降逾 2.5 個百分點，並已發放近 1,000 億元托育補貼。",
+    "en": "China's national fiscal work conference was held in Beijing on December 24-25, where Finance Minister Lan Fo'an said fiscal policy in 2027 will be 'more proactive and effective,' with a larger spending scale to support growth, more careful allocation of new local-government debt quotas and bigger transfers to local governments. The meeting listed ten priorities, including expanding domestic demand, resolving hidden local debt, safeguarding basic grassroots spending, and more investment in jobs, childcare subsidies, pensions and long-term care. The ministry said about 6 trillion yuan of hidden-debt swap bonds have been largely issued this year, cutting average interest costs by more than 2.5 percentage points, and nearly 100 billion yuan in childcare subsidies has been paid out."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中國財政部",
+      "en": "China Ministry of Finance"
+     },
+     "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm"
+    },
+    {
+     "name": {
+      "zh": "21 財經",
+      "en": "21st Century Business Herald"
+     },
+     "url": "https://m.21jingji.com/article/20261225/herald/5a848f09df37ec56e20ac985437f00b3.html"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "荷莫茲日通量僅戰前七成　航運事件183起",
+    "en": "Hormuz flows at 70% of prewar; 183 shipping incidents"
+   },
+   "body": {
+    "zh": "據《The National》25 日報導，國際海事組織統計截至 24 日，荷莫茲海峽 3 月以來已發生 183 起航運事件，造成 30 名船員傷亡；Kpler 數據顯示，截至 22 日的 7 天海峽原油日均通過量約 1,190 萬桶，約為戰前每日 1,710 萬桶的七成。Energy Aspects 分析師指出，川普淡化立即對伊朗動武後，油價吐回部分地緣風險溢價，但胡塞組織揚言再攻擊沙國能源設施與海峽周邊航運攻擊仍是潛在供給風險；國際油市 25 日耶誕節休市。歐洲方面，歐盟天然氣庫存不到 56%，為同期最低紀錄，卡達已將對義大利 Edison 的不可抗力延長至明年 5 月初。",
+    "en": "The National reported on December 25 that the International Maritime Organization has recorded 183 shipping incidents in the Strait of Hormuz since March as of December 24, with 30 seafarer casualties, while Kpler data showed crude transits averaged about 11.9 million barrels a day in the seven days to December 22, roughly 70% of the prewar 17.1 million. An Energy Aspects analyst said oil gave back some geopolitical risk premium after Trump played down imminent military action against Iran, but Houthi threats against Saudi energy sites and ongoing attacks on shipping around the strait remain latent supply risks; oil markets were closed on December 25 for Christmas. In Europe, EU gas storage is below 56% full, a record low for the time of year, and Qatar has extended force majeure for Italy's Edison until early May."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "The National",
+      "en": "The National"
+     },
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+    },
+    {
+     "name": {
+      "zh": "gCaptain",
+      "en": "gCaptain"
+     },
+     "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-24",
+   "close": 38040.02,
+   "change": 768.89,
+   "pct": 2.06,
+   "open": 37460.48,
+   "high": 38215.63,
+   "low": 37460.48,
+   "prev": 37271.13,
+   "turnover": {
+    "zh": "5,732.27 億元",
+    "en": "NT$573.2 billion"
+   },
+   "headline": {
+    "zh": "台股反彈769點　站回3萬8",
+    "en": "TAIEX rebounds 769, reclaims 38,000"
+   },
+   "body": {
+    "zh": "加權指數 24 日以 37,460.48 點開出，開盤即為當日最低，盤中最高來到 38,215.63 點，終場上漲 768.89 點（2.06%）收 38,040.02 點，收復前一日失守的 38,000 點。成交值降至 5,732.27 億元，為近一個月低點，上漲 665 家、下跌 329 家、平盤 116 家。台積電上漲 55 元（2.66%）收 2,120 元，台達電漲 4.55% 收 1,035 元，鴻海漲 2.51% 收 225 元，欣興漲 5.45%、奇鋐盤中漲近 10%，聯發科僅小漲 5 元收 3,515 元，股王信驊則再跌逾 9% 收 9,650 元、跌破萬元。前一晚美股四大指數收紅、輝達反彈，美中貿易休戰延長半年至 2027 年 7 月 10 日，帶動權值股回升；適逢外資耶誕假期與國內連假前夕，成交量萎縮。櫃買指數僅上漲 0.28 點（0.10%）收 290.22 點。台股 25 日行憲紀念日休市，28 日恢復交易。",
+    "en": "The TAIEX opened at its intraday low of 37,460.48 on December 24, rose as high as 38,215.63 and closed up 768.89 points (2.06%) at 38,040.02, reclaiming the 38,000 level lost the previous day. Turnover shrank to NT$573.2 billion, a one-month low, with 665 stocks up, 329 down and 116 unchanged. TSMC gained NT$55 (2.66%) to NT$2,120, Delta Electronics rose 4.55% to NT$1,035, Hon Hai 2.51% to NT$225 and Unimicron 5.45%, while Auras rose nearly 10% intraday; MediaTek edged up just NT$5 to NT$3,515, and top-priced Aspeed fell more than 9% to NT$9,650, below NT$10,000. Gains in all major US indexes overnight, a rebound in Nvidia and the six-month extension of the US-China trade truce to July 10, 2027 lifted heavyweights, while volume thinned with foreign investors on Christmas break and a local long weekend ahead. The TPEx index rose just 0.28 points (0.10%) to 290.22. Taiwan's market is closed on December 25 for Constitution Day and reopens on December 28."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": 252.99
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": -27.09
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": 20.69
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": 246.59,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資買超 252.99 億元，投信賣超 27.09 億元、連 3 日賣超，自營商買超 20.69 億元，三大法人合計買超 246.59 億元。",
+    "en": "Foreign investors bought a net NT$25.30 billion, investment trusts sold NT$2.71 billion for a third straight day of net selling, and dealers bought NT$2.07 billion, for a combined net purchase of NT$24.66 billion."
+   },
+   "otc": {
+    "close": 290.22,
+    "change": 0.28,
+    "pct": 0.1
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612240145.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612240187.aspx"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://udn.com/news/story/7251/9960254"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/7251/9960455"
+    },
+    {
+     "name": {
+      "zh": "方格子",
+      "en": "Vocus"
+     },
+     "url": "https://vocus.cc/article/6b2cda11fd8978000101cfe1"
+    },
+    {
+     "name": {
+      "zh": "中央社（華視轉載）",
+      "en": "CNA via CTS"
+     },
+     "url": "https://news.cts.com.tw/cna/money/202612/202612243115446.html"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6703878"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-24",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 50539.15,
+     "change": 432.69,
+     "pct": 0.86
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7430.93,
+     "change": 52.49,
+     "pct": 0.71
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 25187.15,
+     "change": 158.19,
+     "pct": 0.63
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9743.25,
+     "change": -88.01,
+     "pct": -0.9
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 348.11,
+     "change": -1.74,
+     "pct": -0.5
+    }
+   ],
+   "headline": {
+    "zh": "美股平安夜收紅　川普將簽晶片法壓抑費半",
+    "en": "US stocks gain on Christmas Eve; chip bill weighs on SOX"
+   },
+   "body": {
+    "zh": "美股 24 日平安夜提前於美東下午 1 時收盤，道瓊上漲 432.69 點（0.86%）收 50,539.15 點，標普 500 上漲 52.49 點（0.71%）收 7,430.93 點，那指上漲 158.19 點（0.63%）收 25,187.15 點。美中貿易休戰延長半年、耶誕行情期待支撐大型股，微軟漲 1.4%、輝達漲 0.7%、Anthropic 漲 2.7%，通訊服務類股漲 1.2%；但川普表示將簽署晶片出口管制法案，引發中國報復疑慮，晶片股尾盤走弱，費城半導體指數下跌 88.01 點（0.90%）收 9,743.25 點，邁威爾跌 2.4%、超微跌 1.3%、美光跌 1.4%。台積電 ADR 下跌 1.74 美元（0.50%）收 348.11 美元；稀土概念股因市場憂中方限制出口而走高。美國 10 年期公債殖利率約 5.03%，布蘭特原油跌 0.4% 收每桶 90.26 美元；美股 25 日耶誕節休市。",
+    "en": "US stocks closed early at 1 p.m. Eastern time on Christmas Eve, December 24: the Dow rose 432.69 points (0.86%) to 50,539.15, the S&P 500 gained 52.49 points (0.71%) to 7,430.93 and the Nasdaq added 158.19 points (0.63%) to 25,187.15. The extended US-China trade truce and hopes for a year-end rally supported large caps, with Microsoft up 1.4%, Nvidia 0.7% and Anthropic 2.7%, and communication services up 1.2%; but Trump's statement that he will sign the chip export-control bill raised fears of Chinese retaliation and chip stocks weakened late, with the SOX falling 88.01 points (0.90%) to 9,743.25, Marvell down 2.4%, AMD 1.3% and Micron 1.4%. The TSMC ADR fell US$1.74 (0.50%) to US$348.11, while rare-earth stocks rose on worries China could restrict exports. The 10-year Treasury yield was about 5.03% and Brent crude fell 0.4% to US$90.26 a barrel; US markets are closed on December 25 for Christmas."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://udn.com/news/story/6811/9961588"
+    },
+    {
+     "name": {
+      "zh": "Beloud",
+      "en": "Beloud"
+     },
+     "url": "https://www.beloud.com/news/154091432"
+    },
+    {
+     "name": {
+      "zh": "世界日報",
+      "en": "World Journal"
+     },
+     "url": "https://worldjournal.com/wj/story/121477/9961503"
+    },
+    {
+     "name": {
+      "zh": "新頭殼",
+      "en": "Newtalk"
+     },
+     "url": "https://newtalk.tw/news/view/2026-12-25/1078719"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/26–27（六、日）",
+     "en": "Dec 26–27 (Sat–Sun)"
+    },
+    "text": {
+     "zh": "台股、美股週末休市，28 日（一）恢復交易",
+     "en": "Taiwan and US markets closed for the weekend; trading resumes Dec 28 (Mon)"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/28（一）16:00",
+     "en": "Dec 28 (Mon) 16:00"
+    },
+    "text": {
+     "zh": "國發會公布 11 月景氣對策信號",
+     "en": "National Development Council releases November business-cycle indicator"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/31（四）03:00",
+     "en": "Dec 31 (Thu) 03:00"
+    },
+    "text": {
+     "zh": "美國聯準會公布 12 月會議紀錄；台股當日封關",
+     "en": "Fed releases minutes of its December meeting; Taiwan's last trading day of 2026"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/31–1/2",
+     "en": "Dec 31–Jan 2"
+    },
+    "text": {
+     "zh": "俄烏新年停火（莫斯科時間 12/31 0:01 至 1/2 0:01）",
+     "en": "Russia-Ukraine New Year truce (00:01 Dec 31 to 00:01 Jan 2, Moscow time)"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "方格子",
+     "en": "Vocus"
+    },
+    "url": "https://vocus.cc/article/6b2b2a9ffd8978000194d34a"
+   },
+   {
+    "name": {
+     "zh": "新光證券",
+     "en": "Shin Kong Securities"
+    },
+    "url": "https://www.skis.com.tw/Report/education/KNW20261221-5.html"
+   },
+   {
+    "name": {
+     "zh": "新浪財經",
+     "en": "Sina Finance"
+    },
+    "url": "https://k.sina.cn/article_7857201856_1d45362c001908xx5b.html"
+   },
+   {
+    "name": {
+     "zh": "SBS 新聞",
+     "en": "SBS News"
+    },
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910242"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-18",
+     38437.38
+    ],
+    [
+     "2026-12-21",
+     39520.69
+    ],
+    [
+     "2026-12-22",
+     38667.49
+    ],
+    [
+     "2026-12-23",
+     37271.13
+    ],
+    [
+     "2026-12-24",
+     38040.02
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-18",
+     24888.18
+    ],
+    [
+     "2026-12-21",
+     25017.28
+    ],
+    [
+     "2026-12-22",
+     24745.98
+    ],
+    [
+     "2026-12-23",
+     25028.96
+    ],
+    [
+     "2026-12-24",
+     25187.15
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-18",
+     10194.41
+    ],
+    [
+     "2026-12-21",
+     10125.62
+    ],
+    [
+     "2026-12-22",
+     9662.64
+    ],
+    [
+     "2026-12-23",
+     9831.27
+    ],
+    [
+     "2026-12-24",
+     9743.25
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612180145.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6698439"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612210111.aspx"
+   },
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Nextapple"
+    },
+    "url": "https://news.nextapple.com/finance/20261222/B12936FFC2BF768E3758F225BD0527DD"
+   },
+   {
+    "name": {
+     "zh": "中央社（華視轉載）",
+     "en": "CNA via CTS"
+    },
+    "url": "https://news.cts.com.tw/cna/money/202612/202612223114583.html"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/123398/9956793"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612230151.aspx"
+   },
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Nextapple"
+    },
+    "url": "https://news.nextapple.com/finance/20261224/4F0AFD6C8C30DBB71C411FD07509D2E7"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612240145.aspx"
+   },
+   {
+    "name": {
+     "zh": "Beloud",
+     "en": "Beloud"
+    },
+    "url": "https://www.beloud.com/news/154091432"
+   }
+  ]
+ }
+}
