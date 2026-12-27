@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-26",
+ "latest": "2026-12-27",
  "days": [
+  {
+   "date": "2026-12-27",
+   "summary": {
+    "zh": "俄停火後猛襲烏克蘭；美傳評估對古巴動武",
+    "en": "Russia pounds Ukraine after truce; US weighs Cuba action"
+   }
+  },
   {
    "date": "2026-12-26",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "美參院擋國防法65年首見；晶片管制案闖關",
     "en": "Senate stalls defense bill; chip curbs advance"
-   }
-  },
-  {
-   "date": "2026-12-20",
-   "summary": {
-    "zh": "伊朗稱荷莫茲4油輪起火；美指俄策動塞國爆炸",
-    "en": "Iran: 4 tankers ablaze in Hormuz; US links Russia to Serbia blast"
    }
   }
  ]

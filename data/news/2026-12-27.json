@@ -1,0 +1,711 @@
+{
+ "date": "2026-12-27",
+ "updated": "2026-12-27T08:06:48+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "俄停火後猛襲烏克蘭；美傳評估對古巴動武",
+  "en": "Russia pounds Ukraine after truce; US weighs Cuba action"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "俄軍停火後猛襲烏克蘭　基輔3千棟樓斷暖",
+    "en": "Russia pounds Ukraine after truce; 3,000 Kyiv blocks lose heat"
+   },
+   "body": {
+    "zh": "耶誕停火於 25 日深夜結束後，俄羅斯 26 日凌晨隨即以飛彈與無人機攻擊烏克蘭，澤倫斯基表示俄軍發射 11 枚彈道飛彈與數十架無人機，基輔至少 3,000 棟公寓大樓在嚴寒中停止供暖。基輔 1 人死亡、13 人受傷，法新社引述烏國當局指全國至少 3 人罹難；俄國國防部則證實停火期滿後已恢復「特別軍事行動」。澤倫斯基 26 日表示，烏方情報顯示新年前數日可能遭大規模空襲，呼籲民眾提高警覺；克宮已拒絕他將停火延長至 1 月 8 日的提議，雙方仍預定在新年（12 月 31 日至 1 月 2 日）與東正教耶誕節（1 月 6 日至 8 日）前後各停火兩天。",
+    "en": "After the Christmas truce ended late on December 25, Russia attacked Ukraine with missiles and drones in the early hours of December 26; Volodymyr Zelensky said Russia fired 11 ballistic missiles and dozens of drones, leaving at least 3,000 apartment buildings in Kyiv without heating in freezing weather. One person was killed and 13 injured in Kyiv, and AFP, citing Ukrainian authorities, said at least three people died nationwide, while Russia's defence ministry confirmed it had resumed its 'special military operation' once the truce expired. Zelensky said on December 26 that Ukrainian intelligence indicates large-scale air strikes may come in the days before New Year and urged people to stay alert; the Kremlin has rejected his proposal to extend the truce to January 8, though the two sides are still due to observe two-day pauses around New Year (December 31 to January 2) and Orthodox Christmas (January 6 to 8)."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612270004.aspx"
+    },
+    {
+     "name": {
+      "zh": "澳洲廣播公司",
+      "en": "ABC News (Australia)"
+     },
+     "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美加油機集結佛州　傳川普評估對古巴動武",
+    "en": "US tankers mass in Florida as Trump weighs Cuba options"
+   },
+   "body": {
+    "zh": "美國媒體依公開航跡資料報導，26 日前後逾 10 架美國空軍空中加油機飛抵佛羅里達州，包括至少 8 架 KC-135 降落坦帕的麥克迪爾空軍基地、8 架 KC-46A 抵達傑克遜維爾，美國南方司令部也宣布在關達那摩灣附近海域演習，五角大廈未說明相關調動。《華爾街日報》與《紐約時報》報導，川普正評估的初步選項包括打擊古巴防空、無人機等軍事設施、鎖定古巴官員，以及加強制裁。美國駐聯合國大使華茲 27 日在 X 發布影片，稱古巴政權搖搖欲墜、外交處境空前孤立；共和黨參議員卡西迪表示若無立即威脅，先發制人攻擊應經國會同意，民主黨參議員金安迪、蓋耶哥等人也反對未經國會授權的軍事行動，古巴則表示已更新防衛計畫並提高戰備。",
+    "en": "US media, citing open flight-tracking data, reported that more than 10 US Air Force aerial refueling tankers arrived in Florida around December 26, including at least eight KC-135s at MacDill Air Force Base in Tampa and eight KC-46As in Jacksonville, while US Southern Command announced exercises in waters near Guantanamo Bay; the Pentagon has not explained the movements. The Wall Street Journal and The New York Times reported that preliminary options under review by President Trump include strikes on Cuban military assets such as air defences and drones, targeting Cuban officials, and tighter sanctions. US Ambassador to the UN Mike Waltz posted a video on X on December 27 saying the Cuban government is faltering and more diplomatically isolated than ever; Republican Senator Bill Cassidy said a pre-emptive strike should have congressional approval absent an imminent threat, Democratic Senators Andy Kim and Ruben Gallego also opposed military action without Congress, and Cuba said it has updated its defence plans and raised military readiness."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612270003.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612270010.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "胡塞飛彈遭攔截　碎片墜利雅德2死24傷",
+    "en": "Houthi missile debris kills 2, injures 24 in Riyadh"
+   },
+   "body": {
+    "zh": "沙烏地阿拉伯當局表示，一枚葉門胡塞組織發射的巡弋飛彈 26 日在利雅德地區上空遭攔截，墜落碎片造成 2 名女性死亡、24 人受傷，死者為埃及籍與敘利亞籍，傷者包括 8 名沙國公民及葉門、敘利亞、孟加拉、菲律賓、印度等國人士，民用設施受有限損害。胡塞發言人薩雷亞則稱當天攻擊了利雅德兩座發電站與海米斯穆謝特一處雷達，並揚言在沙國停止軍事行動、解除對葉門的「封鎖」前將持續攻擊。葉門內戰今年 7 月重燃後，胡塞已多次攻擊沙國機場、石油設施與辦公大樓；巴基斯坦外交部 26 日譴責此次攻擊。",
+    "en": "Saudi authorities said debris from a Yemeni Houthi cruise missile intercepted over the Riyadh region on December 26 killed two women and injured 24 people; the dead were Egyptian and Syrian, the injured included eight Saudi citizens and people from Yemen, Syria, Bangladesh, the Philippines, India and elsewhere, and civilian facilities suffered limited damage. Houthi spokesman Yahya Saree said the group struck two power stations in Riyadh and a radar site in Khamis Mushait that day, and vowed more attacks until Saudi Arabia halts military operations and lifts what he called a blockade of Yemen. Since Yemen's civil war reignited in July, the Houthis have repeatedly targeted Saudi airports, oil facilities and office buildings; Pakistan's foreign ministry condemned the attack on December 26."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "黎明報",
+      "en": "Dawn"
+     },
+     "url": "https://dawn.com/news/2053952/2-women-killed-24-injured-in-riyadh-by-debris-from-intercepted-houthi-missile"
+    },
+    {
+     "name": {
+      "zh": "香港01",
+      "en": "HK01"
+     },
+     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60426132/%E6%B2%99%E7%89%B9%E6%94%94%E6%88%AA%E8%83%A1%E5%A1%9E%E6%AD%A6%E8%A3%9D%E5%B7%A1%E8%88%AA%E5%B0%8E%E5%BD%88-%E7%A2%8E%E7%89%87%E5%A2%9C%E8%90%BD%E9%A6%96%E9%83%BD%E5%88%A9%E9%9B%85%E5%BE%972%E6%AD%BB24%E5%82%B7"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "伊拉克民兵促美使館周邊撤離　軍警戒備",
+    "en": "Iraqi militia tells residents near US embassy to leave"
+   },
+   "body": {
+    "zh": "親伊朗的伊拉克民兵組織「真主黨旅」26 日發表聲明，要求巴格達美國大使館周邊居民至少遷離 250 公尺，並指控總理扎伊迪逮捕其成員，要求據稱屬於扎伊迪的銀行存戶與相關企業員工在 3 天內提款、離職。伊拉克內政部長隨即下令安全部隊在巴格達全市部署，國防部表示將與各安全機關協調保護重要設施，反恐部門則稱將對威脅國家穩定者採取強硬措施，軍警已進入最高戒備。路透指出，扎伊迪近來試圖壓制武裝派系並要求其交出武器，被視為 2003 年以來立場最親美的伊拉克領導人之一。",
+    "en": "Kataib Hezbollah, a pro-Iran Iraqi militia, issued a statement on December 26 telling residents near the US embassy in Baghdad to move at least 250 metres away, accusing Prime Minister Ali al-Zaidi of arresting its members and demanding that depositors at a bank it says he owns withdraw their money, and staff at businesses linked to him resign, within three days. Iraq's interior minister ordered security forces deployed across Baghdad, the defence ministry said it is coordinating to protect key facilities, the counter-terrorism service vowed tough measures against anyone threatening national stability, and forces were put on the highest alert. Reuters noted that al-Zaidi has been trying to rein in armed factions and press them to hand over weapons, and is seen as one of Iraq's most pro-US leaders since 2003."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612270007.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "陸結束台東海域「執法」　海巡廣播護商船",
+    "en": "China ends 'enforcement' patrol east of Taiwan; CGA pushes back"
+   },
+   "body": {
+    "zh": "中國交通運輸部 23 日起在台灣東部海域進行今年第二次「海上交通專項執法」行動，新華社 26 日稱行動已結束，總航程 1,075 浬、查核過往船舶 205 艘，並在台灣淺水海域進行救生演練。海巡署表示，陸方「海巡 06」25 日下午至晚間在我國專屬經濟海域先後以無線電呼叫兩艘商船、要求提供航行資訊，海巡新北艦以中英文廣播反制，告知商船照常航行、無須理會陸方廣播。海巡署聲明指出中華民國與中華人民共和國互不隸屬，批評陸方此舉是「假執法、真擴權」、意圖片面改變現狀，並表示將持續監控。",
+    "en": "China's Ministry of Transport began its second 'special maritime traffic enforcement' operation of the year in waters east of Taiwan on December 23, and Xinhua said on December 26 that it had ended after covering 1,075 nautical miles and checking 205 passing vessels, including a life-saving drill near Taiwan's shallow waters. Taiwan's Coast Guard Administration said China's Haixun 06 radioed two merchant ships inside Taiwan's exclusive economic zone on the afternoon and evening of December 25 asking for voyage information, and the CGA vessel Xinbei broadcast in Chinese and English telling the ships to keep their course and ignore the Chinese calls. The CGA said the Republic of China and the People's Republic of China are not subordinate to each other, called the move 'fake enforcement, real expansion' aimed at unilaterally changing the status quo, and said it will keep monitoring."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由時報",
+      "en": "Liberty Times"
+     },
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5684658"
+    },
+    {
+     "name": {
+      "zh": "聯合報",
+      "en": "United Daily News"
+     },
+     "url": "https://udn.com/news/story/10930/9964087"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "南蘇丹軍機載傷兵墜毀　機上15人罹難",
+    "en": "South Sudan military helicopter crash kills all 15"
+   },
+   "body": {
+    "zh": "法新社報導，南蘇丹一架載運受傷士兵的軍用直升機 26 日在瓦拉布州因技術故障，緊急降落於羅米克簡易機場，部分修復後再次起飛，隨即在空中爆炸墜毀，機上 15 人全數罹難。南蘇丹軍方發言人在臉書表示，直升機已接載傷員、正飛往首都朱巴；3 名官員 27 日向媒體表示事故屬意外。瓦拉布州長期受社群衝突困擾，南蘇丹自 2011 年獨立以來武裝衝突不斷。",
+    "en": "AFP reported that a South Sudanese military helicopter carrying wounded soldiers made an emergency landing at the Romic airstrip in Warrap State on December 26 after a technical fault, took off again after a partial repair, then exploded in mid-air and crashed, killing all 15 people on board. A military spokesman said on Facebook the helicopter had picked up the wounded and was flying to the capital, Juba, and three officials told reporters on December 27 that the crash was an accident. Warrap State has long suffered from communal violence, and South Sudan has endured repeated armed conflict since independence in 2011."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612270006.aspx"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "金管會出手控信貸　股票ETF不得充月收入",
+    "en": "FSC curbs unsecured loans: no counting stocks as income"
+   },
+   "body": {
+    "zh": "據《經濟日報》26 日晚間與《工商時報》27 日報導，金管會銀行局函示要求銀行辦理信用貸款等無擔保授信時回歸 DBR 22 倍規範，即借款人在全體金融機構的無擔保債務總額不宜超過平均月收入的 22 倍，且不宜再將股票、ETF 及基金市值折算計入月收入，銀行公會已轉知會員銀行、部分銀行已開始執行。過去部分銀行會將持股市值按一定比例（例如 20%）計入收入以提高額度，而今年股市大漲期間銀行信貸成長達雙位數。銀行業者預期，消金業務積極的大型民營銀行受影響最大、整體信貸額度將下降；規範涵蓋信用卡、現金卡與信貸，不直接限制有擔保的房貸。",
+    "en": "The Economic Daily News reported on the evening of December 26, and the Commercial Times on December 27, that the Financial Supervisory Commission's Banking Bureau has told banks to return to the DBR 22 rule for unsecured lending such as personal loans, meaning a borrower's total unsecured debt across all lenders should not exceed 22 times average monthly income, and that banks should no longer convert the market value of stocks, ETFs and funds into monthly income; the Bankers Association has relayed the ruling and some banks have begun applying it. Some banks had counted a share of holdings, such as 20% of market value, as income to raise credit limits, and bank personal lending grew at a double-digit pace during this year's stock rally. Bankers expect large private banks active in consumer lending to be hit hardest and overall credit lines to shrink; the rule covers credit cards, cash cards and personal loans but does not directly restrict secured mortgages."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://udn.com/news/story/7239/9963948"
+    },
+    {
+     "name": {
+      "zh": "工商時報",
+      "en": "Commercial Times"
+     },
+     "url": "https://www.ctee.com.tw/news/20261227700024-439901"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "晶豪科、雄獅傳資安事件　加國羅傑斯也示警",
+    "en": "ESMT, Lion Travel hit by cyber incidents; Rogers warns too"
+   },
+   "body": {
+    "zh": "台灣上市櫃公司資安事件接連發生，半導體廠晶豪科 26 日發布重訊，表示部分資訊系統遭攻擊、有駭客組織在暗網聲稱取得其資料，公司已確認部分資料外洩，內容與範圍仍在釐清，初步評估營運正常、對財務業務無重大影響；雄獅旅行社同日也表示部分系統發生異常存取，已更新防護並報請主管機關與檢警協助，各項服務正常。近一週研華、宜鼎、國巨等公司也已相繼揭露遭網路攻擊。加拿大電信商羅傑斯 26 日則表示，有第三方未經授權存取其服務安大略等東部省分客戶的內部系統，部分網路與電視用戶的姓名、地址、電郵、電話與帳號恐遭存取，但不含信用卡號、出生日期與密碼。",
+    "en": "Cyber incidents keep hitting Taiwan-listed companies: chipmaker Elite Semiconductor Microelectronics (ESMT) said in a filing on December 26 that some of its information systems were attacked and a hacker group claimed on the dark web to hold its data, confirming that some data leaked while its content and scope are still being determined, and saying operations are normal with no material financial impact so far; Lion Travel said the same day that some systems saw abnormal access, that it has upgraded protections and reported to regulators and law enforcement, and that all services are running normally. Advantech, Innodisk and Yageo have also disclosed cyberattacks over the past week. Canada's Rogers said on December 26 that a third party accessed an internal system used to serve customers in Ontario and other eastern provinces, possibly exposing some internet and TV customers' names, addresses, emails, phone numbers and account numbers, but not credit card numbers, birth dates or passwords."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612260127.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612260078.aspx"
+    },
+    {
+     "name": {
+      "zh": "iThome",
+      "en": "iThome"
+     },
+     "url": "https://www.ithome.com.tw/news/181634"
+    },
+    {
+     "name": {
+      "zh": "加拿大通訊社（BNN Bloomberg 轉載）",
+      "en": "Canadian Press via BNN Bloomberg"
+     },
+     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/26/rogers-reports-cybersecurity-incident-warns-customer-data-may-have-been-accessed/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "研調：三星HBM明年市占　將超車SK海力士",
+    "en": "Counterpoint: Samsung to overtake SK hynix in HBM"
+   },
+   "body": {
+    "zh": "南韓《首爾經濟日報》26 日引述市調機構 Counterpoint Research 當天發布的預測，以出貨量計，三星電子明年 HBM（高頻寬記憶體）市占率將由今年的 31% 升至 40%，SK 海力士則由 46% 降至 37%；今年第三季兩者市占分別為 35% 與 44%，差距已較一年前的 33 個百分點大幅縮小。以營收計，三星今年 DRAM 市占 38%、重回第一，SK 海力士為 28%。報導指出，三星 HBM4 對輝達 Vera Rubin 平台的供貨在今年下半年擴大，SK 海力士的 HBM4 基礎晶粒則由台積電以 12 奈米製程生產。",
+    "en": "South Korea's Seoul Economic Daily reported on December 26 that Counterpoint Research projects, in a forecast released that day, that Samsung Electronics' share of HBM (high-bandwidth memory) shipments will rise from 31% this year to 40% next year while SK hynix's falls from 46% to 37%; in the third quarter of this year their shares were 35% and 44%, a gap sharply narrower than the 33 points a year earlier. By revenue, Samsung regained first place in DRAM this year with 38%, ahead of SK hynix at 28%. The report said Samsung's HBM4 supply for Nvidia's Vera Rubin platform expanded in the second half, while SK hynix's HBM4 base die is made by TSMC on a 12nm process."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "首爾經濟日報",
+      "en": "Seoul Economic Daily"
+     },
+     "url": "https://en.sedaily.com/business/2026/12/26/samsung-set-to-overtake-sk-hynix-in-hbm-after-dram-reversal"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "日經：台積電市占72.3%　三星6.6%",
+    "en": "Nikkei: TSMC holds 72.3% of foundry market, Samsung 6.6%"
+   },
+   "body": {
+    "zh": "鉅亨網 26 日晚間引述《日經亞洲》分析，今年第一季台積電全球晶圓代工市占率達 72.3%，三星電子僅 6.6%，差距 65.7 個百分點，相當於每 10 顆委外代工晶片約有 7 顆由台積電生產；分析師估計台積電在 2 奈米與 3 奈米代工市場的占有率約九成。台積電今年第三季晶圓營收中，2 奈米占 8%、3 奈米占 33%，A16（1.6 奈米）製程預定 2027 年量產，1.4 奈米規劃 2028 年上半年量產。報導指出，三星、英特爾與日本 Rapidus 正加速追趕。",
+    "en": "Anue reported on the evening of December 26, citing a Nikkei Asia analysis, that TSMC held 72.3% of the global foundry market in the first quarter of this year versus 6.6% for Samsung Electronics, a gap of 65.7 points, meaning roughly seven of every 10 outsourced chips are made by TSMC; an analyst put TSMC's share of 2nm and 3nm foundry work at about 90%. In TSMC's third-quarter wafer revenue, 2nm accounted for 8% and 3nm for 33%, with its A16 (1.6nm) process slated for volume production in 2027 and 1.4nm planned for the first half of 2028. The report said Samsung, Intel and Japan's Rapidus are racing to catch up."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6705440"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "標普耶誕前6日漲6.6%　費半週跌4.4%",
+    "en": "S&P 500 jumps 6.6% in pre-Christmas run; SOX falls 4.4% on week"
+   },
+   "body": {
+    "zh": "據《經濟日報》26 日整理，標普 500 指數在耶誕節前 6 個交易日累計上漲 6.6%，為歷來耶誕前同期最大漲幅；以全週計，道瓊上漲 2%、標普 500 上漲 1.8%、那斯達克上漲 1.2%。半導體股則因美國晶片出口管制法案而承壓，費城半導體指數全週下跌 4.4%，台積電 ADR 週跌 2%；川普已表示將簽署該法案，中國外交部則稱若美方執行將採取堅決反制。聯準會 12 月會議紀錄將於美東時間 30 日公布。",
+    "en": "The Economic Daily News reported on December 26 that the S&P 500 rose 6.6% over the six trading days before Christmas, its biggest gain on record for that stretch; for the week, the Dow gained 2%, the S&P 500 1.8% and the Nasdaq 1.2%. Chip stocks were weighed down by the US chip export-control bill, with the SOX falling 4.4% on the week and the TSMC ADR down 2%; Trump has said he will sign the bill, while China's foreign ministry said it would take firm countermeasures if Washington enforces it. Minutes of the Fed's December meeting are due on December 30, US Eastern time."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5599/9963650"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-24",
+   "close": 38040.02,
+   "change": 768.89,
+   "pct": 2.06,
+   "open": 37460.48,
+   "high": 38215.63,
+   "low": 37460.48,
+   "prev": 37271.13,
+   "turnover": {
+    "zh": "5,732.27 億元",
+    "en": "NT$573.2 billion"
+   },
+   "headline": {
+    "zh": "台股反彈769點　站回3萬8",
+    "en": "TAIEX rebounds 769, reclaims 38,000"
+   },
+   "body": {
+    "zh": "加權指數 24 日以 37,460.48 點開出，開盤即為當日最低，盤中最高來到 38,215.63 點，終場上漲 768.89 點（2.06%）收 38,040.02 點，收復前一日失守的 38,000 點。成交值降至 5,732.27 億元，為近一個月低點，上漲 665 家、下跌 329 家、平盤 116 家。台積電上漲 55 元（2.66%）收 2,120 元，台達電漲 4.55% 收 1,035 元，鴻海漲 2.51% 收 225 元，欣興漲 5.45%、奇鋐盤中漲近 10%，聯發科僅小漲 5 元收 3,515 元，股王信驊則再跌逾 9% 收 9,650 元、跌破萬元。前一晚美股四大指數收紅、輝達反彈，美中貿易休戰延長半年至 2027 年 7 月 10 日，帶動權值股回升；適逢外資耶誕假期與國內連假前夕，成交量萎縮。櫃買指數僅上漲 0.28 點（0.10%）收 290.22 點。台股 25 日行憲紀念日休市，28 日恢復交易。",
+    "en": "The TAIEX opened at its intraday low of 37,460.48 on December 24, rose as high as 38,215.63 and closed up 768.89 points (2.06%) at 38,040.02, reclaiming the 38,000 level lost the previous day. Turnover shrank to NT$573.2 billion, a one-month low, with 665 stocks up, 329 down and 116 unchanged. TSMC gained NT$55 (2.66%) to NT$2,120, Delta Electronics rose 4.55% to NT$1,035, Hon Hai 2.51% to NT$225 and Unimicron 5.45%, while Auras rose nearly 10% intraday; MediaTek edged up just NT$5 to NT$3,515, and top-priced Aspeed fell more than 9% to NT$9,650, below NT$10,000. Gains in all major US indexes overnight, a rebound in Nvidia and the six-month extension of the US-China trade truce to July 10, 2027 lifted heavyweights, while volume thinned with foreign investors on Christmas break and a local long weekend ahead. The TPEx index rose just 0.28 points (0.10%) to 290.22. Taiwan's market is closed on December 25 for Constitution Day and reopens on December 28."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": 252.99
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": -27.09
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": 20.69
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": 246.59,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資買超 252.99 億元，投信賣超 27.09 億元、連 3 日賣超，自營商買超 20.69 億元，三大法人合計買超 246.59 億元。",
+    "en": "Foreign investors bought a net NT$25.30 billion, investment trusts sold NT$2.71 billion for a third straight day of net selling, and dealers bought NT$2.07 billion, for a combined net purchase of NT$24.66 billion."
+   },
+   "otc": {
+    "close": 290.22,
+    "change": 0.28,
+    "pct": 0.1
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612240145.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612240187.aspx"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://udn.com/news/story/7251/9960254"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/7251/9960455"
+    },
+    {
+     "name": {
+      "zh": "方格子",
+      "en": "Vocus"
+     },
+     "url": "https://vocus.cc/article/6b2cda11fd8978000101cfe1"
+    },
+    {
+     "name": {
+      "zh": "中央社（華視轉載）",
+      "en": "CNA via CTS"
+     },
+     "url": "https://news.cts.com.tw/cna/money/202612/202612243115446.html"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue"
+     },
+     "url": "https://news.cnyes.com/news/id/6703878"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-24",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 50539.15,
+     "change": 432.69,
+     "pct": 0.86
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7430.93,
+     "change": 52.49,
+     "pct": 0.71
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 25187.15,
+     "change": 158.19,
+     "pct": 0.63
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9743.25,
+     "change": -88.01,
+     "pct": -0.9
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 348.11,
+     "change": -1.74,
+     "pct": -0.5
+    }
+   ],
+   "headline": {
+    "zh": "美股平安夜收紅　川普將簽晶片法壓抑費半",
+    "en": "US stocks gain on Christmas Eve; chip bill weighs on SOX"
+   },
+   "body": {
+    "zh": "美股 24 日平安夜提前於美東下午 1 時收盤，道瓊上漲 432.69 點（0.86%）收 50,539.15 點，標普 500 上漲 52.49 點（0.71%）收 7,430.93 點，那指上漲 158.19 點（0.63%）收 25,187.15 點。美中貿易休戰延長半年、耶誕行情期待支撐大型股，微軟漲 1.4%、輝達漲 0.7%、Anthropic 漲 2.7%，通訊服務類股漲 1.2%；但川普表示將簽署晶片出口管制法案，引發中國報復疑慮，晶片股尾盤走弱，費城半導體指數下跌 88.01 點（0.90%）收 9,743.25 點，邁威爾跌 2.4%、超微跌 1.3%、美光跌 1.4%。台積電 ADR 下跌 1.74 美元（0.50%）收 348.11 美元；稀土概念股因市場憂中方限制出口而走高。美國 10 年期公債殖利率約 5.03%；美股 25 日耶誕節休市。",
+    "en": "US stocks closed early at 1 p.m. Eastern time on Christmas Eve, December 24: the Dow rose 432.69 points (0.86%) to 50,539.15, the S&P 500 gained 52.49 points (0.71%) to 7,430.93 and the Nasdaq added 158.19 points (0.63%) to 25,187.15. The extended US-China trade truce and hopes for a year-end rally supported large caps, with Microsoft up 1.4%, Nvidia 0.7% and Anthropic 2.7%, and communication services up 1.2%; but Trump's statement that he will sign the chip export-control bill raised fears of Chinese retaliation and chip stocks weakened late, with the SOX falling 88.01 points (0.90%) to 9,743.25, Marvell down 2.4%, AMD 1.3% and Micron 1.4%. The TSMC ADR fell US$1.74 (0.50%) to US$348.11, while rare-earth stocks rose on worries China could restrict exports. The 10-year Treasury yield was about 5.03%; US markets are closed on December 25 for Christmas."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://udn.com/news/story/6811/9961588"
+    },
+    {
+     "name": {
+      "zh": "Beloud",
+      "en": "Beloud"
+     },
+     "url": "https://www.beloud.com/news/154091432"
+    },
+    {
+     "name": {
+      "zh": "世界日報",
+      "en": "World Journal"
+     },
+     "url": "https://worldjournal.com/wj/story/121477/9961503"
+    },
+    {
+     "name": {
+      "zh": "新頭殼",
+      "en": "Newtalk"
+     },
+     "url": "https://newtalk.tw/news/view/2026-12-25/1078719"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/28（一）09:00",
+     "en": "Dec 28 (Mon) 09:00"
+    },
+    "text": {
+     "zh": "台股結束行憲紀念日與週末連假，恢復交易",
+     "en": "Taiwan stocks resume trading after the Constitution Day holiday and weekend"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/28（一）16:00",
+     "en": "Dec 28 (Mon) 16:00"
+    },
+    "text": {
+     "zh": "國發會公布 11 月景氣對策信號",
+     "en": "National Development Council releases November business-cycle indicator"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/31（四）03:00",
+     "en": "Dec 31 (Thu) 03:00"
+    },
+    "text": {
+     "zh": "美國聯準會公布 12 月會議紀錄；台股當日封關",
+     "en": "Fed releases minutes of its December meeting; Taiwan's last trading day of 2026"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/31–1/2",
+     "en": "Dec 31–Jan 2"
+    },
+    "text": {
+     "zh": "俄烏新年停火兩天",
+     "en": "Two-day Russia-Ukraine New Year truce"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612240145.aspx"
+   },
+   {
+    "name": {
+     "zh": "新光證券",
+     "en": "Shin Kong Securities"
+    },
+    "url": "https://www.skis.com.tw/Report/education/KNW20261221-5.html"
+   },
+   {
+    "name": {
+     "zh": "方格子",
+     "en": "Vocus"
+    },
+    "url": "https://vocus.cc/article/6b2b2a9ffd8978000194d34a"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/5599/9963650"
+   },
+   {
+    "name": {
+     "zh": "澳洲廣播公司",
+     "en": "ABC News (Australia)"
+    },
+    "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-18",
+     38437.38
+    ],
+    [
+     "2026-12-21",
+     39520.69
+    ],
+    [
+     "2026-12-22",
+     38667.49
+    ],
+    [
+     "2026-12-23",
+     37271.13
+    ],
+    [
+     "2026-12-24",
+     38040.02
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-18",
+     24888.18
+    ],
+    [
+     "2026-12-21",
+     25017.28
+    ],
+    [
+     "2026-12-22",
+     24745.98
+    ],
+    [
+     "2026-12-23",
+     25028.96
+    ],
+    [
+     "2026-12-24",
+     25187.15
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-18",
+     10194.41
+    ],
+    [
+     "2026-12-21",
+     10125.62
+    ],
+    [
+     "2026-12-22",
+     9662.64
+    ],
+    [
+     "2026-12-23",
+     9831.27
+    ],
+    [
+     "2026-12-24",
+     9743.25
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612180145.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue"
+    },
+    "url": "https://news.cnyes.com/news/id/6698439"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612210111.aspx"
+   },
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Nextapple"
+    },
+    "url": "https://news.nextapple.com/finance/20261222/B12936FFC2BF768E3758F225BD0527DD"
+   },
+   {
+    "name": {
+     "zh": "中央社（華視轉載）",
+     "en": "CNA via CTS"
+    },
+    "url": "https://news.cts.com.tw/cna/money/202612/202612223114583.html"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/123398/9956793"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612230151.aspx"
+   },
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Nextapple"
+    },
+    "url": "https://news.nextapple.com/finance/20261224/4F0AFD6C8C30DBB71C411FD07509D2E7"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612240145.aspx"
+   },
+   {
+    "name": {
+     "zh": "Beloud",
+     "en": "Beloud"
+    },
+    "url": "https://www.beloud.com/news/154091432"
+   }
+  ]
+ }
+}
