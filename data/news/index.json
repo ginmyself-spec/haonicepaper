@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-28",
+ "latest": "2026-12-29",
  "days": [
+  {
+   "date": "2026-12-29",
+   "summary": {
+    "zh": "美軍空襲哈瓦那古巴斷交；台積電傳明年再漲價",
+    "en": "US strikes Havana, Cuba cuts ties; TSMC price hike reported"
+   }
+  },
   {
    "date": "2026-12-28",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "川普晤以總理稱暫不攻伊朗；費半重挫4.57%",
     "en": "Trump, Eisenkot: no immediate Iran strike; SOX sinks 4.57%"
-   }
-  },
-  {
-   "date": "2026-12-22",
-   "summary": {
-    "zh": "聯合國推代理秘書長；美國會通過晶片管制",
-    "en": "UN picks caretaker chief; Congress passes chip curbs"
    }
   }
  ]

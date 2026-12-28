@@ -1,0 +1,739 @@
+{
+ "date": "2026-12-29",
+ "updated": "2026-12-29T07:57:15+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "美軍空襲哈瓦那古巴斷交；台積電傳明年再漲價",
+  "en": "US strikes Havana, Cuba cuts ties; TSMC price hike reported"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "川普稱空襲哈瓦那僅首階段　古巴宣布斷交",
+    "en": "Trump calls Havana strike 'phase one' as Cuba cuts ties"
+   },
+   "body": {
+    "zh": "美軍於美東時間 28 日凌晨空襲古巴哈瓦那港的軍事設施與海軍船廠，川普稱目標是摧毀古巴的攻擊型無人機與飛彈計畫；古巴外長羅德里格斯當天宣布與美國斷交，並限期美國外交人員離境。川普在美東時間 28 日下午（台北時間 29 日凌晨）表示，這次行動只是「第一階段」、並非終點，但未說明下一步，也稱未替古巴政權更迭設定期限。他受訪時表示空襲前數小時已聯繫古巴高層、行動不涉及地面部隊，預期暫不再發動攻擊，但若古巴報復，美方立場可能改變。",
+    "en": "US forces struck a military facility and naval shipyard at the Port of Havana in the early hours of December 28 Eastern time, with Donald Trump saying the aim was to destroy Cuba's attack-drone and missile programme; Cuban Foreign Minister Bruno Rodriguez announced the same day that Cuba was severing diplomatic ties with the US and gave American diplomats a deadline to leave. On the afternoon of December 28 Eastern time (early December 29 in Taipei), Trump called the operation a 'first phase' that is not the end, without saying what comes next, and said he has set no deadline for a change of government in Cuba. In interviews he said he contacted senior Cuban leaders hours before the strikes and that no ground troops are involved, adding that he expects no further attacks for now but that the US position could change if Cuba retaliates."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612290004.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612290007.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612280317.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "古巴要求安理會緊急開會　總統稱無意攻美",
+    "en": "Cuba seeks emergency UN meeting; leader says no threat to US"
+   },
+   "body": {
+    "zh": "古巴常駐聯合國大使索貝隆於紐約時間 28 日（台北時間 29 日凌晨）要求聯合國安理會與大會召開緊急會議，譴責美方攻擊，並表示古巴從未計畫攻擊美國、但有正當自衛權。古巴總統狄亞士卡奈同日在空襲後首度於電視露面，表示古巴「永遠不會攻擊美國或其他國家」，但不會放棄捍衛主權，與攻擊本國的政府維持邦交「無法接受」；他也表示願在平等、尊重主權的基礎上與美方建設性對話。法新社報導，他與夫人等官員稍早參加了美國駐哈瓦那大使館外的抗議集會。",
+    "en": "Cuba's UN ambassador, Ernesto Soberon Guzman, asked the UN Security Council and General Assembly on December 28 New York time (early December 29 in Taipei) to hold emergency meetings, condemning the US attack and saying Cuba has never planned to attack the United States but has a legitimate right to self-defence. President Miguel Diaz-Canel, in his first televised remarks since the strikes, said Cuba 'will never attack' the US or any other country but will not give up defending its sovereignty, and that keeping relations with a government that attacks it is unacceptable; he added that Cuba is willing to hold constructive talks on equal terms that respect its sovereignty. AFP reported that he, his wife and other officials had earlier joined a protest outside the US embassy in Havana."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612290010.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612290009.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "古特瑞斯批違國際法　美洲逾1500航班取消",
+    "en": "UN chief says strike broke law; 1,500-plus flights cancelled"
+   },
+   "body": {
+    "zh": "聯合國秘書長古特瑞斯 28 日譴責美國攻擊古巴違反國際法與聯合國憲章，呼籲各方最大限度克制；歐盟領袖呼籲降溫並尊重國際法，法國總統馬克宏也稱美方違反國際法，中國、俄羅斯與伊朗則予以譴責，哥倫比亞總統表態支持美方。美國聯邦航空總署禁止美籍航空公司飛越古巴上空，歐盟航空安全署則對歐盟航空公司實施禁令至 2027 年 1 月 4 日，美洲 28 日有逾 1,500 個航班取消。美國參院民主黨領袖批評行動未徵詢國會，民主黨人並表示將在下週掌控國會後設法限制川普的戰爭權。",
+    "en": "UN Secretary-General Antonio Guterres condemned the US attack on Cuba on December 28 as a violation of international law and the UN Charter and urged maximum restraint; EU leaders called for de-escalation and respect for international law, French President Emmanuel Macron said the US had broken international law, and China, Russia and Iran condemned the strikes, while Colombia's president backed them. The US Federal Aviation Administration barred US airlines from Cuban airspace and the EU Aviation Safety Agency banned EU carriers until January 4, 2027, and more than 1,500 flights across the Americas were cancelled on December 28. The Senate Democratic leader said Congress had not been consulted, and Democrats said they would move to curb Trump's war powers once they take control of Congress next week."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612280321.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612280317.aspx"
+    },
+    {
+     "name": {
+      "zh": "英文虎報",
+      "en": "The Standard (HK)"
+     },
+     "url": "https://www.thestandard.com.hk/news/article/352555/Morning-Recap-December-29-2026"
+    },
+    {
+     "name": {
+      "zh": "風傳媒",
+      "en": "Storm Media"
+     },
+     "url": "https://www.storm.mg/article/11195352"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "普丁致電芬蘭總統　承認俄飛彈誤入並致歉",
+    "en": "Putin admits stray missile in call with Finland's Stubb"
+   },
+   "body": {
+    "zh": "芬蘭總統史塔布辦公室表示，普丁 28 日主動致電，承認芬蘭 23 日擊落的 Kh-101 巡弋飛彈屬於俄國，稱是技術故障導致飛彈進入芬蘭領空，並表達遺憾、承諾調查以防再犯；史塔布說普丁在約 45 分鐘的通話中道歉。史塔布要求俄方完整說明並配合調查，並質疑故障說法的可信度，指芬方已掌握飛彈發射地點、時間與航跡。這是俄烏戰爭爆發以來首枚在北約領土上空被擊落的俄國飛彈，芬俄邊境官員 29 日會面討論此事，芬蘭也將與歐盟及北約盟國商議後續行動。",
+    "en": "Finnish President Alexander Stubb's office said Vladimir Putin called him on December 28 and admitted that the Kh-101 cruise missile Finland shot down on December 23 was Russian, blaming a technical malfunction for its entry into Finnish airspace, expressing regret and pledging an investigation to prevent a repeat; Stubb said Putin apologised during the roughly 45-minute call. Stubb demanded a full explanation and cooperation and questioned the malfunction account, saying Finland already knows the missile's launch site, time and flight path. It was the first Russian missile shot down over NATO territory since the war in Ukraine began; Finnish and Russian border officials meet on December 29, and Finland will decide further steps with EU and NATO allies."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "斯波坎發言人評論報",
+      "en": "The Spokesman-Review"
+     },
+     "url": "https://www.spokesman.com/stories/2026/dec/28/putin-admits-russian-missile-strayed-into-finland-/"
+    },
+    {
+     "name": {
+      "zh": "風傳媒",
+      "en": "Storm Media"
+     },
+     "url": "https://www.storm.mg/article/11195352"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "伊朗稱再有3艘油輪觸雷　批美方提議非外交",
+    "en": "Iran says 3 more tankers hit mines, spurns US outreach"
+   },
+   "body": {
+    "zh": "伊朗軍方 28 日透過塔斯尼姆通訊社表示，27 日晚間至 28 日清晨又有 3 艘油輪在荷莫茲海峽以東進入其劃定的禁區後觸雷起火，此前伊朗方面稱 27 日已有 4 艘油輪觸雷；伊方未公布船名、船旗或船員狀況，相關說法尚未獲獨立證實。英國海事貿易行動辦公室另通報，27 日一艘油輪在阿曼海薩卜東北方遭不明飛行物擊中，船員均安全。伊朗外交部發言人巴蓋伊批評美方的接觸提議排除制裁與海上封鎖議題，「不是外交」，美方未立即回應。",
+    "en": "Iran's military said on December 28, via the Tasnim news agency, that three more tankers caught fire after hitting mines east of the Strait of Hormuz between the evening of December 27 and early December 28 after entering a zone Tehran calls restricted, following Iranian claims that four tankers struck mines on December 27; Iran did not name the ships, their flags or the crews' condition, and the claims have not been independently verified. Separately, the UK Maritime Trade Operations centre reported that a tanker was hit by an unidentified projectile northeast of Khasab, Oman, on December 27, with all crew safe. Iranian Foreign Ministry spokesman Esmaeil Baghaei said a US outreach that excludes sanctions and the naval blockade is 'not diplomacy', and Washington did not immediately comment."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "Profile News",
+      "en": "Profile News"
+     },
+     "url": "https://www.profilenews.com/en/strait-of-hormuz-tanker-fires-dec-28-2026/"
+    },
+    {
+     "name": {
+      "zh": "Worldwide News",
+      "en": "Worldwide News"
+     },
+     "url": "https://www.worldwidenews.ca/three-tankers-hit-mines-near-hormuz-tehran-rejects-talks/"
+    },
+    {
+     "name": {
+      "zh": "商業紀錄報",
+      "en": "Business Recorder"
+     },
+     "url": "https://www.brecorder.com/news/40455589/oil-futures-stabilise-after-spike-from-us-strike-on-cuba"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "南韓大法院長彈劾案　憲法法院今首開庭",
+    "en": "Korea court opens chief justice impeachment hearing today"
+   },
+   "body": {
+    "zh": "南韓憲法法院訂於 29 日下午 3 時（台北時間下午 2 時）舉行大法院長曹喜大彈劾案首次準備程序庭，這是南韓史上首位遭彈劾的大法院長。執政黨共同民主黨主導通過的彈劾案指控他對前總統尹錫悅 2024 年戒嚴應對不力、處理李在明總統涉及的 5 件刑案程序失當，以及延宕大法官提名逾 7 個月。憲法法院表示，捲入利益衝突爭議的法官將不迴避、參與全院審理；法院須在 2027 年 6 月 8 日前作出裁決，而曹喜大將於 6 月 5 日退休，若先退休則案件將不經裁決而駁回。",
+    "en": "South Korea's Constitutional Court holds its first preparatory hearing at 3 p.m. on December 29 (2 p.m. Taipei time) in the impeachment trial of Chief Justice Jo Hee-de, the first chief justice in the country's history to be impeached. The motion, pushed through by the ruling Democratic Party, accuses him of responding inadequately to former President Yoon Suk Yeol's 2024 martial-law declaration, mishandling procedure in five criminal cases involving President Lee Jae Myung, and delaying a justice's nomination for more than seven months. The court said justices facing conflict-of-interest questions will not recuse themselves from the full-bench trial; it must rule by June 8, 2027, but Jo retires on June 5, and the case would be dismissed without a ruling if he retires first."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "韓國中央日報",
+      "en": "Korea JoongAng Daily"
+     },
+     "url": "https://www.koreajoongangdaily.com/korea/constitutional-court-sets-dec-29-hearing-in-historic-impeachment-trial-of-chief-justice-jo/13021835"
+    },
+    {
+     "name": {
+      "zh": "韓國SBS",
+      "en": "SBS News"
+     },
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008913576"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "台積電傳明年先進製程再漲價　幅度5%至10%",
+    "en": "TSMC reportedly lifting advanced-node prices 5-10% next year"
+   },
+   "body": {
+    "zh": "經濟日報 29 日報導，因先進製程產能吃緊，台積電明年將再調漲報價，幅度依客戶採用的製程與訂單量約 5% 至 10%，業界並看好未來四年價格「不是問題」；報導指 2 奈米家族（含 A16）產能嚴重供不應求。台積電 28 日重申不評論價格，表示定價策略以策略為導向、而非機會導向，並將持續與客戶密切合作。台積電今年前三季資本支出合計 406.4 億美元，全年預估 600 億至 640 億美元。",
+    "en": "Economic Daily News reported on December 29 that, with advanced-node capacity tight, TSMC will raise prices again next year by about 5% to 10% depending on the process and order volume, and that the industry sees pricing as 'not a problem' for the next four years; the report said capacity in the 2nm family, including A16, is heavily oversubscribed. TSMC reiterated on December 28 that it does not comment on pricing, saying its pricing is strategy-driven rather than opportunity-driven and that it will keep working closely with customers. TSMC's capital spending in the first three quarters of this year totalled US$40.64 billion, with full-year spending expected at US$60 billion to US$64 billion."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5612/9967294"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5607/9967489"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "長鑫存儲移出五角大廈清單　記憶體股走低",
+    "en": "CXMT dropped from Pentagon list; memory stocks slide"
+   },
+   "body": {
+    "zh": "美國聯邦公報 28 日刊登，國防部將中國最大 DRAM 廠長鑫存儲自「1260H」中國軍事企業清單中移除，未說明具體理由，但表示此舉不影響日後以其他依據重新列入的權力。消息傳出後美股記憶體族群走弱，美光與 SK 海力士 ADR 早盤一度各跌約 3%，美光終場收跌 1.81%。長鑫存儲是中國自主 AI 晶片供應鏈的關鍵一環，正與三星、SK 海力士和美光競爭。",
+    "en": "The US Federal Register showed on December 28 that the Defense Department removed CXMT, China's largest DRAM maker, from its '1260H' list of Chinese military companies, without giving a specific reason, while saying the move does not affect its power to relist the firm on other grounds. Memory stocks weakened on the news, with Micron and SK hynix's ADR each down about 3% in early trading and Micron closing 1.81% lower. CXMT is a key part of China's domestic AI-chip supply chain and increasingly competes with Samsung, SK hynix and Micron."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612290011.aspx"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/123398/9967203"
+    },
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "Liberty Times Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5686383"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美襲古巴引避險買美元　日圓貶至7月來新低",
+    "en": "Cuba strike lifts dollar; yen hits weakest since July"
+   },
+   "body": {
+    "zh": "美軍空襲古巴後，投資人買進美元避險，日圓兌美元在日本時間 28 日晚間 10 時 30 分後的紐約盤一度貶至 162.60 至 162.70 日圓，為今年 7 月美日聯手干預匯市以來最弱。黃金與比特幣同步走低。國際油價則在消息傳出後一度較前一日收盤上漲約 1 美元，隨後回落至平盤附近，分析師認為古巴是石油淨進口國，對供給影響有限。",
+    "en": "After the US strikes on Cuba, investors bought dollars as a haven, and the yen weakened to 162.60-162.70 per dollar in New York trading after 10:30 p.m. Japan time on December 28, its weakest since Japan and the US jointly intervened in the currency market in July. Gold and bitcoin fell. Oil briefly rose about US$1 above the previous close on the news before falling back to around flat, with analysts noting that Cuba is a net oil importer and the strike is unlikely to affect supply."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612290006.aspx"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/123398/9967203"
+    },
+    {
+     "name": {
+      "zh": "商業紀錄報",
+      "en": "Business Recorder"
+     },
+     "url": "https://www.brecorder.com/news/40455589/oil-futures-stabilise-after-spike-from-us-strike-on-cuba"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "中國腿式機器人出口管制　今日起生效",
+    "en": "China's export controls on legged robots take effect today"
+   },
+   "body": {
+    "zh": "中國商務部與海關總署對部分腿式與輪足機器人及相關物項實施的出口管制，自 29 日起生效，出口須向國務院商務主管部門申請許可。管制範圍涵蓋整機、最大扭矩逾 200 牛頓米且扭矩密度逾每公斤 100 牛頓米的一體化關節，以及專用作業系統、模擬與訓練軟體和機械手臂、靈巧手等 10 類技術。商務部表示這些物項可用於偵察、排爆等軍事用途，屬軍民兩用，並稱將核准合規申請、維護全球供應鏈穩定。",
+    "en": "Export controls by China's commerce ministry and customs administration on some legged and wheel-legged robots and related items take effect on December 29, requiring exporters to obtain a licence from the State Council's commerce authority. The controls cover complete robots, integrated joints with maximum torque above 200 newton-metres and torque density above 100 newton-metres per kilogram, dedicated operating, simulation and training software, and 10 categories of technology including robotic-arm design and dexterous hands. The ministry said the items can be used for military tasks such as reconnaissance and bomb disposal and are therefore dual-use, adding that it will approve compliant applications and protect global supply-chain stability."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/7331/9911886"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5607/9967548"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "景氣燈號連12紅創紀錄　國發會估出口續雙位數",
+    "en": "Taiwan's red business signal hits record 12th month"
+   },
+   "body": {
+    "zh": "國發會 28 日公布 11 月景氣對策信號綜合判斷分數為 39 分，較 10 月減少 1 分，仍亮紅燈，連續 12 個月紅燈創歷史最長紀錄；分數下滑主因 M1B 年增率由 7% 降至 4.8%。領先指標連續 2 個月下滑，同時指標則上升 1.02%。國發會表示，若全球 AI 資本支出維持高檔，明年出口可望延續雙位數成長，但因基期較高與外部不確定性，經濟成長將較今年放緩，並點名美國 AI 監管與晶片出口管制為風險。",
+    "en": "Taiwan's National Development Council said on December 28 that November's business-cycle score was 39, down 1 point from October but still flashing red, making it a record 12th straight red month; the dip came mainly as M1B money-supply growth slowed from 7% to 4.8%. The leading index fell for a second month, while the coincident index rose 1.02%. The council said exports could keep growing at double-digit rates next year if global AI capital spending stays high, but that a higher base and external uncertainty mean slower growth than this year, citing US AI regulation and chip export controls as risks."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/7238/9966711"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-28",
+   "close": 37870.34,
+   "change": -169.68,
+   "pct": -0.45,
+   "open": 37965.71,
+   "high": 38220.84,
+   "low": 37208.29,
+   "prev": 38040.02,
+   "turnover": {
+    "zh": "5,283.6 億元",
+    "en": "NT$528.4 billion"
+   },
+   "headline": {
+    "zh": "台股盤中殺逾800點　收跌169點失守3萬8",
+    "en": "TAIEX swings 1,000 points, ends down 169 below 38,000"
+   },
+   "body": {
+    "zh": "加權指數 28 日以 37,965.71 點開出，盤中一度重挫逾 800 點至 37,208.29 點，最高 38,220.84 點，終場下跌 169.68 點（0.45%）收 37,870.34 點，失守 38,000 點。成交值 5,283.6 億元，為今年次低量，上漲 265 家、下跌 747 家、平盤 88 家。台積電平盤收 2,120 元，為指數自低點回升的主要支撐；聯發科跌 1.14% 收 3,475 元，鴻海跌 2 元收 223 元，台達電漲 10 元收 1,045 元，世芯-KY 跌 7.64%、創意跌 6.52%，機器人族群多檔漲停，資訊服務股則重挫。市場聚焦川普讓晶片出口管制法案不簽也不否決而將自動生效，以及中國可能採取反制，早盤賣壓沉重；金融指數下跌 1.49%。櫃買指數下跌 1.35 點（0.47%）收 288.87 點。",
+    "en": "The TAIEX opened at 37,965.71 on December 28, plunged more than 800 points to an intraday low of 37,208.29 and touched a high of 38,220.84 before closing down 169.68 points (0.45%) at 37,870.34, below the 38,000 mark. Turnover was NT$528.4 billion, the second-lowest of the year, with 265 stocks up, 747 down and 88 unchanged. TSMC closed flat at NT$2,120 and was the main support as the index recovered from its low; MediaTek fell 1.14% to NT$3,475, Hon Hai lost NT$2 to NT$223, Delta Electronics gained NT$10 to NT$1,045, Alchip dropped 7.64% and GUC 6.52%, while several robotics stocks hit limit-up and IT-services shares slumped. Selling was heavy early as investors focused on Trump letting the chip export-control bill become law without signing or vetoing it and on possible Chinese countermeasures; the financial index fell 1.49%. The TPEx index fell 1.35 points (0.47%) to 288.87."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": 14.66
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": 17.92
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": -6.27
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": 26.31,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資買超 14.66 億元、連 3 日買超，投信買超 17.92 億元、終止連 3 日賣超，自營商賣超 6.27 億元，三大法人合計買超 26.31 億元。",
+    "en": "Foreign investors bought a net NT$1.47 billion for a third straight day of net buying, investment trusts bought NT$1.79 billion to end a three-day selling streak, and dealers sold NT$627 million, for a combined net purchase of NT$2.63 billion."
+   },
+   "otc": {
+    "close": 288.87,
+    "change": -1.35,
+    "pct": -0.47
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612280110.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612280127.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612280163.aspx"
+    },
+    {
+     "name": {
+      "zh": "聯合新聞網",
+      "en": "UDN"
+     },
+     "url": "https://udn.com/news/story/7251/9966430"
+    },
+    {
+     "name": {
+      "zh": "方格子",
+      "en": "Vocus"
+     },
+     "url": "https://vocus.cc/article/6b322186fd8978000171f90a"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-28",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 50481.92,
+     "change": -57.23,
+     "pct": -0.11
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7418.97,
+     "change": -11.96,
+     "pct": -0.16
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 25090.63,
+     "change": -96.52,
+     "pct": -0.38
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9825.07,
+     "change": 81.82,
+     "pct": 0.84
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 348.03,
+     "change": null,
+     "pct": -0.02
+    }
+   ],
+   "headline": {
+    "zh": "美襲古巴壓抑美股　費半尾盤逆勢收漲",
+    "en": "Cuba strike weighs on stocks; chips rally late"
+   },
+   "body": {
+    "zh": "美股 28 日主要指數收黑，道瓊下跌 57.23 點（0.11%）收 50,481.92 點，標普 500 下跌 11.96 點（0.16%）收 7,418.97 點，那指下跌 96.52 點（0.38%）收 25,090.63 點。美軍空襲古巴升高地緣政治不確定性，加上晶片出口管制法案將自動生效、美中貿易緊張升溫，壓抑年底行情；長鑫存儲遭移出五角大廈清單也拖累記憶體股，美光跌 1.81%，Meta 跌 1.06%、Alphabet 跌 0.94%、微軟跌 0.62%、蘋果跌 0.55%。晶片股早盤一度下挫，尾盤回升，費城半導體指數上漲 81.82 點（0.84%）收 9,825.07 點，應用材料漲 2.17%、博通漲 1.44%、超微漲 0.63%。台積電 ADR 自早盤跌勢回升，收 348.03 美元、微跌 0.02%；台指期夜盤上漲 644 點收 38,627 點。",
+    "en": "Major US indexes closed lower on December 28: the Dow fell 57.23 points (0.11%) to 50,481.92, the S&P 500 lost 11.96 points (0.16%) to 7,418.97 and the Nasdaq dropped 96.52 points (0.38%) to 25,090.63. The US strikes on Cuba raised geopolitical uncertainty and, together with the chip export-control bill set to become law and rising US-China trade tensions, weighed on the year-end rally; the removal of CXMT from the Pentagon list also hit memory stocks, with Micron down 1.81%, while Meta fell 1.06%, Alphabet 0.94%, Microsoft 0.62% and Apple 0.55%. Chip stocks fell early but recovered late, lifting the SOX 81.82 points (0.84%) to 9,825.07, with Applied Materials up 2.17%, Broadcom 1.44% and AMD 0.63%. The TSMC ADR recovered from early losses to close at US$348.03, down 0.02%, and Taiwan index futures rose 644 points to 38,627 in night trading."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "Liberty Times Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5686383"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/123398/9967558"
+    },
+    {
+     "name": {
+      "zh": "NOWnews",
+      "en": "NOWnews"
+     },
+     "url": "https://www.nownews.com/news/6904392"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/123398/9967203"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/29（二）",
+     "en": "Dec 29 (Tue)"
+    },
+    "text": {
+     "zh": "中國腿式機器人出口管制生效；中研院經濟所發布台灣經濟預測",
+     "en": "China's legged-robot export controls take effect; Academia Sinica releases Taiwan economic forecast"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/29（二）22:00",
+     "en": "Dec 29 (Tue) 22:00"
+    },
+    "text": {
+     "zh": "美國 10 月 S&P CoreLogic Case-Shiller 20 城房價指數",
+     "en": "US October Case-Shiller 20-city home price index"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/30（三）02:00",
+     "en": "Dec 30 (Wed) 02:00"
+    },
+    "text": {
+     "zh": "美國財政部標售 440 億美元 7 年期公債",
+     "en": "US Treasury auctions US$44 billion of 7-year notes"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/31（四）凌晨",
+     "en": "Dec 31 (Thu) early hours"
+    },
+    "text": {
+     "zh": "美國聯準會公布 12 月會議紀錄（美東 30 日）",
+     "en": "Fed releases minutes of its December meeting (Dec 30 US time)"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/5607/9967548"
+   },
+   {
+    "name": {
+     "zh": "Investrade",
+     "en": "Investrade"
+    },
+    "url": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/"
+   },
+   {
+    "name": {
+     "zh": "Trading Economics",
+     "en": "Trading Economics"
+    },
+    "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-21",
+     39520.69
+    ],
+    [
+     "2026-12-22",
+     38667.49
+    ],
+    [
+     "2026-12-23",
+     37271.13
+    ],
+    [
+     "2026-12-24",
+     38040.02
+    ],
+    [
+     "2026-12-28",
+     37870.34
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-21",
+     25017.28
+    ],
+    [
+     "2026-12-22",
+     24745.98
+    ],
+    [
+     "2026-12-23",
+     25028.96
+    ],
+    [
+     "2026-12-24",
+     25187.15
+    ],
+    [
+     "2026-12-28",
+     25090.63
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-21",
+     10125.62
+    ],
+    [
+     "2026-12-22",
+     9662.64
+    ],
+    [
+     "2026-12-23",
+     9831.27
+    ],
+    [
+     "2026-12-24",
+     9743.25
+    ],
+    [
+     "2026-12-28",
+     9825.07
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612210111.aspx"
+   },
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Nextapple"
+    },
+    "url": "https://news.nextapple.com/finance/20261222/B12936FFC2BF768E3758F225BD0527DD"
+   },
+   {
+    "name": {
+     "zh": "中央社（華視轉載）",
+     "en": "CNA via CTS"
+    },
+    "url": "https://news.cts.com.tw/cna/money/202612/202612223114583.html"
+   },
+   {
+    "name": {
+     "zh": "經濟日報",
+     "en": "Economic Daily News"
+    },
+    "url": "https://money.udn.com/money/story/123398/9956793"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612230151.aspx"
+   },
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Nextapple"
+    },
+    "url": "https://news.nextapple.com/finance/20261224/4F0AFD6C8C30DBB71C411FD07509D2E7"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612240145.aspx"
+   },
+   {
+    "name": {
+     "zh": "Beloud",
+     "en": "Beloud"
+    },
+    "url": "https://www.beloud.com/news/154091432"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612280110.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "Liberty Times Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5686383"
+   }
+  ]
+ }
+}
