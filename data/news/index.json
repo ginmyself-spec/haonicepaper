@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-27",
+ "latest": "2026-12-28",
  "days": [
+  {
+   "date": "2026-12-28",
+   "summary": {
+    "zh": "塞國學運候選人勝選；川普讓晶片法自動生效",
+    "en": "Serbia student-backed candidate wins; chip bill to become law"
+   }
+  },
   {
    "date": "2026-12-27",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "聯合國推代理秘書長；美國會通過晶片管制",
     "en": "UN picks caretaker chief; Congress passes chip curbs"
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "summary": {
-    "zh": "美參院擋國防法65年首見；晶片管制案闖關",
-    "en": "Senate stalls defense bill; chip curbs advance"
    }
   }
  ]
