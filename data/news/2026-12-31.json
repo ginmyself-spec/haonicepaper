@@ -1,0 +1,689 @@
+{
+ "date": "2026-12-31",
+ "updated": "2026-12-31T07:51:47+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "俄烏新年停火生效；聯準會紀要釋續升息訊號",
+  "en": "Russia-Ukraine New Year truce begins; Fed minutes signal more hikes"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "俄烏48小時新年停火生效　停火前基輔遭猛襲",
+    "en": "Russia-Ukraine 48-hour New Year truce begins after heavy strikes"
+   },
+   "body": {
+    "zh": "美方斡旋的俄烏 48 小時新年停火於台北時間 31 日清晨 5 時（莫斯科時間午夜）生效，雙方在停火前的 30 日各交換 350 名戰俘，31 日預計再各換 350 人。烏克蘭總統澤倫斯基表示，俄軍在停火前一晚以逾 50 枚飛彈和約 350 架無人機攻擊烏國關鍵設施，能源業者 DTEK 稱基輔 10 個區中有 7 區停電；俄方則指控烏軍以無人機攻擊庫斯克州，造成平民死傷。俄國防部表示會遵守停火，但若烏方違規將予以回應，烏軍總參謀部則提醒民眾停火期間不要忽視空襲警報。",
+    "en": "A US-brokered 48-hour New Year ceasefire between Russia and Ukraine took effect at 5 a.m. Taipei time on December 31 (midnight in Moscow), after each side released 350 prisoners of war on December 30, with another 350 each due on December 31. Ukrainian President Volodymyr Zelensky said Russia fired more than 50 missiles and about 350 drones at key infrastructure the night before the truce, and energy company DTEK said 7 of Kyiv's 10 districts lost power; Russia accused Ukraine of a drone attack in the Kursk region that killed and injured civilians. Russia's Defense Ministry said it would observe the truce but respond to any violation, while Ukraine's General Staff urged people not to ignore air-raid alerts during the pause."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "香港01",
+      "en": "HK01"
+     },
+     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60427551/%E4%BF%84%E7%83%8F%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E6%AD%A3%E5%BC%8F%E7%94%9F%E6%95%88%E7%82%BA%E6%9C%9F48%E5%B0%8F%E6%99%82-%E9%9B%99%E6%96%B9%E5%81%9C%E7%81%AB%E5%89%8D%E5%90%84%E4%BA%A4%E6%8F%9B350%E5%90%8D%E6%88%B0%E4%BF%98"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612310003.aspx"
+    },
+    {
+     "name": {
+      "zh": "民視新聞",
+      "en": "FTV News"
+     },
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C31W0083"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "川普普丁通話40分鐘　克宮：1月或重啟和談",
+    "en": "Trump, Putin talk for 40 minutes; Kremlin eyes January talks"
+   },
+   "body": {
+    "zh": "俄羅斯總統普丁與美國總統川普於 30 日通話約 40 分鐘，克宮外事助理烏沙可夫表示通話由俄方提出，內容涵蓋烏克蘭戰事與美軍空襲古巴，並說新一輪由美方斡旋的和談最快可能於 1 月在阿布達比舉行。烏沙可夫指出，普丁在通話中轉達了古巴總統狄亞士－卡奈爾對防止局勢升級的看法。川普隨後在社群平台發文說，他強烈感覺普丁希望結束戰爭；澤倫斯基則指責俄方以大規模空襲破壞外交努力。",
+    "en": "Russian President Vladimir Putin and US President Donald Trump spoke for about 40 minutes on December 30; Kremlin aide Yuri Ushakov said Russia requested the call, which covered the war in Ukraine and the US strike on Cuba, and that a new round of US-mediated talks could be held in Abu Dhabi as early as January. Ushakov said Putin relayed Cuban President Miguel Diaz-Canel's views on preventing escalation. Trump wrote on social media afterwards that he had a strong feeling Putin wants to end the war, while Zelensky accused Russia of undermining diplomacy with its mass air strikes."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "莫斯科時報",
+      "en": "The Moscow Times"
+     },
+     "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-attack-on-cuba-in-latest-phone-call-a812644"
+    },
+    {
+     "name": {
+      "zh": "民視新聞",
+      "en": "FTV News"
+     },
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C31W0083"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "古巴否認與美談判　華郵民調近6成反對空襲",
+    "en": "Cuba denies US talks; poll finds 58% oppose strikes"
+   },
+   "body": {
+    "zh": "古巴常駐聯合國代表 30 日否認古方與美國有任何談判，並表示古巴不會在壓力下談判，回應川普 29 日稱國務卿盧比歐與古巴對話「非常順利」的說法。《華盛頓郵報》28 日以簡訊調查 1,019 名美國成年人（誤差正負 3.3 個百分點），結果 58% 反對美軍空襲古巴、27% 支持，民主黨與獨立選民多數反對，共和黨支持者多數支持。另據福斯新聞引述一名美國資深官員說法，空襲前有關古巴無人機機隊的情資，是由古巴政府內部異議人士主動提供。",
+    "en": "Cuba's ambassador to the UN on December 30 denied any negotiations with the United States and said Havana will not negotiate under pressure, responding to Trump's December 29 claim that talks led by Secretary of State Marco Rubio were going very well. A Washington Post text-message poll of 1,019 US adults conducted on December 28 (margin of error plus or minus 3.3 points) found 58% opposed the US strikes on Cuba and 27% supported them, with most Democrats and independents opposed and most Republicans in favor. Separately, a senior US official told Fox News that intelligence on Cuba's drone fleet before the strikes was volunteered by dissidents inside the Cuban government."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由時報",
+      "en": "Liberty Times"
+     },
+     "url": "https://news.ltn.com.tw/news/world/paper/1784313"
+    },
+    {
+     "name": {
+      "zh": "界面新聞",
+      "en": "Jiemian"
+     },
+     "url": "https://www.jiemian.com/article/15507579.html"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612310008.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612310010.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "胡塞稱襲擊沙國能源設施　揚言攻紅海港口",
+    "en": "Houthis claim Saudi energy attacks, threaten Red Sea ports"
+   },
+   "body": {
+    "zh": "葉門胡塞組織發言人薩雷亞 29 日晚間宣稱，對沙烏地阿拉伯納吉蘭與吉贊的能源儲存設施、延布以東的沙烏地阿美泵站以及阿布哈國際機場發動攻擊，稱是報復沙國主導的聯軍空襲胡塞控制區的石油設施。沙國當局未立即證實，聯軍發言人則表示沙國戰機摧毀了葉門境內生產彈道飛彈與無人機零件的工坊。英國海事貿易行動辦公室（UKMTO）稱，30 日清晨一艘油輪在吉贊煉油廠遭不明彈體擊中，船員安全；胡塞相關機構並要求沙國吉達、延布等 7 座紅海港口立即撤離，警告將成為軍事行動區域。",
+    "en": "Yemen's Houthi spokesman Yahya Saree claimed late on December 29 that the group attacked energy storage sites in Najran and Jazan, a Saudi Aramco pumping station east of Yanbu and Abha International Airport in Saudi Arabia, calling it retaliation for strikes by the Saudi-led coalition on Houthi-held oil facilities. Saudi authorities did not immediately confirm the claims, while a coalition spokesman said Saudi jets destroyed workshops in Yemen making ballistic missile and drone parts. The UK Maritime Trade Operations agency said a tanker was hit by an unknown projectile at the Jazan refinery early on December 30, with the crew safe, and a Houthi-run body called for the immediate evacuation of seven Saudi Red Sea ports including Jeddah and Yanbu, warning they would become a theater of military operations."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "半島電視台",
+      "en": "Al Jazeera"
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "伊朗稱荷莫茲多艘油輪觸雷起火　說法難查證",
+    "en": "Iran says several tankers hit mines in Hormuz; claims unverified"
+   },
+   "body": {
+    "zh": "伊朗海軍 30 日表示，29 日晚間至 30 日清晨有 3 艘油輪在荷莫茲海峽以東禁航區觸雷失去動力，連同 29 日另一艘，共 4 艘起火，並稱這些船隻關閉了導航與識別系統；革命衛隊海軍也宣稱另有 2 艘油輪 30 日清晨爆炸起火，指其沿未經許可的航線走私石油。兩者都未公布船名或船員傷亡情況，相關說法無法獨立查證。英國海事貿易行動辦公室 29 日晚間通報一艘入港油輪遭不明彈體擊中、船員安全；美國財政部長貝森特上週曾指革命衛隊有關油輪觸雷的說法是在說謊。",
+    "en": "Iran's navy said on December 30 that three tankers were disabled after hitting mines in a prohibited area east of the Strait of Hormuz between late December 29 and early December 30, bringing to four the number it said caught fire overnight, and accused the ships of sailing with navigation and identification systems switched off; the Revolutionary Guards' navy separately claimed two more tankers exploded and caught fire early on December 30, accusing them of smuggling oil on unauthorized routes. Neither force named the vessels or said whether crews were hurt, and the claims could not be independently verified. The UK Maritime Trade Operations agency reported late on December 29 that an inbound tanker was struck by an unknown projectile with its crew safe, while US Treasury Secretary Scott Bessent said last week the Guards were lying about tankers hitting mines."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "The Defense Post",
+      "en": "The Defense Post"
+     },
+     "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+    },
+    {
+     "name": {
+      "zh": "新華社英文網",
+      "en": "Xinhua"
+     },
+     "url": "https://english.news.cn/20261230/8acd5709e5ec4d73997377262b593bb1/c.html"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "聯準會紀要　幾乎全體官員認同續升息",
+    "en": "Fed minutes: nearly all officials see more hikes"
+   },
+   "body": {
+    "zh": "美國聯準會於台北時間 31 日凌晨 3 時公布 12 月 8 日至 9 日會議紀要，顯示與會者一致支持升息 1 碼至 4.00% 至 4.25%，幾乎所有官員認為後續進一步升息可能是適當的，多數人評估通膨降溫進展已經停滯。紀要指出，少數官員準備在通膨未明顯回落時採取大於 1 碼的升幅；點陣圖中位數顯示明年還將升息 2 次，18 位官員中有 8 位預期升 3 次。紀要公布後標普 500 指數跌近 1%，市場預期 1 月 26 日至 27 日的會議將再升息。",
+    "en": "The Federal Reserve released minutes of its December 8-9 meeting at 3 a.m. Taipei time on December 31, showing a unanimous vote to raise rates by a quarter point to 4.00%-4.25% and that almost all officials judged further increases likely appropriate, with most saying progress on inflation had stalled. A couple of officials were prepared to move by more than a quarter point if inflation failed to ease convincingly; the median dot shows two more hikes next year, with 8 of 18 officials expecting three. The S&P 500 fell almost 1% after the release, and investors expect another increase at the January 26-27 meeting."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "英文虎報",
+      "en": "The Standard"
+     },
+     "url": "https://www.thestandard.com.hk/finance/article/352736/Fed-December-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue (cnyes)"
+     },
+     "url": "https://news.cnyes.com/news/id/6709348"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "紐時：SpaceX暗用Anthropic模型　訓練Grok",
+    "en": "NYT: SpaceX used Anthropic models to train Grok"
+   },
+   "body": {
+    "zh": "《紐約時報》30 日引述現任與前任員工報導，SpaceX 工程師以「蒸餾」方式，利用 Anthropic 的 AI 模型輸出訓練旗下聊天機器人 Grok，而 Anthropic 的服務條款禁止這種做法。報導指出，在 Anthropic 高層抗議後，SpaceX 上月已切斷員工對該模型的存取權，相關訓練計畫也已中止；馬斯克對報導提出異議，稱雙方已解決存取問題。SpaceX 股價 30 日收跌 2.27%，消息也加深市場對 AI 交易的疑慮。",
+    "en": "The New York Times reported on December 30, citing current and former employees, that SpaceX engineers used distillation to train the company's Grok chatbot on outputs from Anthropic's AI models, a practice Anthropic's terms of service prohibit. After protests from senior Anthropic executives, SpaceX cut staff access to the models last month and halted the project, the report said; Elon Musk disputed the account, saying the two companies had resolved the access issue. SpaceX shares closed down 2.27% on December 30, and the news added to doubts about the AI trade."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202612310005.aspx"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue (cnyes)"
+     },
+     "url": "https://news.cnyes.com/news/id/6709348"
+    },
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "Liberty Times Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5688528"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美原油庫存大增　國際油價跌約3%",
+    "en": "US crude stocks jump; oil falls about 3%"
+   },
+   "body": {
+    "zh": "國際油價 30 日走低，西德州中級原油 2 月期貨下跌 3.3%，收每桶 76.36 美元；布蘭特原油 2 月期貨下跌 2.6%，收每桶 87.03 美元。據中央社報導，美國原油庫存大幅增加，壓過市場對中東供應的擔憂，鉅亨網報導庫存意外增加約 500 萬桶。同一天伊朗宣稱荷莫茲海峽多艘油輪觸雷起火，葉門胡塞組織也宣稱攻擊沙國能源設施，但油價仍延續近期跌勢。",
+    "en": "Oil prices fell on December 30, with February WTI down 3.3% to settle at US$76.36 a barrel and February Brent down 2.6% at US$87.03. CNA reported that a sharp rise in US crude inventories outweighed concerns over Middle East supply, and Anue said stocks unexpectedly rose by about 5 million barrels. Prices extended their recent slide even as Iran claimed several tankers had hit mines in the Strait of Hormuz and Yemen's Houthis said they attacked Saudi energy sites the same day."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612310012.aspx"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue (cnyes)"
+     },
+     "url": "https://news.cnyes.com/news/id/6709702"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "投審會通過輝達增資15億　加速北士科總部",
+    "en": "Taiwan approves Nvidia NT$1.5bn injection for HQ"
+   },
+   "body": {
+    "zh": "經濟部投審會 30 日通過 11 件重大投資案，其中輝達以新台幣 15 億元增資在台子公司，用於取得北投士林科技園區地上權並開發商業大樓，輝達累計在台投資已逾 58 億元。鴻海獲准以 1.88 億美元增資美國子公司，在矽谷設立 AI 機櫃實驗室與新產品導入產線，另分別以 1.17 億與 1.14 億美元增資越南子公司，興建生產伺服器與記憶體的廠房。投審會當天共核准 8 件對外投資，金額合計 13.8 億美元。",
+    "en": "Taiwan's Ministry of Economic Affairs investment commission approved 11 major investment cases on December 30, including a NT$1.5 billion capital injection by Nvidia into its Taiwan unit to acquire land-use rights and develop a commercial building in the Beitou-Shilin Science Park, taking Nvidia's cumulative investment in Taiwan above NT$5.8 billion. Hon Hai was cleared to inject US$188 million into its US subsidiary to set up an AI rack lab and a new-product production line in Silicon Valley, plus US$117 million and US$114 million into Vietnamese units for a plant making servers and memory. In total the commission approved eight outbound investments worth US$1.38 billion that day."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/7307/9971937"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "日韓股市封關　全年皆漲逾2成",
+    "en": "Japan, Korea markets end 2026 up over 20%"
+   },
+   "body": {
+    "zh": "日本與南韓股市 30 日完成 2026 年最後一個交易日，日經 225 指數當天上漲 0.50% 收 61,060.46 點，全年上漲 21.3%，全年漲點逾萬點創紀錄；南韓 KOSPI 指數收 5,177.80 點，全年上漲 22.9%。AI 與晶片熱潮是兩市全年上漲的主要推力，但兩者都已自 6 月的歷史高點大幅回吐。台股則在 31 日封關，外資今年以來累計賣超台股約 3.4 兆元。",
+    "en": "Japanese and South Korean stock markets completed their last trading day of 2026 on December 30: the Nikkei 225 rose 0.50% on the day to 61,060.46, up 21.3% for the year with a record annual gain of more than 10,000 points, while the KOSPI closed at 5,177.80, up 22.9% for the year. Enthusiasm for AI and chips drove both markets' annual gains, though both have given back much of their ground since record highs in June. Taiwan's market closes for the year on December 31, with foreign investors having net sold about NT$3.4 trillion of Taiwan shares so far this year."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/5599/9971573"
+    },
+    {
+     "name": {
+      "zh": "風傳媒",
+      "en": "Storm Media"
+     },
+     "url": "https://www.storm.mg/article/11196137"
+    },
+    {
+     "name": {
+      "zh": "風傳媒",
+      "en": "Storm Media"
+     },
+     "url": "https://www.storm.mg/article/11196154"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-30",
+   "close": 39075.91,
+   "change": 301.47,
+   "pct": 0.78,
+   "open": 38718.55,
+   "high": 39122.56,
+   "low": 38373.31,
+   "prev": 38774.44,
+   "turnover": {
+    "zh": "4,584.1 億元",
+    "en": "NT$458.41 billion"
+   },
+   "headline": {
+    "zh": "台積電尾盤撐盤　台股漲301點重返39K",
+    "en": "TSMC lifts late rally; TAIEX gains 301 to retake 39,000"
+   },
+   "body": {
+    "zh": "加權指數 30 日以 38,718.55 點開出，盤中一度下跌逾 400 點至 38,373.31 點，尾盤在台積電帶動下急拉，終場上漲 301.47 點（0.78%）收 39,075.91 點，重返 39,000 點，盤中最高 39,122.56 點。成交值 4,584.1 億元、為今年次低，上漲 531 家、下跌 452 家、平盤 113 家。台積電漲 35 元（1.64%）收 2,175 元，聯發科漲 45 元收 3,720 元，台達電跌 10 元收 1,090 元，鴻海跌 3.5 元收 225.5 元，廣達跌 3 元收 289 元。前一交易日美股四大指數收黑，盤初科技股承壓；Google 與數位發展部傳出資料外洩後，資安股成為焦點，逾 10 檔漲停。櫃買指數下跌 0.79 點（0.26%）收 299.96 點。",
+    "en": "The TAIEX opened at 38,718.55 on December 30 and fell more than 400 points to an intraday low of 38,373.31 before a late rally led by TSMC, closing up 301.47 points (0.78%) at 39,075.91, back above 39,000, after a high of 39,122.56. Turnover was NT$458.41 billion, the second-lowest of the year, with 531 stocks up, 452 down and 113 unchanged. TSMC rose NT$35 (1.64%) to NT$2,175 and MediaTek gained NT$45 to NT$3,720, while Delta Electronics fell NT$10 to NT$1,090, Hon Hai lost NT$3.5 to NT$225.5 and Quanta dropped NT$3 to NT$289. Tech shares were weighed down early after all four major US indexes fell in the previous session, while cybersecurity stocks were in focus after reported data leaks at Google and the Ministry of Digital Affairs, with more than 10 hitting limit-up. The TPEx index slipped 0.79 points (0.26%) to 299.96."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": -164.41
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": 14.92
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": 64.05
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": -85.44,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資賣超 164.41 億元，終止連 4 日買超；投信買超 14.92 億元，自營商買超 64.05 億元，三大法人合計賣超 85.44 億元。",
+    "en": "Foreign investors sold a net NT$16.44 billion, ending four straight days of net buying; investment trusts bought NT$1.49 billion and dealers NT$6.41 billion, for a combined net sale of NT$8.54 billion by the three groups."
+   },
+   "otc": {
+    "close": 299.96,
+    "change": -0.79,
+    "pct": -0.26
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612300126.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612300244.aspx"
+    },
+    {
+     "name": {
+      "zh": "中時新聞網",
+      "en": "China Times"
+     },
+     "url": "https://www.chinatimes.com/realtimenews/20261230002788-260410"
+    },
+    {
+     "name": {
+      "zh": "台視新聞",
+      "en": "TTV News"
+     },
+     "url": "https://news.ttv.com.tw/news/11512300001200W"
+    },
+    {
+     "name": {
+      "zh": "風傳媒",
+      "en": "Storm Media"
+     },
+     "url": "https://www.storm.mg/article/11196006"
+    },
+    {
+     "name": {
+      "zh": "新頭殼",
+      "en": "Newtalk"
+     },
+     "url": "https://newtalk.tw/news/view/2026-12-30/1079527"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-30",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 49962.51,
+     "change": -493.43,
+     "pct": -0.98
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7331.44,
+     "change": -61.96,
+     "pct": -0.84
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 24729.82,
+     "change": -206.51,
+     "pct": -0.83
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9491.35,
+     "change": -143.45,
+     "pct": -1.49
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 341.38,
+     "change": -1.21,
+     "pct": -0.35
+    }
+   ],
+   "headline": {
+    "zh": "聯準會紀要偏鷹　道瓊跌493點失守5萬",
+    "en": "Hawkish Fed minutes; Dow drops 493 below 50,000"
+   },
+   "body": {
+    "zh": "美股 30 日主要指數連 3 日收黑，道瓊下跌 493.43 點（0.98%）收 49,962.51 點、跌破 50,000 點，標普 500 下跌 61.96 點（0.84%）收 7,331.44 點，那指下跌 206.51 點（0.83%）收 24,729.82 點。聯準會會議紀要顯示多數官員認為明年仍需進一步升息，加上市場對 AI 投資報酬與舉債融資的疑慮，以及 SpaceX 傳以 Anthropic 模型訓練 Grok 的報導，壓抑科技股；輝達跌 2.46%、Meta 跌 2.34%、Alphabet 跌 1.23%、美光跌 1.98%，資安股則逆勢走高。費城半導體指數下跌 143.45 點（1.49%）收 9,491.35 點，台積電 ADR 下跌 1.21 美元（0.35%）收 341.38 美元，台指期夜盤下跌 720 點。",
+    "en": "Major US indexes fell for a third straight day on December 30: the Dow lost 493.43 points (0.98%) to 49,962.51, slipping below 50,000, the S&P 500 fell 61.96 points (0.84%) to 7,331.44 and the Nasdaq dropped 206.51 points (0.83%) to 24,729.82. Fed minutes showing most officials see a need for further hikes next year, doubts about returns on and debt financing of AI investment, and a report that SpaceX trained Grok on Anthropic's models weighed on tech; Nvidia fell 2.46%, Meta 2.34%, Alphabet 1.23% and Micron 1.98%, while cybersecurity stocks rose. The SOX fell 143.45 points (1.49%) to 9,491.35, the TSMC ADR lost US$1.21 (0.35%) to US$341.38, and Taiwan index futures fell 720 points in night trading."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "自由財經",
+      "en": "Liberty Times Finance"
+     },
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5688528"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue (cnyes)"
+     },
+     "url": "https://news.cnyes.com/news/id/6709348"
+    },
+    {
+     "name": {
+      "zh": "經濟日報",
+      "en": "Economic Daily News"
+     },
+     "url": "https://money.udn.com/money/story/123398/9972217"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "12/31（四）09:30",
+     "en": "Dec 31 (Thu) 09:30"
+    },
+    "text": {
+     "zh": "中國國家統計局公布 12 月官方製造業與非製造業 PMI（製造業前值 49.4）",
+     "en": "China releases official December manufacturing and non-manufacturing PMIs (manufacturing prior: 49.4)"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/31（四）",
+     "en": "Dec 31 (Thu)"
+    },
+    "text": {
+     "zh": "台股 2026 年封關日，1 月 1 日起休市至 1 月 4 日開紅盤；港股半日市，日韓股市休市",
+     "en": "Taiwan's last trading day of 2026, closed from January 1 until reopening January 4; Hong Kong trades a half day, Japan and South Korea are closed"
+    }
+   },
+   {
+    "time": {
+     "zh": "12/31（四）22:30",
+     "en": "Dec 31 (Thu) 22:30"
+    },
+    "text": {
+     "zh": "美股跨年夜照常全日交易，至台北時間 1 月 1 日清晨 5 時收盤；美債市場依建議提早收市",
+     "en": "US stocks trade a full New Year's Eve session, closing at 5 a.m. Taipei time on January 1; the US bond market closes early as recommended"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "investingLive",
+     "en": "investingLive"
+    },
+    "url": "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/"
+   },
+   {
+    "name": {
+     "zh": "風傳媒",
+     "en": "Storm Media"
+    },
+    "url": "https://www.storm.mg/article/11192852"
+   },
+   {
+    "name": {
+     "zh": "Waypoint Quant",
+     "en": "Waypoint Quant"
+    },
+    "url": "https://waypointquant.com/calendar/this-week"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-23",
+     37271.13
+    ],
+    [
+     "2026-12-24",
+     38040.02
+    ],
+    [
+     "2026-12-28",
+     37870.34
+    ],
+    [
+     "2026-12-29",
+     38774.44
+    ],
+    [
+     "2026-12-30",
+     39075.91
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-23",
+     25028.96
+    ],
+    [
+     "2026-12-24",
+     25187.15
+    ],
+    [
+     "2026-12-28",
+     25090.63
+    ],
+    [
+     "2026-12-29",
+     24936.33
+    ],
+    [
+     "2026-12-30",
+     24729.82
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-23",
+     9831.27
+    ],
+    [
+     "2026-12-24",
+     9743.25
+    ],
+    [
+     "2026-12-28",
+     9825.07
+    ],
+    [
+     "2026-12-29",
+     9634.8
+    ],
+    [
+     "2026-12-30",
+     9491.35
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612230151.aspx"
+   },
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Nextapple"
+    },
+    "url": "https://news.nextapple.com/finance/20261224/4F0AFD6C8C30DBB71C411FD07509D2E7"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612240145.aspx"
+   },
+   {
+    "name": {
+     "zh": "Beloud",
+     "en": "Beloud"
+    },
+    "url": "https://www.beloud.com/news/154091432"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612280110.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "Liberty Times Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5686383"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612290146.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "Liberty Times Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5687420"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612300126.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "Liberty Times Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5688528"
+   }
+  ]
+ }
+}

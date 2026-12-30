@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-30",
+ "latest": "2026-12-31",
  "days": [
+  {
+   "date": "2026-12-31",
+   "summary": {
+    "zh": "俄烏新年停火生效；聯準會紀要釋續升息訊號",
+    "en": "Russia-Ukraine New Year truce begins; Fed minutes signal more hikes"
+   }
+  },
   {
    "date": "2026-12-30",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "俄烏停火互控違規；川普稱將簽晶片法",
     "en": "Russia, Ukraine trade truce charges; Trump to sign chip bill"
-   }
-  },
-  {
-   "date": "2026-12-24",
-   "summary": {
-    "zh": "俄烏耶誕停火生效；美中休戰延長半年",
-    "en": "Russia-Ukraine Christmas truce begins; US-China truce extended"
    }
   }
  ]
