@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-29",
+ "latest": "2026-12-30",
  "days": [
+  {
+   "date": "2026-12-30",
+   "summary": {
+    "zh": "安理會緊急討論美襲古巴；俄烏年末換俘1400人",
+    "en": "UN Council meets on Cuba strikes; 1,400-POW swap begins"
+   }
+  },
   {
    "date": "2026-12-29",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "俄烏耶誕停火生效；美中休戰延長半年",
     "en": "Russia-Ukraine Christmas truce begins; US-China truce extended"
-   }
-  },
-  {
-   "date": "2026-12-23",
-   "summary": {
-    "zh": "川普晤以總理稱暫不攻伊朗；費半重挫4.57%",
-    "en": "Trump, Eisenkot: no immediate Iran strike; SOX sinks 4.57%"
    }
   }
  ]
