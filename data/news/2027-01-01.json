@@ -1,0 +1,687 @@
+{
+ "date": "2027-01-01",
+ "updated": "2027-01-01T07:56:34+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "川普稱未決定再攻伊朗；台股封關全年漲34%",
+  "en": "Trump undecided on Iran strikes; TAIEX ends 2026 up 34%"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "川普稱未決定再攻伊朗　伊朗外長：已備戰",
+    "en": "Trump says no decision yet on new Iran strikes; Tehran says it is ready"
+   },
+   "body": {
+    "zh": "美國總統川普於美國時間 31 日接受 Axios 電話訪問時表示，對於是否重啟對伊朗的大規模軍事行動「還沒有做出決定」，報導於台北時間 1 日凌晨發布。美國官員表示，川普 30 日在佛州海湖莊園與國安團隊會商時評估了多項選項但尚未拍板，他先前曾多次表示將在 1 月決定對伊朗的下一步。伊朗外長阿拉格齊則表示伊朗軍隊已做好準備，警告美方若再度開戰，伊朗的報復範圍將比以往更廣；美國民主黨表示將在新國會就任後推動立法，限制總統恢復大規模作戰的權力。",
+    "en": "US President Donald Trump told Axios in a phone interview on December 31, US time, that he has not yet decided whether to relaunch major military operations against Iran; the report was published early on January 1, Taipei time. US officials said Trump weighed several options but made no decision at a December 30 meeting with his national security team at Mar-a-Lago in Florida, and he has said repeatedly that he would decide his next steps on Iran in January. Iranian Foreign Minister Abbas Araghchi said Iran's forces are ready and warned that any renewed US war would bring broader retaliation than before, while US Democrats said they plan to pass legislation limiting the president's ability to resume major combat once the new Congress is sworn in."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "Axios",
+      "en": "Axios"
+     },
+     "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+    },
+    {
+     "name": {
+      "zh": "ETtoday新聞雲",
+      "en": "ETtoday"
+     },
+     "url": "https://www.ettoday.net/news/20270101/3298108.htm"
+    },
+    {
+     "name": {
+      "zh": "Gulf News",
+      "en": "Gulf News"
+     },
+     "url": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "俄烏新年停火大致維持　雙方互控違規",
+    "en": "Russia-Ukraine New Year truce largely holds amid violation claims"
+   },
+   "body": {
+    "zh": "俄烏 48 小時新年停火在 31 日大致維持，但雙方於 1 日互控對方違規：烏克蘭總參謀部稱停火開始以來有 3 人遇害，並記錄到俄軍 3,940 次違規、多為無人機攻擊；俄國防部則稱烏方違規 420 次。雙方 31 日再各交換 350 名戰俘，使本週由美國與阿聯斡旋的換俘總數達 1,400 人，烏方談判代表阿拉哈米亞表示雙方下週將再各交換 500 人。此次停火至 1 月 2 日，1 月 6 日至 8 日東正教聖誕節期間另有一次停火。",
+    "en": "The 48-hour Russia-Ukraine New Year ceasefire largely held on December 31, but on January 1 each side accused the other of violations: Ukraine's General Staff said three people had been killed since the truce began and recorded 3,940 Russian violations, mostly drone attacks, while Russia's Defense Ministry said Ukraine had violated it 420 times. Each side handed over another 350 prisoners of war on December 31, bringing this week's US- and UAE-mediated exchange to 1,400 people, and Ukrainian negotiator David Arakhamia said each side will swap 500 more next week. The truce runs until January 2, with another set for January 6 to 8 over Orthodox Christmas."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "ABC News（澳洲）",
+      "en": "ABC News (Australia)"
+     },
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+    },
+    {
+     "name": {
+      "zh": "台北時報",
+      "en": "Taipei Times"
+     },
+     "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870428"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "習近平新年賀詞　盼台灣同胞參與統一",
+    "en": "Xi's New Year address urges Taiwanese to join reunification"
+   },
+   "body": {
+    "zh": "中國國家主席習近平於 31 日晚間 7 時發表 2027 年新年賀詞，談及台灣時以鄉情與血脈相連為主軸，呼籲更多台灣同胞參與兩岸和平發展與「祖國統一大業」。聯合報指出，今年賀詞並未如 2024、2025 年般強調統一是歷史必然或勢不可擋。賀詞也提到 2027 年將召開中共二十一大及解放軍建軍百年，並表示祖國是港澳長期繁榮穩定的堅實依託。",
+    "en": "Chinese President Xi Jinping delivered his 2027 New Year address at 7 p.m. on December 31, framing his remarks on Taiwan around homeland ties and shared bloodlines and calling on more Taiwanese to take part in cross-strait peaceful development and \"national reunification.\" The United Daily News noted that, unlike in 2024 and 2025, this year's address did not stress that reunification is historically inevitable or unstoppable. Xi also mentioned the Communist Party's 21st Congress and the centenary of the People's Liberation Army, both in 2027, and said the motherland is a solid support for Hong Kong and Macau's long-term prosperity and stability."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "聯合報",
+      "en": "United Daily News"
+     },
+     "url": "https://udn.com/news/story/7331/9973797"
+    },
+    {
+     "name": {
+      "zh": "風傳媒",
+      "en": "Storm Media"
+     },
+     "url": "https://www.storm.mg/article/11196542"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "澤倫斯基免除扎盧日尼　駐英大使職務",
+    "en": "Zelensky removes Zaluzhnyi as ambassador to UK"
+   },
+   "body": {
+    "zh": "烏克蘭總統澤倫斯基 31 日簽署第 1292/2026 號命令，免除前烏軍總司令扎盧日尼的駐英國大使及駐國際海事組織代表職務，命令未說明理由，依法須在 1 月 1 日前簽署。扎盧日尼 12 月中旬遞出辭呈，其媒體顧問表示，他是在拒絕參與澤倫斯基提出的共同政治計畫後雙方關係惡化而請辭；總統府人士則曾表示事前並不知情。彭博曾引述消息人士稱他準備在可舉行選舉時參選總統，但他本人未公開表態。",
+    "en": "Ukrainian President Volodymyr Zelensky signed Decree No. 1292/2026 on December 31 removing former army commander-in-chief Valerii Zaluzhnyi as ambassador to the United Kingdom and permanent representative to the International Maritime Organization, without giving a reason; by law the decree had to be signed by January 1. Zaluzhnyi submitted his resignation in mid-December, and his media adviser said relations with Zelensky had worsened after he refused to join a joint political project proposed by the president, while the presidential office had said it was not told in advance. Bloomberg has reported, citing unnamed sources, that he is preparing to run for president once elections are possible, though he has not said so publicly."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "基輔郵報",
+      "en": "Kyiv Post"
+     },
+     "url": "https://www.kyivpost.com/post/94305"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美空襲後數千美國人困古巴　民團啟動撤離",
+    "en": "Thousands of Americans stranded in Cuba as groups start evacuations"
+   },
+   "body": {
+    "zh": "美軍空襲古巴後，美國聯邦航空總署 29 日延長禁止美國航空公司進入古巴空域的命令，往返哈瓦那航班大量取消，數千名美國公民受困，確切人數不明。由退伍軍人組成的非營利組織 Project DYNAMO 估計受困人數約 5,000 至 12,000 人，並於 31 日開放求助申請，救援團體 Grey Bull Rescue 也表示已部署海空資源受理撤離。川普 31 日表示政府正設法讓受困的美國人返國；古巴先前已宣布與美國斷交並要求美方外交人員離境。",
+    "en": "After US airstrikes on Cuba, the Federal Aviation Administration on December 29 extended a ban on US airlines entering Cuban airspace, and with flights to and from Havana widely cancelled, thousands of US citizens are stranded, though the exact number is unclear. Project DYNAMO, a veteran-led nonprofit, estimated that 5,000 to 12,000 Americans are stuck and opened applications for help on December 31, while the rescue group Grey Bull Rescue said it had deployed sea and air resources to handle evacuation requests. Trump said on December 31 that his administration is working to bring stranded Americans home; Cuba had earlier announced it was cutting diplomatic ties with the US and ordered American diplomats to leave."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "聯合報（世界日報）",
+      "en": "United Daily News (World Journal)"
+     },
+     "url": "https://udn.com/news/story/125104/9972661"
+    },
+    {
+     "name": {
+      "zh": "U.S. News",
+      "en": "U.S. News"
+     },
+     "url": "https://www.usnews.com/news/world/articles/2026-12-31/trump-says-administration-is-working-to-get-americans-out-of-cuba-nbc-news-reports"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "全球迎2027年　台北101煙火吸逾12萬人",
+    "en": "World welcomes 2027; Taipei 101 fireworks draw 120,000"
+   },
+   "body": {
+    "zh": "世界各地於 1 日陸續迎接 2027 年，南韓首爾普信閣依傳統敲鐘 33 響，由市長吳世勳與名人、市民代表在午夜共同敲鐘，數千名警力在各倒數地點維安。日本各地寺廟敲鐘 108 響，東京原訂含無人機表演的倒數活動則因風雨取消。台北 101 跨年煙火吸引逾 12 萬人觀賞，新加坡濱海灣與吉隆坡雙子塔也施放煙火。",
+    "en": "Countries around the world welcomed 2027 on January 1. In Seoul, the Bosingak Pavilion bell was rung 33 times in keeping with tradition, struck at midnight by Mayor Oh Se-hoon together with celebrities and citizen representatives, as thousands of police guarded countdown sites. Temples across Japan rang their bells 108 times, though rain and strong winds forced Tokyo to cancel a countdown that was to include a drone show. More than 120,000 people watched the Taipei 101 fireworks, and fireworks also lit up Singapore's Marina Bay and the Petronas Twin Towers in Kuala Lumpur."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社（華視新聞網）",
+      "en": "CNA (CTS News)"
+     },
+     "url": "https://news.cts.com.tw/cna/international/202701/202701013118068.html"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "傳美擬再攻伊朗　布蘭特油價飆7%破90美元",
+    "en": "Iran strike fears send Brent up 7% above US$90"
+   },
+   "body": {
+    "zh": "國際油價美國時間 31 日大漲，布蘭特原油 2 月期貨上漲 6.01 美元（7.13%），收每桶 90.33 美元；西德州中級原油 2 月期貨上漲 4.51 美元（5.9%），收每桶 80.87 美元。《紐約時報》報導川普正認真考慮對伊朗發動新一輪大規模攻擊，加上荷莫茲海峽商船遇襲頻傳，推升供應疑慮。燃料成本上升的憂慮也衝擊航空股，捷藍航空股價當天下跌約 13%。",
+    "en": "Oil prices surged on December 31, US time: February Brent futures rose US$6.01 (7.13%) to settle at US$90.33 a barrel, and February West Texas Intermediate futures gained US$4.51 (5.9%) to US$80.87. The New York Times reported that Trump is seriously weighing a new round of large-scale strikes on Iran, adding to supply worries already raised by repeated attacks on merchant ships in the Strait of Hormuz. Concerns over fuel costs also hit airline stocks, with JetBlue falling about 13% on the day."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue (cnyes)"
+     },
+     "url": "https://news.cnyes.com/news/id/6710405"
+    },
+    {
+     "name": {
+      "zh": "The Motley Fool",
+      "en": "The Motley Fool"
+     },
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美銅關稅元旦上路　2028年倍增至30%",
+    "en": "US copper tariff starts January 1, doubling to 30% in 2028"
+   },
+   "body": {
+    "zh": "美國白宮 30 日宣布依《貿易擴張法》第 232 條，自 1 月 1 日起對進口精煉銅及銅合金課徵 15% 關稅，2028 年提高至 30%，商務部並將在未來數週提議把更多銅衍生產品納入課稅範圍。消息帶動倫敦金屬交易所銅價 31 日盤中一度大漲 8.5% 至每公噸 13,029.5 美元，紐約銅價盤中漲幅一度達 18%。美股 31 日銅礦股逆勢走高，自由港麥克莫蘭上漲約 12.5%、南方銅業上漲約 4.5%。",
+    "en": "The White House announced on December 30 that, under Section 232 of the Trade Expansion Act, imports of refined copper and copper alloys will face a 15% tariff from January 1, rising to 30% in 2028, and the Commerce Department will propose adding more copper derivative products in the coming weeks. London Metal Exchange copper jumped as much as 8.5% intraday on December 31 to US$13,029.5 a tonne, and New York copper rose as much as 18% during the session. Copper miners bucked the US market's decline on December 31, with Freeport-McMoRan up about 12.5% and Southern Copper about 4.5%."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612313001.aspx"
+    },
+    {
+     "name": {
+      "zh": "The Motley Fool",
+      "en": "The Motley Fool"
+     },
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "最低工資元旦調升　月薪30,900元",
+    "en": "Taiwan's minimum wage rises to NT$30,900 from January 1"
+   },
+   "body": {
+    "zh": "台灣最低工資自 1 月 1 日起調升，月薪調至 30,900 元、時薪調至 205 元，勞動部估計約 220 萬名本國勞工受惠，已連續 11 年調升。同日上路的勞動新制還包括外送員短程每單最低保障由 45 元提高至 47.1 元、產假由 8 週延長至 14 週、產檢假及陪產假延長至 14 日，以及失業給付等待期由 14 天縮短為 7 天。",
+    "en": "Taiwan's minimum wage rose on January 1 to NT$30,900 a month and NT$205 an hour, which the Ministry of Labor estimates will benefit about 2.2 million domestic workers, marking the 11th straight annual increase. Other labor rules taking effect the same day raise the minimum pay for a short-distance delivery order from NT$45 to NT$47.1, extend maternity leave from 8 to 14 weeks, lengthen prenatal and paternity leave to 14 days, and cut the waiting period for unemployment benefits from 14 days to 7."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "勞動部",
+      "en": "Ministry of Labor"
+     },
+     "url": "https://www.mol.gov.tw/1607/1632/1633/102791/post"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "新台幣封關33.088元　創23年最低",
+    "en": "NT dollar ends 2026 at 33.088, weakest year-end in 23 years"
+   },
+   "body": {
+    "zh": "新台幣兌美元 31 日收在 33.088 元，貶值 3.8 分，為 23 年來最弱的封關價，全年貶值 1.65 元（4.99%），第四季貶值 1.236 元，抹去 2025 年的升幅。中央社報導，外資封關日賣超台股約 214.7 億元，下半年股市回檔後熱錢持續流出，加上聯準會會議紀要偏鷹使美元指數升至 107 附近，均壓抑新台幣，央行未見逆勢進場。",
+    "en": "The New Taiwan dollar closed at 33.088 per US dollar on December 31, down 3.8 cents and the weakest year-end close in 23 years, after losing NT$1.65 (4.99%) for the year and NT$1.236 in the fourth quarter, wiping out its 2025 gains. CNA reported that foreign investors sold a net NT$21.47 billion of Taiwan shares on the final day, hot money kept flowing out after the second-half stock pullback, and hawkish Fed minutes lifted the dollar index to around 107, all weighing on the currency, with no sign of the central bank stepping in against the trend."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612310252.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "中國12月製造業PMI 49.5　連3月收縮",
+    "en": "China's December factory PMI at 49.5, third month of contraction"
+   },
+   "body": {
+    "zh": "中國國家統計局 31 日公布 12 月官方製造業採購經理人指數（PMI）為 49.5，較 11 月上升 0.1 點，但連續第 3 個月低於 50 的榮枯線。分項中生產指數為 51.2、新訂單指數 49.3、從業人員指數 48.2；非製造業商務活動指數上升 0.3 點至 50.0，綜合 PMI 產出指數為 50.4。",
+    "en": "China's National Bureau of Statistics said on December 31 that the official manufacturing purchasing managers' index (PMI) for December was 49.5, up 0.1 point from November but below the 50 line separating expansion from contraction for a third straight month. Among sub-indexes, production stood at 51.2, new orders at 49.3 and employment at 48.2; the non-manufacturing business activity index rose 0.3 point to 50.0, and the composite PMI output index was 50.4."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/acn/202612310313.aspx"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-31",
+   "close": 38835.27,
+   "change": -240.64,
+   "pct": -0.62,
+   "open": 38903.94,
+   "high": 39039.16,
+   "low": 38490.02,
+   "prev": 39075.91,
+   "turnover": {
+    "zh": "5,356.6 億元",
+    "en": "NT$535.66 billion"
+   },
+   "headline": {
+    "zh": "台積電領跌　台股封關跌241點全年漲34%",
+    "en": "TSMC leads TAIEX down 241 on last day; up 34% in 2026"
+   },
+   "body": {
+    "zh": "加權指數 31 日以 38,903.94 點開出，盤中一度下跌 585.89 點至 38,490.02 點，終場下跌 240.64 點（0.62%）收 38,835.27 點，最高 39,039.16 點；成交值 5,356.6 億元，上漲 567 家、下跌 425 家、平盤 110 家。台積電跌 25 元（1.15%）收 2,150 元，鴻海跌 1 元收 224.5 元，聯發科漲 20 元收 3,740 元，台達電漲 25 元（2.29%）收 1,115 元，智邦在美方確認其並非實體清單業者別名後漲停。前一交易日美股收黑、聯準會紀要偏鷹與連假前的觀望氣氛壓抑買盤；2026 年全年加權指數上漲 9,871.67 點（34.08%），連續 3 年改寫年度最大漲點紀錄。櫃買指數上漲 2.26 點（0.75%）收 302.22 點，全年上漲 9.40%。",
+    "en": "The TAIEX opened at 38,903.94 on December 31 and fell as much as 585.89 points to 38,490.02 before closing down 240.64 points (0.62%) at 38,835.27, after a high of 39,039.16; turnover was NT$535.66 billion, with 567 stocks up, 425 down and 110 unchanged. TSMC fell NT$25 (1.15%) to NT$2,150 and Hon Hai lost NT$1 to NT$224.5, while MediaTek rose NT$20 to NT$3,740, Delta Electronics gained NT$25 (2.29%) to NT$1,115, and Accton hit limit-up after US authorities confirmed it is not an alias of a company on the Entity List. Losses on Wall Street the previous session, hawkish Fed minutes and caution before the holiday weighed on buying; for 2026 as a whole the TAIEX rose 9,871.67 points (34.08%), setting a record annual point gain for a third straight year. The TPEx index rose 2.26 points (0.75%) to 302.22, up 9.40% for the year."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": -214.71
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": -18.73
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": 19.3
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": -214.14,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資賣超 214.71 億元，投信賣超 18.73 億元，自營商買超 19.3 億元，三大法人合計賣超 214.14 億元；外資 2026 年全年賣超逾 3.5 兆元，創歷史紀錄。",
+    "en": "Foreign investors sold a net NT$21.47 billion and investment trusts NT$1.87 billion, while dealers bought NT$1.93 billion, for a combined net sale of NT$21.41 billion by the three groups; foreign investors' net selling for 2026 topped NT$3.5 trillion, a record."
+   },
+   "otc": {
+    "close": 302.22,
+    "change": 2.26,
+    "pct": 0.75
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612310151.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社（Yahoo股市）",
+      "en": "CNA (Yahoo Finance Taiwan)"
+     },
+     "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E8%B7%8C240-64%E9%BB%9E-055841766.html"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612310168.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社（Yahoo股市）",
+      "en": "CNA (Yahoo Finance Taiwan)"
+     },
+     "url": "https://tw.stock.yahoo.com/news/%E6%AB%83%E8%B2%B7%E5%85%A8%E5%B9%B4%E6%BC%B29-40-%E6%88%90%E4%BA%A4%E5%80%BC%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-112522985.html"
+    },
+    {
+     "name": {
+      "zh": "知新聞",
+      "en": "Knews"
+     },
+     "url": "https://www.knews.com.tw/news/5DA6E32A19FCB9C24ACCC30FD3EE0A1B"
+    },
+    {
+     "name": {
+      "zh": "聯合報",
+      "en": "United Daily News"
+     },
+     "url": "https://udn.com/news/story/7251/9973538"
+    },
+    {
+     "name": {
+      "zh": "方格子",
+      "en": "vocus"
+     },
+     "url": "https://vocus.cc/article/6b3616dafd89780001a7fd1c"
+    },
+    {
+     "name": {
+      "zh": "風傳媒",
+      "en": "Storm Media"
+     },
+     "url": "https://www.storm.mg/article/11196542"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-31",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 49520.78,
+     "change": -441.73,
+     "pct": -0.88
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7265.61,
+     "change": -65.83,
+     "pct": -0.9
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 24493.17,
+     "change": -236.65,
+     "pct": -0.96
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9339.92,
+     "change": -151.43,
+     "pct": -1.6
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 339.09,
+     "change": -2.29,
+     "pct": -0.67
+    }
+   ],
+   "headline": {
+    "zh": "美股封關連4黑　標普全年漲6.1%",
+    "en": "Wall Street ends 2026 with 4th straight loss; S&P up 6.1% for year"
+   },
+   "body": {
+    "zh": "美股 31 日為 2026 年最後一個交易日，主要指數連 4 日收黑，道瓊下跌 441.73 點（0.88%）收 49,520.78 點，標普 500 下跌 65.83 點（0.90%）收 7,265.61 點，那指下跌 236.65 點（0.96%）收 24,493.17 點。傳川普考慮再對伊朗動武推升油價，加上聯準會紀要顯示官員傾向續升息、市場對 AI 投資報酬存疑，科技股承壓，輝達下跌逾 1%、美光連 9 日下跌，銅礦股則因精煉銅關稅逆勢上漲。費城半導體指數下跌 151.43 點（1.60%）收 9,339.92 點，台積電 ADR 下跌 2.29 美元（0.67%）收 339.09 美元，台指期夜盤下跌 509 點；全年標普 500 上漲 6.1%、那指上漲 5.4%、道瓊上漲 3%，費半全年上漲 31.9%。",
+    "en": "On December 31, the last trading day of 2026, major US indexes fell for a fourth straight session: the Dow lost 441.73 points (0.88%) to 49,520.78, the S&P 500 fell 65.83 points (0.90%) to 7,265.61 and the Nasdaq dropped 236.65 points (0.96%) to 24,493.17. Reports that Trump is weighing new strikes on Iran lifted oil, and with Fed minutes showing officials leaning toward further hikes and doubts about returns on AI investment, tech shares came under pressure; Nvidia fell more than 1% and Micron dropped for a ninth straight day, while copper miners rose on the new refined-copper tariff. The SOX fell 151.43 points (1.60%) to 9,339.92, the TSMC ADR lost US$2.29 (0.67%) to US$339.09, and Taiwan index futures fell 509 points in night trading; for the year the S&P 500 rose 6.1%, the Nasdaq 5.4%, the Dow 3% and the SOX 31.9%."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue (cnyes)"
+     },
+     "url": "https://news.cnyes.com/news/id/6710487"
+    },
+    {
+     "name": {
+      "zh": "壹蘋新聞網",
+      "en": "Nextapple"
+     },
+     "url": "https://news.nextapple.com/finance/20270101/8A24BDE58D6B9F14A925814406356C2F"
+    },
+    {
+     "name": {
+      "zh": "美聯社（Yahoo Finance）",
+      "en": "AP (Yahoo Finance)"
+     },
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "1/1（五）全日",
+     "en": "Jan 1 (Fri), all day"
+    },
+    "text": {
+     "zh": "元旦假期：台股、美股、港股休市，日韓股市休市至 1 月 4 日；台股 1 月 4 日開紅盤",
+     "en": "New Year's Day: Taiwan, US and Hong Kong markets closed, with Japan and South Korea shut until January 4; Taiwan reopens January 4"
+    }
+   },
+   {
+    "time": {
+     "zh": "1/1（五）",
+     "en": "Jan 1 (Fri)"
+    },
+    "text": {
+     "zh": "美國對進口精煉銅及銅合金課徵 15% 關稅正式生效",
+     "en": "US 15% tariff on imported refined copper and copper alloys takes effect"
+    }
+   },
+   {
+    "time": {
+     "zh": "1/2（六）",
+     "en": "Jan 2 (Sat)"
+    },
+    "text": {
+     "zh": "美國強化 AI 晶片出口管制的法案預計生效",
+     "en": "US law tightening AI chip export controls is expected to take effect"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "風傳媒",
+     "en": "Storm Media"
+    },
+    "url": "https://www.storm.mg/article/11192852"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612313001.aspx"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612290033.aspx"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-24",
+     38040.02
+    ],
+    [
+     "2026-12-28",
+     37870.34
+    ],
+    [
+     "2026-12-29",
+     38774.44
+    ],
+    [
+     "2026-12-30",
+     39075.91
+    ],
+    [
+     "2026-12-31",
+     38835.27
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-24",
+     25187.15
+    ],
+    [
+     "2026-12-28",
+     25090.63
+    ],
+    [
+     "2026-12-29",
+     24936.33
+    ],
+    [
+     "2026-12-30",
+     24729.82
+    ],
+    [
+     "2026-12-31",
+     24493.17
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-24",
+     9743.25
+    ],
+    [
+     "2026-12-28",
+     9825.07
+    ],
+    [
+     "2026-12-29",
+     9634.8
+    ],
+    [
+     "2026-12-30",
+     9491.35
+    ],
+    [
+     "2026-12-31",
+     9339.92
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Nextapple"
+    },
+    "url": "https://news.nextapple.com/finance/20261224/4F0AFD6C8C30DBB71C411FD07509D2E7"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612240145.aspx"
+   },
+   {
+    "name": {
+     "zh": "Beloud",
+     "en": "Beloud"
+    },
+    "url": "https://www.beloud.com/news/154091432"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612280110.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "Liberty Times Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5686383"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612290146.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "Liberty Times Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5687420"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612300126.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "Liberty Times Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5688528"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612310151.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue (cnyes)"
+    },
+    "url": "https://news.cnyes.com/news/id/6710487"
+   }
+  ]
+ }
+}
