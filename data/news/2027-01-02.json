@@ -1,0 +1,715 @@
+{
+ "date": "2027-01-02",
+ "updated": "2027-01-02T07:50:52+08:00",
+ "edition": {
+  "zh": "晨間版",
+  "en": "Morning edition"
+ },
+ "lead_summary": {
+  "zh": "美以重啟空襲伊朗；伊朗射飛彈反擊",
+  "en": "US, Israel resume Iran strikes; Tehran fires missiles"
+ },
+ "world": [
+  {
+   "title": {
+    "zh": "美以重啟大規模空襲伊朗　川普證實出手",
+    "en": "US and Israel resume major strikes on Iran; Trump confirms"
+   },
+   "body": {
+    "zh": "美國與以色列於台北時間 2 日清晨對伊朗發動新一輪空襲，伊朗官方媒體報導德黑蘭、馬什哈德、伊斯法罕、卡拉季、庫姆及阿巴斯港等地傳出爆炸，西部薩南達季一座石化廠起火冒煙。美國總統川普 2 日在社群平台「真實社群」證實美方以飛彈、空中武力與無人機攻擊伊朗，並警告伊朗若報復或攻擊區域能源設施，其能源、基礎建設與經濟將遭徹底摧毀；以色列則表示與美方展開聯合行動，目標為伊朗中西部的軍事指揮官、飛彈發射陣地與防空系統。美媒 Axios 引述知情人士報導，以色列試圖在馬什哈德暗殺最高領袖穆吉塔巴．哈米尼，截至發稿時其狀況不明，以方未公開證實。",
+    "en": "The United States and Israel launched a new wave of airstrikes on Iran early on January 2, Taipei time, with Iranian state media reporting explosions in Tehran, Mashhad, Isfahan, Karaj, Qom and Bandar Abbas, and smoke rising from a petrochemical plant in the western city of Sanandaj. US President Donald Trump confirmed on Truth Social on January 2 that the US had attacked Iran with missiles, air power and drones, warning that any Iranian retaliation or attack on regional energy facilities would bring the obliteration of Iran's energy, infrastructure and economy; Israel said it was conducting a joint operation with the US targeting military commanders, missile launch sites and air defense systems in central and western Iran. Axios, citing people familiar with the matter, reported that Israel tried to assassinate Supreme Leader Mojtaba Khamenei in Mashhad; his condition was unknown at the time of writing, and Israel has not publicly confirmed the report."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "ABC News（澳洲）",
+      "en": "ABC News (Australia)"
+     },
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    },
+    {
+     "name": {
+      "zh": "風傳媒",
+      "en": "Storm Media"
+     },
+     "url": "https://www.storm.mg/lifestyle/11196737"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue (cnyes)"
+     },
+     "url": "https://news.cnyes.com/news/id/6711564"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "伊朗向以色列射飛彈　以國關閉領空",
+    "en": "Iran fires missiles at Israel; Israel shuts its airspace"
+   },
+   "body": {
+    "zh": "以色列國防軍 2 日表示偵測到伊朗朝以色列發射飛彈，全國各地響起防空警報；以色列隨即關閉領空、進出客機全面停飛，後方司令部暫停學校教學與集會，醫療體系轉入緊急運作。伊朗最高國家安全會議秘書雷扎伊誓言將以「新等級的力量」回應，並稱美以須為一場前所未有的全球危機負責；伊朗紅新月會已讓所有救援隊伍進入全面戒備，傷亡人數尚未公布。NBC 引述知情人士報導，美國國務卿盧比歐已致電眾議院民主黨領袖傑佛瑞斯，英國先前也已暫時撤離駐伊朗外交人員。",
+    "en": "The Israel Defense Forces said on January 2 that they had detected missiles launched from Iran toward Israel, and air-raid sirens sounded nationwide; Israel then closed its airspace, grounding all passenger flights in and out, while the Home Front Command suspended classes and gatherings and the health system moved to emergency operations. Mohsen Rezaei, secretary of Iran's Supreme National Security Council, vowed a response with \"a new level of power\" and said the US and Israel would bear responsibility for an unprecedented global crisis; the Iranian Red Crescent put all its rescue teams on full alert, and no casualty figures have been released. NBC, citing people familiar with the matter, reported that Secretary of State Marco Rubio had called House Democratic leader Hakeem Jeffries, and Britain had earlier temporarily withdrawn its diplomats from Iran."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "ABC News（澳洲）",
+      "en": "ABC News (Australia)"
+     },
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    },
+    {
+     "name": {
+      "zh": "風傳媒",
+      "en": "Storm Media"
+     },
+     "url": "https://www.storm.mg/lifestyle/11196737"
+    },
+    {
+     "name": {
+      "zh": "香港01",
+      "en": "HK01"
+     },
+     "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428171/%E7%BE%8E%E5%9C%8B%E4%BB%A5%E8%89%B2%E5%88%97%E5%B0%8D%E4%BC%8A%E6%9C%97%E7%99%BC%E5%8B%95%E6%96%B0%E4%B8%80%E8%BC%AA%E7%A9%BA%E8%A5%B2-%E4%BB%A5%E8%89%B2%E5%88%97%E5%85%A8%E5%A2%83%E9%9F%BF%E8%AD%A6%E5%A0%B1"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "俄烏新年停火期滿　雙方互控違規數千次",
+    "en": "Russia-Ukraine New Year truce expires amid thousands of violation claims"
+   },
+   "body": {
+    "zh": "俄烏 48 小時新年停火於莫斯科時間 2 日凌晨 0 時 1 分（台北時間 2 日清晨 5 時 1 分）期滿。俄羅斯國防部稱截至 1 日共記錄烏方違規 4,007 次，並表示俄軍已對違規行為作出回應；烏克蘭總參謀部則稱截至 1 日記錄俄軍違規 5,726 次，雙方說法均難以獨立查證。雙方下一次 48 小時停火預定在 1 月 7 日東正教聖誕節期間實施。",
+    "en": "The 48-hour Russia-Ukraine New Year ceasefire expired at 00:01 Moscow time on January 2 (5:01 a.m. Taipei time). Russia's Defense Ministry said it had recorded 4,007 Ukrainian violations as of January 1 and that its forces had responded to them, while Ukraine's General Staff said it had recorded 5,726 Russian violations as of January 1; neither side's figures can be independently verified. The next 48-hour truce is scheduled for the Orthodox Christmas period on January 7."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "塔斯社",
+      "en": "TASS"
+     },
+     "url": "https://tass.com/defense/2244141"
+    },
+    {
+     "name": {
+      "zh": "TAFS",
+      "en": "TAFS"
+     },
+     "url": "https://tafs.uz/en/2027/01/02/new-year-truce-between-russia-and-ukraine-has-expired-the-sides-accuse-each-other-of-violations"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "印屬喀什米爾雪崩　死亡人數增至72人",
+    "en": "Indian Kashmir avalanche death toll rises to 72"
+   },
+   "body": {
+    "zh": "印度控制的喀什米爾地區偏遠山村遭雪崩襲擊，警方 1 日表示已尋獲 72 具遺體、仍有 10 人失蹤，其中靠近與巴基斯坦爭議邊界的 GG Sheikh 村就有 47 人罹難。雪崩發生於上週日深夜，但因村落對外聯繫中斷，消息數日後才傳出；部分地區積雪近 4 公尺，救援受天候與道路阻斷拖延。查謨和喀什米爾首席部長阿布杜拉形容這可能是 1990 年以來最大的降雪，印度國防部表示軍方在空軍支援下日夜進行救援與除雪。",
+    "en": "Avalanches struck remote villages in Indian-administered Kashmir, and police said on January 1 that 72 bodies had been recovered and 10 people were still missing, including 47 dead in GG Sheikh, a village near the disputed border with Pakistan. The avalanche hit late last Sunday, but because the village was cut off, news took days to reach the authorities; some areas have nearly four meters of snow, and rescue work has been slowed by weather and blocked roads. Jammu and Kashmir Chief Minister Omar Abdullah called it perhaps the heaviest snowfall since 1990, and India's Defense Ministry said troops backed by the air force are carrying out round-the-clock rescue and snow-clearing operations."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "The New Arab",
+      "en": "The New Arab"
+     },
+     "url": "https://www.newarab.com/news/indian-kashmir-avalanches-death-toll-72-least-10-missing"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/ahel/202701025001.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "候任議長籲暫停先進AI　新國會3日開議",
+    "en": "Incoming Speaker urges AI pause as new Congress convenes Jan 3"
+   },
+   "body": {
+    "zh": "美國候任眾議院議長、民主黨籍的傑佛瑞斯接受英國《金融時報》專訪，報導於 1 日刊出，他呼籲在安全獲得保障前放慢並暫停先進 AI 模型的開發，並表示正密切關注市場上的「AI 泡沫」疑慮。民主黨在去年 11 月期中選舉勝選後，將於美國時間 3 日從共和黨手中接掌國會，該黨已把 AI 監管列為議程重點，傑佛瑞斯上月也支持對先進模型進行強制獨立安全測試。路透報導，奧特曼、阿莫迪、馬斯克、皮查伊與祖克柏預定下月赴眾院能源暨商業委員會作證。",
+    "en": "Incoming US House Speaker Hakeem Jeffries, a Democrat, called for slowing and pausing the development of advanced AI models until their safety can be assured, in an interview with the Financial Times published on January 1, and said he is closely watching concerns about an \"AI bubble\" in markets. After winning November's midterm elections, Democrats take control of Congress from the Republicans on January 3, US time, and the party has made AI regulation central to its agenda; last month Jeffries also backed mandatory independent safety testing of advanced models. Reuters reported that Sam Altman, Dario Amodei, Elon Musk, Sundar Pichai and Mark Zuckerberg are due to testify before the House Energy and Commerce Committee next month."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "路透（Yahoo News）",
+      "en": "Reuters (Yahoo News)"
+     },
+     "url": "https://www.yahoo.com/news/politics/articles/incoming-us-house-speaker-jeffries-183424753.html"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/ahel/202701025001.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "賴總統新年談話　願對等尊嚴與中國交流",
+    "en": "Lai's New Year address offers exchanges with China on equal footing"
+   },
+   "body": {
+    "zh": "總統賴清德 1 日發表題為「以實力守護和平、以繁榮照顧人民」的新年談話，表示願在對等、尊嚴及尊重台灣人民意願的基礎上，與中國進行健康、有序的交流，並強調追求自由民主的生活方式不應被視為挑釁。經濟方面，他提到台灣 2026 年經濟成長率預估達 13.28%、出口首度突破 9,000 億美元，並表示每年將投入 250 億元協助中小微企業導入 AI。國民黨青年團書記長許宇甄則主張總統應召開國是會議，並呼籲以「九二共識」作為兩岸對話基礎。",
+    "en": "President Lai Ching-te delivered a New Year address on January 1 titled \"Safeguarding peace through strength, caring for the people through prosperity,\" saying he is willing to pursue healthy and orderly exchanges with China on the basis of parity, dignity and respect for the will of Taiwan's people, and stressing that pursuing a free and democratic way of life should not be seen as a provocation. On the economy, he said Taiwan's 2026 growth is estimated at 13.28% and its exports topped US$900 billion for the first time, and that NT$25 billion a year will go toward helping small and micro businesses adopt AI. Hsu Yu-chen, secretary-general of the Kuomintang's youth corps, said the president should convene a national affairs conference and called for the \"1992 Consensus\" to serve as the basis for cross-strait dialogue."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/ahel/202701025001.aspx"
+    },
+    {
+     "name": {
+      "zh": "聯合報",
+      "en": "United Daily News"
+     },
+     "url": "https://udn.com/news/story/6656/9975509"
+    }
+   ]
+  }
+ ],
+ "finance": [
+  {
+   "title": {
+    "zh": "美以空襲伊朗　川普警告勿攻能源設施",
+    "en": "Trump warns Iran off energy sites as strikes resume"
+   },
+   "body": {
+    "zh": "美以 2 日清晨重啟對伊朗空襲後，川普警告伊朗若攻擊區域能源設施，將徹底摧毀其能源、基礎建設與經濟；伊朗媒體報導西部薩南達季一座石化廠發生爆炸。國際油價在 2026 年最後一個交易日（12 月 31 日）已因動武傳聞大漲，布蘭特原油報每桶 90.33 美元、全年上漲約 48%，西德州原油報 80.87 美元、全年上漲約 41%，中央社指出為 2021 年以來最大年度漲幅。由於週末休市，國際能源與金融市場要到下週一開盤才會反映這波空襲。",
+    "en": "After the US and Israel resumed airstrikes on Iran early on January 2, Trump warned that any Iranian attack on regional energy facilities would bring the obliteration of Iran's energy, infrastructure and economy, while Iranian media reported an explosion at a petrochemical plant in the western city of Sanandaj. Oil had already surged on talk of new strikes on December 31, the last trading day of 2026, with Brent at US$90.33 a barrel, up about 48% for the year, and West Texas Intermediate at US$80.87, up about 41%, which CNA said was the biggest annual gain since 2021. With markets closed for the weekend, global energy and financial markets will not trade on the strikes until they reopen on Monday."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "風傳媒",
+      "en": "Storm Media"
+     },
+     "url": "https://www.storm.mg/lifestyle/11196737"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202701010017.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美AI晶片出口管制法　未經川普簽署生效",
+    "en": "US AI chip export law takes effect without Trump's signature"
+   },
+   "body": {
+    "zh": "美國兩黨推動的《2026 年出口管制現代化法》在川普既不簽署也不否決的情況下，於新年首日屆滿憲法規定的 10 日期限（不含週日）而成為法律，台灣媒體多報導自 2 日起生效。法案把先進 AI 晶片的出口限制由商務部法規提升為法律，最高效能等級晶片不得授權給中國等受關切國家的企業，雲端遠端存取也納入許可管制，出口的先進晶片須在一年內配備驗證用的安全機制，民事罰款上限由 30 萬美元提高至 120 萬美元或交易額 4 倍。川普稱法案「沒有必要」且有損美中關係，中國商務部則揚言報復。",
+    "en": "The bipartisan Export Controls Modernization Act of 2026 became law on New Year's Day without Trump's signature or veto once the constitutional ten-day window, excluding Sundays, expired, with many Taiwanese outlets reporting it takes effect from January 2. The law moves restrictions on advanced AI chip exports from Commerce Department regulations into statute, bars licenses for the most powerful chips to companies from countries of concern such as China, extends licensing to remote and cloud access, requires exported advanced chips to carry a verification security mechanism within a year, and raises the maximum civil penalty from US$300,000 to US$1.2 million or four times the transaction value. Trump called the law unnecessary and harmful to US-China relations, and China's Commerce Ministry has threatened retaliation."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "Nakachi Eckhardt & Jacobson",
+      "en": "Nakachi Eckhardt & Jacobson"
+     },
+     "url": "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature"
+    },
+    {
+     "name": {
+      "zh": "科技新報",
+      "en": "TechNews"
+     },
+     "url": "https://technews.tw/2026/12/28/trump-says-he-will-let-export-control-bill-become-law-without-his-signature"
+    },
+    {
+     "name": {
+      "zh": "TechRepublic",
+      "en": "TechRepublic"
+     },
+     "url": "https://www.techrepublic.com/article/news-us-ai-chip-export-controls-apac-china/"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "美禁中國車商15年　北京揚言反制",
+    "en": "US bars Chinese carmakers for 15 years; Beijing vows countermeasures"
+   },
+   "body": {
+    "zh": "白宮發言人表示，川普已於 12 月 30 日簽署《聯網車安全法》，未來 15 年禁止中國製車商進入美國市場，期限至 2042 年，《華爾街日報》形容這是數十年來對汽車業影響最大的立法。中國商務部 1 日批評此舉屬單邊主義與保護主義，違反世貿組織最惠國待遇與國民待遇等原則，並表示將採取反制措施、細節將適時公布。",
+    "en": "A White House spokesperson said Trump signed the Connected Vehicle Security Act on December 30, barring Chinese carmakers from the US market for the next 15 years, through 2042, in what The Wall Street Journal called the most consequential auto-industry legislation in decades. China's Commerce Ministry on January 1 criticized the move as unilateralism and protectionism that violates World Trade Organization principles such as most-favored-nation and national treatment, and said it will take countermeasures, with details to be announced in due course."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/acn/202701010110.aspx"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "南韓12月出口創新高　晶片暴增258%",
+    "en": "South Korea's December exports hit record as chips jump 258%"
+   },
+   "body": {
+    "zh": "南韓政府 1 日公布，12 月出口達 1,413 億美元、較去年同期增加逾一倍，創單月歷史新高，其中半導體出口 744.5 億美元、年增 258%，進口 797.2 億美元，貿易順差 615.8 億美元。按地區，對美國出口 324.4 億美元、年增 163%，對中國出口 319.8 億美元、年增 146.7%。2026 年全年出口 1.19 兆美元、年增 68%，創歷史紀錄，全年貿易順差 4,048 億美元。",
+    "en": "South Korea's government said on January 1 that December exports reached US$141.3 billion, more than double a year earlier and a record monthly high, with semiconductor exports up 258% to US$74.45 billion, imports at US$79.72 billion and a trade surplus of US$61.58 billion. By destination, exports to the US rose 163% to US$32.44 billion and exports to China rose 146.7% to US$31.98 billion. Full-year 2026 exports hit a record US$1.19 trillion, up 68%, with an annual trade surplus of US$404.8 billion."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "韓國中央日報",
+      "en": "Korea JoongAng Daily"
+     },
+     "url": "https://www.koreajoongangdaily.com/business/chip-boom-drives-korea-exports-to-record-1413-billion-in-december/13049874"
+    }
+   ]
+  },
+  {
+   "title": {
+    "zh": "歐盟禁俄液化天然氣　元旦起生效",
+    "en": "EU ban on Russian LNG takes effect January 1"
+   },
+   "body": {
+    "zh": "歐盟停止進口俄羅斯液化天然氣（LNG）的禁令於 1 日正式生效，歐盟能源執委約根森表示，俄國把能源當成武器，並利用歐洲的依賴施壓與勒索。依規定，俄國管線天然氣仍可輸入歐盟至 2027 年底。俄羅斯化石燃料占歐洲需求的比重已由 2021 年的約 30% 降至 2026 年的約 4%。",
+    "en": "The European Union's ban on imports of Russian liquefied natural gas (LNG) took effect on January 1, with EU Energy Commissioner Dan Jorgensen saying Russia had used energy as a weapon and exploited Europe's dependence for pressure and blackmail. Under the rules, Russian pipeline gas can still enter the EU until the end of 2027. Russian fossil fuels' share of European demand fell from about 30% in 2021 to about 4% in 2026."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/aopl/202701010225.aspx"
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "tw": {
+   "session": "2026-12-31",
+   "close": 38835.27,
+   "change": -240.64,
+   "pct": -0.62,
+   "open": 38903.94,
+   "high": 39039.16,
+   "low": 38490.02,
+   "prev": 39075.91,
+   "turnover": {
+    "zh": "5,356.6 億元",
+    "en": "NT$535.66 billion"
+   },
+   "headline": {
+    "zh": "台積電領跌　台股封關跌241點全年漲34%",
+    "en": "TSMC leads TAIEX down 241 on last day; up 34% in 2026"
+   },
+   "body": {
+    "zh": "加權指數 31 日以 38,903.94 點開出，盤中一度下跌 585.89 點至 38,490.02 點，終場下跌 240.64 點（0.62%）收 38,835.27 點，最高 39,039.16 點；成交值 5,356.6 億元，上漲 567 家、下跌 425 家、平盤 110 家。台積電跌 25 元（1.15%）收 2,150 元，鴻海跌 1 元收 224.5 元，聯發科漲 20 元收 3,740 元，台達電漲 25 元（2.29%）收 1,115 元，智邦在美方確認其並非實體清單業者別名後漲停。前一交易日美股收黑、聯準會紀要偏鷹與連假前的觀望氣氛壓抑買盤；2026 年全年加權指數上漲 9,871.67 點（34.08%），連續 3 年改寫年度最大漲點紀錄。櫃買指數上漲 2.26 點（0.75%）收 302.22 點，全年上漲 9.40%。",
+    "en": "The TAIEX opened at 38,903.94 on December 31 and fell as much as 585.89 points to 38,490.02 before closing down 240.64 points (0.62%) at 38,835.27, after a high of 39,039.16; turnover was NT$535.66 billion, with 567 stocks up, 425 down and 110 unchanged. TSMC fell NT$25 (1.15%) to NT$2,150 and Hon Hai lost NT$1 to NT$224.5, while MediaTek rose NT$20 to NT$3,740, Delta Electronics gained NT$25 (2.29%) to NT$1,115, and Accton hit limit-up after US authorities confirmed it is not an alias of a company on the Entity List. Losses on Wall Street the previous session, hawkish Fed minutes and caution before the holiday weighed on buying; for 2026 as a whole the TAIEX rose 9,871.67 points (34.08%), setting a record annual point gain for a third straight year. The TPEx index rose 2.26 points (0.75%) to 302.22, up 9.40% for the year."
+   },
+   "flows_unit": {
+    "zh": "億元",
+    "en": "NT$100m"
+   },
+   "flows": [
+    {
+     "name": {
+      "zh": "外資及陸資",
+      "en": "Foreign investors"
+     },
+     "value": -214.71
+    },
+    {
+     "name": {
+      "zh": "投信",
+      "en": "Investment trusts"
+     },
+     "value": -18.73
+    },
+    {
+     "name": {
+      "zh": "自營商",
+      "en": "Dealers"
+     },
+     "value": 19.3
+    },
+    {
+     "name": {
+      "zh": "合計",
+      "en": "Total"
+     },
+     "value": -214.14,
+     "total": true
+    }
+   ],
+   "flows_note": {
+    "zh": "外資及陸資賣超 214.71 億元，投信賣超 18.73 億元，自營商買超 19.3 億元，三大法人合計賣超 214.14 億元；外資 2026 年全年賣超逾 3.5 兆元，創歷史紀錄。",
+    "en": "Foreign investors sold a net NT$21.47 billion and investment trusts NT$1.87 billion, while dealers bought NT$1.93 billion, for a combined net sale of NT$21.41 billion by the three groups; foreign investors' net selling for 2026 topped NT$3.5 trillion, a record."
+   },
+   "otc": {
+    "close": 302.22,
+    "change": 2.26,
+    "pct": 0.75
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612310151.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社（Yahoo股市）",
+      "en": "CNA (Yahoo Finance Taiwan)"
+     },
+     "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E8%B7%8C240-64%E9%BB%9E-055841766.html"
+    },
+    {
+     "name": {
+      "zh": "中央社",
+      "en": "CNA"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612310168.aspx"
+    },
+    {
+     "name": {
+      "zh": "中央社（Yahoo股市）",
+      "en": "CNA (Yahoo Finance Taiwan)"
+     },
+     "url": "https://tw.stock.yahoo.com/news/%E6%AB%83%E8%B2%B7%E5%85%A8%E5%B9%B4%E6%BC%B29-40-%E6%88%90%E4%BA%A4%E5%80%BC%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-112522985.html"
+    },
+    {
+     "name": {
+      "zh": "知新聞",
+      "en": "Knews"
+     },
+     "url": "https://www.knews.com.tw/news/5DA6E32A19FCB9C24ACCC30FD3EE0A1B"
+    },
+    {
+     "name": {
+      "zh": "聯合報",
+      "en": "United Daily News"
+     },
+     "url": "https://udn.com/news/story/7251/9973538"
+    },
+    {
+     "name": {
+      "zh": "方格子",
+      "en": "vocus"
+     },
+     "url": "https://vocus.cc/article/6b3616dafd89780001a7fd1c"
+    },
+    {
+     "name": {
+      "zh": "風傳媒",
+      "en": "Storm Media"
+     },
+     "url": "https://www.storm.mg/article/11196542"
+    }
+   ]
+  },
+  "us": {
+   "session": "2026-12-31",
+   "rows": [
+    {
+     "name": {
+      "zh": "道瓊工業",
+      "en": "Dow Jones"
+     },
+     "close": 49520.78,
+     "change": -441.73,
+     "pct": -0.88
+    },
+    {
+     "name": {
+      "zh": "標普 500",
+      "en": "S&P 500"
+     },
+     "close": 7265.61,
+     "change": -65.83,
+     "pct": -0.9
+    },
+    {
+     "name": {
+      "zh": "那斯達克",
+      "en": "Nasdaq Composite"
+     },
+     "close": 24493.17,
+     "change": -236.65,
+     "pct": -0.96
+    },
+    {
+     "name": {
+      "zh": "費城半導體",
+      "en": "PHLX Semiconductor"
+     },
+     "close": 9339.92,
+     "change": -151.43,
+     "pct": -1.6
+    },
+    {
+     "name": {
+      "zh": "台積電 ADR",
+      "en": "TSMC ADR"
+     },
+     "close": 339.09,
+     "change": -2.29,
+     "pct": -0.67
+    }
+   ],
+   "headline": {
+    "zh": "美股封關連4黑　標普全年漲6.1%",
+    "en": "Wall Street ends 2026 with 4th straight loss; S&P up 6.1% for year"
+   },
+   "body": {
+    "zh": "美股 31 日為 2026 年最後一個交易日，主要指數連 4 日收黑，道瓊下跌 441.73 點（0.88%）收 49,520.78 點，標普 500 下跌 65.83 點（0.90%）收 7,265.61 點，那指下跌 236.65 點（0.96%）收 24,493.17 點。傳川普考慮再對伊朗動武推升油價，加上聯準會紀要顯示官員傾向續升息、市場對 AI 投資報酬存疑，科技股承壓，輝達下跌逾 1%、美光連 9 日下跌，銅礦股則因精煉銅關稅逆勢上漲。費城半導體指數下跌 151.43 點（1.60%）收 9,339.92 點，台積電 ADR 下跌 2.29 美元（0.67%）收 339.09 美元，台指期夜盤下跌 509 點；全年標普 500 上漲 6.1%、那指上漲 5.4%、道瓊上漲 3%，費半全年上漲 31.9%。",
+    "en": "On December 31, the last trading day of 2026, major US indexes fell for a fourth straight session: the Dow lost 441.73 points (0.88%) to 49,520.78, the S&P 500 fell 65.83 points (0.90%) to 7,265.61 and the Nasdaq dropped 236.65 points (0.96%) to 24,493.17. Reports that Trump is weighing new strikes on Iran lifted oil, and with Fed minutes showing officials leaning toward further hikes and doubts about returns on AI investment, tech shares came under pressure; Nvidia fell more than 1% and Micron dropped for a ninth straight day, while copper miners rose on the new refined-copper tariff. The SOX fell 151.43 points (1.60%) to 9,339.92, the TSMC ADR lost US$2.29 (0.67%) to US$339.09, and Taiwan index futures fell 509 points in night trading; for the year the S&P 500 rose 6.1%, the Nasdaq 5.4%, the Dow 3% and the SOX 31.9%."
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "鉅亨網",
+      "en": "Anue (cnyes)"
+     },
+     "url": "https://news.cnyes.com/news/id/6710487"
+    },
+    {
+     "name": {
+      "zh": "壹蘋新聞網",
+      "en": "Nextapple"
+     },
+     "url": "https://news.nextapple.com/finance/20270101/8A24BDE58D6B9F14A925814406356C2F"
+    },
+    {
+     "name": {
+      "zh": "美聯社（Yahoo Finance）",
+      "en": "AP (Yahoo Finance)"
+     },
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+    }
+   ]
+  },
+  "calendar": [
+   {
+    "time": {
+     "zh": "1/2（六）美國時間",
+     "en": "Jan 2 (Sat), US time"
+    },
+    "text": {
+     "zh": "特斯拉預計公布 2026 年第 4 季及全年交車數據",
+     "en": "Tesla is expected to report fourth-quarter and full-year 2026 deliveries"
+    }
+   },
+   {
+    "time": {
+     "zh": "1/3（日）美國時間",
+     "en": "Jan 3 (Sun), US time"
+    },
+    "text": {
+     "zh": "美國新一屆國會就職，民主黨接掌國會",
+     "en": "New US Congress is sworn in, with Democrats taking control"
+    }
+   },
+   {
+    "time": {
+     "zh": "1/4（一）",
+     "en": "Jan 4 (Mon)"
+    },
+    "text": {
+     "zh": "元旦假期後台股、日股、韓股恢復交易，為美以空襲伊朗後首個交易日",
+     "en": "Taiwan, Japan and South Korea markets reopen after the New Year holiday, the first session since the US-Israeli strikes on Iran"
+    }
+   }
+  ],
+  "calendar_sources": [
+   {
+    "name": {
+     "zh": "Not a Tesla App",
+     "en": "Not a Tesla App"
+    },
+    "url": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2"
+   },
+   {
+    "name": {
+     "zh": "路透（Yahoo News）",
+     "en": "Reuters (Yahoo News)"
+    },
+    "url": "https://www.yahoo.com/news/politics/articles/incoming-us-house-speaker-jeffries-183424753.html"
+   },
+   {
+    "name": {
+     "zh": "風傳媒",
+     "en": "Storm Media"
+    },
+    "url": "https://www.storm.mg/article/11192852"
+   }
+  ],
+  "week": {
+   "TAIEX": [
+    [
+     "2026-12-24",
+     38040.02
+    ],
+    [
+     "2026-12-28",
+     37870.34
+    ],
+    [
+     "2026-12-29",
+     38774.44
+    ],
+    [
+     "2026-12-30",
+     39075.91
+    ],
+    [
+     "2026-12-31",
+     38835.27
+    ]
+   ],
+   "IXIC": [
+    [
+     "2026-12-24",
+     25187.15
+    ],
+    [
+     "2026-12-28",
+     25090.63
+    ],
+    [
+     "2026-12-29",
+     24936.33
+    ],
+    [
+     "2026-12-30",
+     24729.82
+    ],
+    [
+     "2026-12-31",
+     24493.17
+    ]
+   ],
+   "SOX": [
+    [
+     "2026-12-24",
+     9743.25
+    ],
+    [
+     "2026-12-28",
+     9825.07
+    ],
+    [
+     "2026-12-29",
+     9634.8
+    ],
+    [
+     "2026-12-30",
+     9491.35
+    ],
+    [
+     "2026-12-31",
+     9339.92
+    ]
+   ]
+  },
+  "week_note": {
+   "zh": "圖中各點皆為公布之收盤值，無推算值。",
+   "en": "All points shown are published closing values; none are derived."
+  },
+  "week_sources": [
+   {
+    "name": {
+     "zh": "壹蘋新聞網",
+     "en": "Nextapple"
+    },
+    "url": "https://news.nextapple.com/finance/20261224/4F0AFD6C8C30DBB71C411FD07509D2E7"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612240145.aspx"
+   },
+   {
+    "name": {
+     "zh": "Beloud",
+     "en": "Beloud"
+    },
+    "url": "https://www.beloud.com/news/154091432"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612280110.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "Liberty Times Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5686383"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612290146.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "Liberty Times Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5687420"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612300126.aspx"
+   },
+   {
+    "name": {
+     "zh": "自由財經",
+     "en": "Liberty Times Finance"
+    },
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5688528"
+   },
+   {
+    "name": {
+     "zh": "中央社",
+     "en": "CNA"
+    },
+    "url": "https://www.cna.com.tw/news/afe/202612310151.aspx"
+   },
+   {
+    "name": {
+     "zh": "鉅亨網",
+     "en": "Anue (cnyes)"
+    },
+    "url": "https://news.cnyes.com/news/id/6710487"
+   }
+  ]
+ }
+}

@@ -1,6 +1,13 @@
 {
- "latest": "2027-01-01",
+ "latest": "2027-01-02",
  "days": [
+  {
+   "date": "2027-01-02",
+   "summary": {
+    "zh": "美以重啟空襲伊朗；伊朗射飛彈反擊",
+    "en": "US, Israel resume Iran strikes; Tehran fires missiles"
+   }
+  },
   {
    "date": "2027-01-01",
    "summary": {
@@ -41,13 +48,6 @@
    "summary": {
     "zh": "俄停火後猛襲烏克蘭；美傳評估對古巴動武",
     "en": "Russia pounds Ukraine after truce; US weighs Cuba action"
-   }
-  },
-  {
-   "date": "2026-12-26",
-   "summary": {
-    "zh": "停火甫結束基輔遭飛彈襲；宏國完成復交評估",
-    "en": "Missiles hit Kyiv as truce ends; Honduras weighs Taiwan ties"
    }
   }
  ]
